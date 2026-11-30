@@ -311,3 +311,33 @@ const IPA=[
   {i:'ˈʃəʊfə',a:'chauffeur',f:['shower','shover','chef'],o:'<i>ʃ</i> is sh and <i>əʊ</i> is the British oh sound.'},
   {i:'ˈwʊstə',a:'Worcester',f:['worsted','wasted','whistle'],o:'<i>ʊ</i> is the short oo in book. Worcester squashes three written syllables into two.'}
 ];
+
+// Sound sense (phonaesthemes): sounds that often carry a meaning, like gl- for light. w[0] is the impostor that
+// shares the sound but not the meaning. [Brackets] mark the sound. t = the sound, m = the meaning it carries.
+// Added 1 Dec 2026.
+const SENSE=[
+  {t:'gl-',m:'light',w:['[gl]ove','[gl]ow','[gl]int','[gl]immer'],o:'Gl- turns up again and again in words for light: glow, glint, glimmer, gleam, glisten. Glove (Old English <i>glof</i>) just happens to start the same way.'},
+  {t:'sn-',m:'the nose',w:['[sn]ail','[sn]iff','[sn]out','[sn]eeze'],o:'Sniff, snout, sneeze, snore, snort, snuffle: sn- is the nose\'s sound. Snail comes from Old English <i>snægl</i>, a crawler, and has no nose to speak of.'},
+  {t:'sl-',m:'sliding or slipperiness',w:['[sl]ogan','[sl]ide','[sl]ither','[sl]ime'],o:'Slide, slither, slime, slip, sludge all slip about. Slogan is a borrowing from Scottish Gaelic <i>sluagh-ghairm</i>, a battle cry.'},
+  {t:'fl-',m:'quick, light movement',w:['[fl]our','[fl]icker','[fl]utter','[fl]ap'],o:'Flicker, flutter, flap, flit, fling all move fast and light. Flour is the same word as flower: the finest part of the ground grain.'},
+  {t:'tw-',m:'twisting',w:['[tw]elve','[tw]ist','[tw]irl','[tw]ine'],o:'Twist, twirl, twine, tweak, twiddle all turn. Twelve is related to two: it probably meant "two left over" after counting ten.'},
+  {t:'kn-',m:'knobbly lumps',w:['[kn]ife','[kn]ob','[kn]ot','[kn]uckle'],o:'Knob, knot, knuckle, knoll and knee are all lumps, even with the k gone silent. Knife came from Old Norse and has no lump to it.'},
+  {t:'-ump',m:'heavy lumps and thuds',w:['p[ump]','b[ump]','l[ump]','th[ump]'],o:'Bump, lump, thump, clump, slump, hump: -ump sounds heavy. Pump came in from Dutch or German as the name of a machine.'},
+  {t:'-ash',m:'a violent hit',w:['c[ash]','cr[ash]','sm[ash]','b[ash]'],o:'Crash, smash, bash, clash, thrash, slash: -ash hits hard. Cash comes via French <i>casse</i>, a money box.'},
+  {t:'-le',m:'small, repeated movement',w:['tab[le]','wrigg[le]','jigg[le]','wobb[le]'],o:'Wriggle, jiggle, wobble, fiddle, sparkle: -le makes a small action happen over and over. Table is from Latin <i>tabula</i>, a plank, and keeps perfectly still.'},
+  {t:'gr-',m:'grumbling and bad temper',w:['[gr]ape','[gr]umble','[gr]owl','[gr]ouch'],o:'Grumble, growl, grouch, grump, grizzle: gr- comes out through gritted teeth. Grape came from Old French and is entirely good-natured.'},
+  {t:'cl-',m:'a hard clashing sound',w:['[cl]ever','[cl]ang','[cl]ash','[cl]atter'],o:'Clang, clash, clatter, clunk, clink: cl- is the sound of metal on metal. Clever is about brains, and nobody is quite sure where it came from.'},
+  {t:'sw-',m:'sweeping movement',w:['[sw]ear','[sw]ing','[sw]ay','[sw]oop'],o:'Swing, sway, swoop, swirl, swish, swerve all sweep through the air. Swear (Old English <i>swerian</i>) stays put.'},
+  {t:'sp-',m:'spitting and spurting',w:['[sp]ade','[sp]it','[sp]ew','[sp]urt'],o:'Spit, spew, spurt, sputter, spray: sp- pushes out from the lips. Spade (Old English <i>spadu</i>) does no spitting.'},
+  {t:'-ink',m:'a small, sharp sound',w:['th[ink]','cl[ink]','ch[ink]','pl[ink]'],o:'Clink, chink, plink, tink: -ink is a tiny high note, like glasses touching. Think (Old English <i>thencan</i>) is silent.'},
+  {t:'squ-',m:'squashing',w:['[squ]are','[squ]ash','[squ]eeze','[squ]elch'],o:'Squash, squeeze, squelch, squish, squirt: squ- gets pressed. Square comes from Latin, via French, for making something four-sided.'},
+  {t:'wr-',m:'twisting',w:['[wr]en','[wr]ench','[wr]ing','[wr]ithe'],o:'Wrench, wring, writhe, wriggle, wrist, wrap: wr- twists, even with the w now silent. The wren (Old English <i>wrenna</i>) is just a small bird.'},
+  {t:'bl-',m:'blowing and blasting',w:['[bl]anket','[bl]ow','[bl]ast','[bl]uster'],o:'Blow, blast, bluster, blare, blurt: bl- pushes air out. Blanket comes from French <i>blanc</i>, white: it first meant undyed woollen cloth.'},
+  {t:'dr-',m:'dripping',w:['[dr]um','[dr]ip','[dr]izzle','[dr]ool'],o:'Drip, drizzle, drool, drop, dribble, drench: dr- leaks. Drum imitates a beat, not a drop.'},
+  {t:'gl-',m:'gloom',w:['[gl]itter','[gl]oom','[gl]um','[gl]ower'],o:'Gl- does two jobs. Gloom, glum and glower are dark and sulky; glitter belongs to the other gl- family, with glow, glint and gleam.'},
+  {t:'sn-',m:'sneering',w:['[sn]ow','[sn]arl','[sn]eer','[sn]ide'],o:'Snarl, sneer, snide, snooty, snub: sn- looks down its nose. Snow (Old English <i>snaw</i>) has no attitude at all.'},
+  {t:'cr-',m:'cracking and crunching',w:['[cr]own','[cr]ack','[cr]unch','[cr]ackle'],o:'Crack, crunch, crackle, crash, creak: cr- is the sound of something breaking. Crown is from Latin <i>corona</i>, a garland.'},
+  {t:'-ounce',m:'a sudden springy movement',w:['[ounce]','b[ounce]','p[ounce]','fl[ounce]'],o:'Bounce, pounce and flounce all spring into action. Ounce, from Latin <i>uncia</i>, a twelfth, just sits on the scales.'},
+  {t:'-ing',m:'ringing',w:['k[ing]','r[ing]','d[ing]','p[ing]'],o:'Ring, ding, ping, ting, zing: -ing rings on. King (Old English <i>cyning</i>) is no bell.'},
+  {t:'scr-',m:'scraping',w:['[scr]een','[scr]ape','[scr]atch','[scr]ub'],o:'Scrape, scratch, scrub, scrawl, scrabble: scr- drags across a surface. Screen came from Old French <i>escren</i>, a protective panel.'}
+];

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Phoney</title>
-<meta name="description" content="A daily pronunciation game: silent letters, tricky place names, shifting stress and London glottal stops.">
+<meta name="description" content="A daily pronunciation game: silent letters, tricky place names, shifting stress, sounds that carry meaning and London glottal stops.">
 <link rel="icon" href="/phoney/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/phoney/apple-touch-icon.png">
 <meta property="og:type" content="website">
@@ -152,25 +152,31 @@ const T={
   stress:{name:'Stress test',blurb:'REcord or reCORD? Pick the right beat',list:STRESS},
   place:{name:'Say the place',blurb:'How do the locals say it?',list:PLACE},
   stop:{name:'Spot the stop',blurb:"Which t's turn into a glottal stop?",list:STOP},
+  sense:{name:'Sound sense',blurb:'Sounds that carry a meaning, like gl- for light',list:SENSE},
   ipa:{name:'Sound it out',blurb:'Sunday special: read the phonetic spelling',list:IPA}
 };
 // Corrections shown on a given day's puzzle (intro and results), keyed by date.
 const NOTES={
   '2026-11-20':'<b>Correction:</b> today\'s Odd sound out round had the wrong answer. <i>Pressure</i> (with an <i>sh</i> sound) is the odd one out, not measure. Thanks to the player who spotted it!'
 };
-const PLAY_ORDER=['silent','odd','stress','place','stop','ipa'];   // easier rounds first
+const PLAY_ORDER=['silent','odd','sense','stress','place','stop','ipa'];   // easier rounds first
 const CYCLE=['silent','place','stress','odd','stop'];
+// Sound sense (phonaesthemes) joined the rotation on 1 Dec 2026. Earlier days keep the five-round cycle.
+const CYCLE6=['silent','place','sense','stress','odd','stop'];
+const SENSEFROM=Math.round((Date.UTC(2026,11,1)-START)/864e5);
 // Lists grew on 23 Nov 2026. Days before then keep the list lengths they were played with, so the archive doesn't change;
 // from 23 Nov each list carries on from its first new item, then cycles through the whole list.
 const NEWFROM=Math.round((Date.UTC(2026,10,23)-START)/864e5);
-const OLDLEN={silent:23,odd:20,stress:20,place:25,stop:16,ipa:11};
+const OLDLEN={silent:23,odd:20,stress:20,place:25,stop:16,ipa:11,sense:0};
 const isSunday=n=>dayDate(n).getUTCDay()===0;
 const roundsOn=n=>isSunday(n)?5:4;
 function plan(n){
   let p=0;const seen={},base={};let today=null;
   for(let d=0;d<=n;d++){
     const keys=[];
-    for(let i=0;i<4;i++)keys.push(CYCLE[(p+i)%CYCLE.length]);
+    if(d===SENSEFROM)p=0;
+    const C=d>=SENSEFROM?CYCLE6:CYCLE;
+    for(let i=0;i<4;i++)keys.push(C[(p+i)%C.length]);
     p+=4;if(isSunday(d))keys.push('ipa');
     if(d===NEWFROM)Object.assign(base,seen);
     if(d===n)today=keys.map(k=>({k,c:seen[k]||0}));
@@ -235,6 +241,7 @@ function round(){
   // Option 0 is always the right answer; the order on screen is shuffled (fixed order for Stress test).
   let opts,head,q,cls='two',fixed=false;
   if(k==='odd'){opts=it.w.map(uline);head=`<div class="big-q">Which <u style="text-decoration-color:var(--pop);text-decoration-thickness:3px;text-underline-offset:5px">${esc(it.t)}</u> sounds different?</div>`;q='Say them out loud and listen to the underlined letters.'}
+  else if(k==='sense'){opts=it.w.map(uline);head=`<div class="big-q">Which <u style="text-decoration-color:var(--pop);text-decoration-thickness:3px;text-underline-offset:5px">${esc(it.t)}</u> word is the impostor?</div>`;q=`Three of these are about <b>${esc(it.m)}</b>. Which one just happens to share the sound?`}
   else if(k==='place'){opts=[it.a,...it.f].map(esc);head=`<div class="place">${esc(it.p)}</div><div class="sub">${esc(it.c)}</div>`;q='How do the locals say it? (Capitals mark the stress.)';cls='resp'}
   else if(k==='stress'){opts=[it.a,it.f].map(esc);const ai=/^[A-Z]/.test(it.a)?0:1;fixed=ai===0?[0,1]:[1,0];head=`<div class="sent">${bword(it.s)}</div>`;q=`Where does the stress fall in <b>${esc(word(it.s))}</b> here?`}
   else if(k==='ipa'){opts=[it.a,...it.f].map(esc);head=`<div class="big-q">Which word is this?</div><div class="ipa"><span class="sl">/</span>${esc(it.i)}<span class="sl">/</span></div>`;q='Read the phonetic spelling. ˈ comes before the stressed syllable; ː makes a sound long.'}
@@ -314,6 +321,7 @@ function recapLine(k,it){
   if(k==='place')return[it.p,'said '+it.a];
   if(k==='stress')return[word(it.s),it.a+' in this sentence'];
   if(k==='odd')return[unbr(it.w[0]),'the odd '+it.t+' out'];
+  if(k==='sense')return[unbr(it.w[0]),'not about '+it.m];
   if(k==='stop')return[glot(it.p),'London glottal stops'];
   return['/'+it.i+'/',it.a];
 }
