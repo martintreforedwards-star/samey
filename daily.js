@@ -388,7 +388,10 @@
     box.append(a, x);
     if (!document.getElementById("sy-advent-css")) {
       var st = document.createElement("style"); st.id = "sy-advent-css";
-      st.textContent = ".sy-advent{display:flex;align-items:center;gap:6px;margin:0 0 10px;padding:4px 4px 4px 14px;border-radius:12px;background:linear-gradient(90deg,#1f5c3f,#b3262e);color:#fff;font-family:var(--body,inherit);font-size:.92rem;font-weight:700;box-shadow:0 2px 10px rgba(179,38,46,.25)}" +
+      st.textContent = ".sy-advent{display:flex;align-items:center;gap:6px;margin:0 0 10px;padding:4px 4px 4px 14px;border-radius:12px;background:linear-gradient(90deg,#1f5c3f,#b3262e,#1f5c3f,#b3262e);background-size:300% 100%;color:#fff;font-family:var(--body,inherit);font-size:.92rem;font-weight:700;box-shadow:0 2px 10px rgba(179,38,46,.25);animation:sy-adv-shift 6s ease-in-out infinite alternate,sy-adv-glow 3s ease-in-out infinite alternate}" +
+        "@keyframes sy-adv-shift{from{background-position:0% 50%}to{background-position:100% 50%}}" +
+        "@keyframes sy-adv-glow{from{box-shadow:0 2px 10px rgba(179,38,46,.35)}to{box-shadow:0 2px 14px rgba(31,92,63,.55)}}" +
+        "@media (prefers-reduced-motion:reduce){.sy-advent{animation:none}}" +
         ".sy-advent a{flex:1;color:#fff;text-decoration:none;padding:8px 0;line-height:1.3}" +
         ".sy-advent a:hover{text-decoration:underline}" +
         ".sy-advent button{flex:none;width:36px;height:36px;border:0;border-radius:8px;background:rgba(255,255,255,.15);color:#fff;font-size:20px;line-height:1;cursor:pointer}" +
