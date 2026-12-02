@@ -735,7 +735,7 @@ function finish(){
   const tag = state.daily ? dayNumber() : state.archive ? `No. ${state.n+1}` : '#'+(state.i+1);
   $("flagNote").innerHTML = `Think the answer's wrong, or know a better one? <a href="/feedback/?game=samey&type=puzzle&puzzle=${encodeURIComponent(tag+' · '+p.clue+' → '+p.answer)}" style="color:var(--ink);font-weight:700">Tell us</a>.`;
   $("result").hidden = false;
-  if(state.daily){ recordHistory(todayDays()+1, state.won, state.used); recordResult(state.won); showStats(); (window.SameySetQ=window.SameySetQ||[]).push(["samey", score]); }
+  if(state.daily){ recordHistory(todayDays()+1, state.won, state.used); if(window.sameySkorbleDone) window.sameySkorbleDone(state.won, state.used); recordResult(state.won); showStats(); (window.SameySetQ=window.SameySetQ||[]).push(["samey", score]); }
   $("copyBtn").textContent = "Share result";
   $("nextBtn").hidden = state.daily || state.archive;
   if(state.archive) saveArch();
@@ -850,7 +850,7 @@ function recordHistory(n, won, used){
   let h=null; try{ h=JSON.parse(localStorage.getItem(HIST_KEY)); }catch(e){}
   if(!h || typeof h!=="object") h={};
   const day=isoDay(); if(h[day]) return;
-  h[day]={n, won:!!won, used};
+  h[day]={n, won:!!won, used, t:new Date().toISOString()};
   try{ localStorage.setItem(HIST_KEY, JSON.stringify(h)); }catch(e){}
 }
 const STATS_KEY = "samey-stats";
@@ -931,5 +931,56 @@ if(ARCH_N!==null && ARCH_N < todayDays()){
 
 <script src="/daily.js"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "210d8562172a4416bc59877612814183"}'></script><!-- End Cloudflare Web Analytics -->
+<script>
+/* Skorble (beta, hidden): only runs after visiting samey.uk/?skorble=1 (turn off with ?skorble=0).
+   Signs players in with Skorble and syncs samey-history across devices. First result for a day stands. */
+(function(){
+  try{
+    if(/[?&]skorble=0/.test(location.search)){ localStorage.removeItem('skorble-beta'); return; }
+    if(/[?&]skorble=1/.test(location.search)) localStorage.setItem('skorble-beta','1');
+    if(localStorage.getItem('skorble-beta')!=='1') return;
+  }catch(e){ return; }
+  var KEY='samey', LOCAL='samey-history';
+  var bar=document.createElement('div');
+  bar.setAttribute('data-skorble','account');
+  bar.style.cssText='text-align:right;padding:6px 12px;font-size:14px';
+  document.body.insertBefore(bar, document.body.firstChild);
+  var s=document.createElement('script');
+  s.src='https://skorble.com/embed.js'; s.setAttribute('data-site','samey-id'); s.setAttribute('data-game',KEY);
+  s.onload=function(){
+    Skorble.whenReady().then(function(){
+      Skorble.history.sync(KEY, {
+        localKey: LOCAL,
+        resolveEntry: Skorble.history.resolvers.earliest,
+        toSkorble: function(own){
+          var entries={};
+          Object.keys(own||{}).forEach(function(day){
+            var e=own[day];
+            entries[day]={ solved:!!e.won, score:e.used, n:e.n, finished_at: e.t || (day+'T12:00:00Z') };
+          });
+          return { version:1, entries:entries };
+        },
+        fromSkorble: function(blob, own){
+          var out=Object.assign({}, own||{});
+          var ents=(blob&&blob.entries)||{};
+          Object.keys(ents).forEach(function(day){
+            var e=ents[day];
+            out[day]={ n:e.n, won:!!e.solved, used:e.score, t:e.finished_at };
+          });
+          return out;
+        }
+      });
+    });
+  };
+  document.head.appendChild(s);
+  window.sameySkorbleDone=function(won, used){
+    if(!window.Skorble) return;
+    try{
+      Skorble.history.sync(KEY);
+      if(won && Skorble.signedIn) Skorble.submit({ puzzleId: Skorble.today ? Skorble.today() : isoDay(), score: used });
+    }catch(e){}
+  };
+})();
+</script>
 </body>
 </html>
