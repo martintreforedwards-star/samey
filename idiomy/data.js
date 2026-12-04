@@ -20,7 +20,8 @@ const BOARDS = [
       {k: ["hot", "under"], p: "*hot* *under* the collar", m: "angry or flustered"},
       {k: ["break", "ice"], p: "*break* the *ice*", m: "ease the awkwardness when people first meet"},
       {k: ["water", "under", "bridge"], p: "*water* *under* the *bridge*", m: "something in the past that no longer matters"},
-      {k: ["blood", "water"], p: "*blood* is thicker than *water*", m: "family ties come first"}
+      {k: ["blood", "water"], p: "*blood* is thicker than *water*", m: "family ties come first"},
+      {k: ["hot", "cold"], p: "blow *hot* and *cold*", m: "keep changing your mind or attitude"}
     ],
     near: [
       {k: ["hot", "blood"], say: "Hot-blooded is a real word, but it's not on today's list."},
