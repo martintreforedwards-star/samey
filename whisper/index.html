@@ -90,7 +90,7 @@ footer{margin-top:18px;text-align:center}
 // ?day=N plays Whisper No. N; #test plays without saving.
 // START is No. 1 (set to the launch date when Whisper joins the full set). DAYS in data.js run Monday first,
 // so WD lines the puzzles up with the real weekday (Sunday keeps the bonus).
-const START=Date.UTC(2026,11,7);
+const START=Date.UTC(2026,11,6);
 const WD=(new Date(START).getUTCDay()+6)%7;
 const dayDate=n=>new Date(START+n*864e5);
 const fmt=(n,o)=>dayDate(n).toLocaleDateString('en-GB',Object.assign({timeZone:'UTC'},o));
