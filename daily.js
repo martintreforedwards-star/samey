@@ -76,7 +76,8 @@
     { id: "twixt", name: "Twixt", href: "/twixt/", c: "#1f7a80", blurb: "Prepositions. On Skye but in Guernsey? Over or above?", isNew: true },
     { id: "doornail", name: "Doornail", href: "/doornail/", c: "#8a3d63", blurb: "Similes and metaphors. We'll burn that bridge when we come to it.", isNew: true },
     { id: "splash", name: "Splash", href: "/splash/", c: "#c8102e", blurb: "Newspaper headlines. Fill the famous front page, decode the headlinese.", isNew: true },
-    { id: "diachrony", name: "Diachrony", href: "/diachrony/", c: "#9a6b12", blurb: "Follow one word's journey through languages and meanings.", isNew: true }
+    { id: "diachrony", name: "Diachrony", href: "/diachrony/", c: "#9a6b12", blurb: "Follow one word's journey through languages and meanings.", isNew: true },
+    { id: "whisper", name: "Whisper", href: "/whisper/", c: "#56688a", blurb: "A famous saying, whispered down the line and garbled. What was first said?", isNew: true }
   ];
   /* Themes for the "Today's games" grid on the home page. Every game in GAMES should be in exactly one group;
      anything left out lands in a final "More games" group so it never disappears. */
@@ -84,7 +85,7 @@
     { name: "Meanings", note: "Synonyms, lost words and local words", ids: ["samey", "spinonym", "passe", "natter", "gaggle", "gamey"] },
     { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony"] },
     { name: "Grammar and sound", note: "Spelling, punctuation, grammar and how words sound", ids: ["dotty", "syntaxed", "twixt", "mispelt", "fixy", "phoney", "rhymey"] },
-    { name: "Books, poems and phrases", note: "Literature and figures of speech", ids: ["incipit", "versed", "forsooth", "idiomy", "doornail", "splash"] }
+    { name: "Books, poems and phrases", note: "Literature and figures of speech", ids: ["incipit", "versed", "forsooth", "idiomy", "doornail", "splash", "whisper"] }
   ];
   var WORDS = ["", "", "", "", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty"];
   var here = (location.pathname.split("/")[1] || "samey").toLowerCase();
