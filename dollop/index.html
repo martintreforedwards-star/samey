@@ -80,7 +80,7 @@ footer{margin-top:18px;text-align:center}
 <script>
 // ---- Which day is on screen ----
 // ?day=N plays Dollop No. N; #test plays without saving.
-// Preview from Wed 9 Dec 2026, which is No. 1 (reset START on launch day). DAYS in data.js run Monday first,
+// Launched Wed 9 Dec 2026, which is No. 1. DAYS in data.js run Monday first,
 // so WD lines the rounds up with the real weekday (Thu to Sat get the tougher rounds; Sunday is the boss day).
 const START=Date.UTC(2026,11,9);
 const WD=(new Date(START).getUTCDay()+6)%7;

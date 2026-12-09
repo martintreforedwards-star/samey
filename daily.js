@@ -77,17 +77,21 @@
     { id: "doornail", name: "Doornail", href: "/doornail/", c: "#8a3d63", blurb: "Similes and metaphors. We'll burn that bridge when we come to it.", isNew: true },
     { id: "splash", name: "Splash", href: "/splash/", c: "#c8102e", blurb: "Newspaper headlines. Fill the famous front page, decode the headlinese.", isNew: true },
     { id: "diachrony", name: "Diachrony", href: "/diachrony/", c: "#9a6b12", blurb: "Follow one word's journey through languages and meanings.", isNew: true },
-    { id: "whisper", name: "Whisper", href: "/whisper/", c: "#56688a", blurb: "A famous saying, whispered down the line and garbled. What was first said?", isNew: true }
+    { id: "whisper", name: "Whisper", href: "/whisper/", c: "#56688a", blurb: "A famous saying, whispered down the line and garbled. What was first said?", isNew: true },
+    { id: "tiddly", name: "Tiddly", href: "/tiddly/", c: "#8a3d86", blurb: "The tiddly words: a or an, fewer or less, give up or give in, innit.", isNew: true },
+    { id: "thee", name: "Thee", href: "/thee/", c: "#2f6b4a", blurb: "Pronouns. I or me? Who or whom? Thou, youse and the royal we.", isNew: true },
+    { id: "dollop", name: "Dollop", href: "/dollop/", c: "#9a5a16", blurb: "Measure words. A clove of garlic, a knob of butter, a firkin of beer.", isNew: true },
+    { id: "oxen", name: "Oxen", href: "/oxen/", c: "#3f5596", blurb: "The endings English forgot to lose. Mice, sang, if I were you.", isNew: true }
   ];
   /* Themes for the "Today's games" grid on the home page. Every game in GAMES should be in exactly one group;
      anything left out lands in a final "More games" group so it never disappears. */
   var GROUPS = [
-    { name: "Meanings", note: "Synonyms, lost words and local words", ids: ["samey", "spinonym", "passe", "natter", "gaggle", "gamey"] },
+    { name: "Meanings", note: "Synonyms, lost words and local words", ids: ["samey", "spinonym", "passe", "natter", "gaggle", "gamey", "dollop"] },
     { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony"] },
-    { name: "Grammar and sound", note: "Spelling, punctuation, grammar and how words sound", ids: ["dotty", "syntaxed", "twixt", "mispelt", "fixy", "phoney", "rhymey"] },
+    { name: "Grammar and sound", note: "Spelling, punctuation, grammar and how words sound", ids: ["dotty", "syntaxed", "twixt", "tiddly", "thee", "oxen", "mispelt", "fixy", "phoney", "rhymey"] },
     { name: "Books, poems and phrases", note: "Literature and figures of speech", ids: ["incipit", "versed", "forsooth", "idiomy", "doornail", "splash", "whisper"] }
   ];
-  var WORDS = ["", "", "", "", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty"];
+  var WORDS = ["", "", "", "", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty"];
   var here = (location.pathname.split("/")[1] || "samey").toLowerCase();
   var SET_KEY = "samey-set";
   /* Wordleverse players: Wordleverse links here with ?utm_source=wordleverse.net (and sends a referrer).
