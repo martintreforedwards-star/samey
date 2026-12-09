@@ -36,6 +36,7 @@ h1 svg{width:30px;height:30px;vertical-align:-5px;margin-right:6px}
 .gap{display:inline-block;min-width:3.2em;border-bottom:2.5px solid var(--accent);text-align:center;color:var(--accent);font-weight:700}
 .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 0}
 .opts button{min-height:54px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);font:700 19px/1.2 var(--head);padding:8px}
+.opts.long button{font-size:15px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .opts button.ok{border-color:var(--good);background:var(--goodbg);color:var(--good)}
 .opts button.no{border-color:var(--bad);background:var(--badbg);color:var(--bad)}
 .opts button.also{border-color:var(--good);border-style:dashed}
@@ -149,7 +150,7 @@ const tagLine=()=>`${isTest?'Test · ':''}No. ${N+1} · ${fmt(N,{weekday:'short'
 const howTo=`<details class="ex"><summary>How to play</summary><ol class="how">
   <li>Five rounds a day, all about the little words that put things in their place.</li>
   <li><b>Picture rounds:</b> where's the orange ball? Pick the word that fits.</li>
-  <li><b>Sentence rounds:</b> fill the gap. Some have more than one right answer (British and American, say): any right answer scores.</li>
+  <li><b>Sentence rounds:</b> fill the gap, or answer a question about the wider family: words that go after (<i>ago</i>), two-part ones (<i>from now on</i>) and how other languages do it. Some have more than one right answer (British and American, say): any right answer scores.</li>
   <li>One go per round. It gets trickier through the week, and Sunday is a boss day: five sentences where two answers both look right.</li></ol></details>`;
 const flagLink=i=>`<a href="/feedback/?game=twixt&type=puzzle&puzzle=${encodeURIComponent('No. '+(N+1)+' · round '+(i+1))}">Tell us</a>`;
 const fillGap=(q,w,cls)=>esc(q).replace('___',`<span class="gap"${cls?` style="color:var(--${cls})"`:''}>${w?esc(w):'&nbsp;'}</span>`);
@@ -167,7 +168,7 @@ function round(){
     ${i===0&&!answered?howTo:''}
     <div class="kind">${esc(R.k)}</div>
     ${R.pic?scene(R.pic):`<p class="q">${fillGap(R.q,answered?p:'',answered?(ok?'good':'bad'):'')}</p>`}
-    <div class="opts">${R.o.map(o=>{let c='';if(answered){if(o===R.a||(R.also.includes(o)&&o===p))c='ok';else if(R.also.includes(o))c='also';else if(o===p)c='no'}
+    <div class="opts${R.o.some(o=>o.length>12)?' long':''}">${R.o.map(o=>{let c='';if(answered){if(o===R.a||(R.also.includes(o)&&o===p))c='ok';else if(R.also.includes(o))c='also';else if(o===p)c='no'}
       return `<button class="${c}" data-o="${esc(o)}"${answered?' disabled':''}>${esc(o)}</button>`}).join('')}</div>
     ${why}
     ${answered?`<div class="btns"><button class="primary" id="nx">${i<4?'Next round':'See how you did'}</button></div>`:''}
@@ -192,7 +193,7 @@ function end(){
     <p class="muted">All the games are free and ad-free, made by one librarian in Canterbury. Enjoyed today's? <a href="https://ko-fi.com/playtheroute" target="_blank" rel="noopener" style="font-weight:700;white-space:nowrap">☕ Buy me a coffee</a></p>
   </div>
   <div class="card" style="margin-top:14px"><div class="tag">Today's rounds</div>
-    <ul class="recap">${ROUNDS.map((R,i)=>`<li>${right(i)?'🟩':'🟥'} <b>${esc(R.k)}:</b> ${R.pic?`the ball goes <span class="a">${esc(R.a)}</span>`:fillGap(R.q,R.a)}${R.also.length?` <span class="muted">(or ${R.also.map(esc).join(', ')})</span>`:''}<br><span class="muted">${esc(R.why)}</span></li>`).join('')}</ul>
+    <ul class="recap">${ROUNDS.map((R,i)=>`<li>${right(i)?'🟩':'🟥'} <b>${esc(R.k)}:</b> ${R.pic?`the ball goes <span class="a">${esc(R.a)}</span>`:R.q.includes('___')?fillGap(R.q,R.a):`${esc(R.q)} <span class="a">${esc(R.a)}</span>`}${R.also.length?` <span class="muted">(or ${R.also.map(esc).join(', ')})</span>`:''}<br><span class="muted">${esc(R.why)}</span></li>`).join('')}</ul>
     <p class="muted" style="margin-top:8px">Think one of today's is wrong? ${flagLink(0).replace('round 1','today')}.</p>
   </div>
   <div class="xg" data-sy-cards></div>`;
