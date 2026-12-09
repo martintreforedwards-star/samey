@@ -66,7 +66,10 @@ const MEAN = [
   {a: "post-", c: "after", o: ["before", "during", "against"], n: "Latin. A postscript is written after the letter."},
   {a: "retro-", c: "backwards", o: ["forwards", "again", "new"], n: "Latin. Retrospect is looking back."},
   {a: "-graphy", c: "writing, drawing", o: ["study", "measuring", "speaking"], n: "Greek <i>graphein</i>, to write: biography, geography, photography (drawing with light)."},
-  {a: "-meter", c: "measure", o: ["writing", "fear", "sound"], n: "Greek <i>metron</i>: thermometer, speedometer, perimeter."}
+  {a: "-meter", c: "measure", o: ["writing", "fear", "sound"], n: "Greek <i>metron</i>: thermometer, speedometer, perimeter."},
+  {a: "with-", c: "against, back", o: ["together", "inside", "before"], n: "Not the with of with friends: in withstand, withdraw and withhold it keeps its Old English sense of against or back."},
+  {a: "for-", c: "away, wrongly", o: ["in favour of", "before", "four times"], n: "Old English, not the for of for you: forbid, forget, forgo, forsake. Don't mix it up with fore-, before, as in foresee."},
+  {a: "ga- (Georgian)", c: "turns present into future", o: ["makes it plural", "makes it negative", "makes it polite"], n: "A prefix in front of a verb is sometimes called a preverb. In Georgian, <i>ak'etebs</i> is he does it, and adding ga- on its own makes <i>gaak'etebs</i>, he will do it."}
 ];
 
 // Round 3 · Fake affix. a = the prefix or suffix (with its hyphen), w = three words where it really is that affix,

@@ -53,7 +53,7 @@ const DAYS = [
 
   // ===== Week 2 =====
   // Mon
-  [ {k:"a or an", q:"She's ___ university lecturer.", o:["a","an"], why:"University starts with a y sound (you), so it takes a. A or an goes by sound, not by the letter."},
+  [ {k:"Other languages", q:"German anrufen means to phone. Ich rufe dich morgen ___. (I'll ring you tomorrow.)", o:["an","auf","ab","aus"], why:"Anrufen splits: the an flies off to the end of the sentence, rather like English lets you ring someone up. Linguists call these separable verbs, and the bit that splits off a preverb."},
     {k:"Phrasal verbs", q:"Could you fill ___ this form, please?", o:["in","out","on","at"], also:["out"], why:"British English fills in a form; American English fills it out. Both mean the same, so both score."},
     {k:"Quantifiers", q:"Would you like ___ tea?", o:["some","many","few","several"], why:"Some for an amount of something you can't count, like tea. Offers and requests take some, even though they're questions: would you like some?"},
     {k:"Little words, big jobs", q:"\"She was, like, really annoyed.\"", ask:"What's like doing here?", o:["hedging","comparing","enjoying","asking"], why:"This like is a discourse particle: it softens or hedges, roughly sort of, or flags up a quote (she was like, no way). Often mocked, but it does a real job."},
@@ -77,7 +77,7 @@ const DAYS = [
     {k:"Little words, big jobs", q:"\"He's got a new car, innit.\"", ask:"Here, innit stands in for…", o:["hasn't he","isn't it","isn't he","in it"], why:"Innit began as isn't it, but in London speech it became an all-purpose tag that fits any sentence. Here it does the job of hasn't he."},
     {k:"Other languages", q:"Mandarin: Wǒ hěn hǎo, nǐ ___? (I'm fine, and you?)", o:["ne","ma","le","ba"], why:"Ne asks what about…? Ma needs a full yes/no statement before it; ba suggests or softens (let's…)."} ],
   // Fri
-  [ {k:"a or an", q:"The ship sent out ___ SOS.", o:["an","a"], why:"S is said ess, which starts with a vowel sound, so an SOS. Same with an MP and an FA Cup tie. A or an follows the sound."},
+  [ {k:"Other languages", q:"German aufstehen means to get up. Ich stehe um sieben ___. (I get up at seven.)", o:["auf","an","ab","aus"], why:"The auf splits off and goes to the end, just as up carries the meaning in get up. Without it, ich stehe just means I stand."},
     {k:"Phrasal verbs", q:"I can't put ___ with that noise any longer.", o:["up","off","out","down"], why:"Put up with means tolerate: a three-part phrasal verb, two particles and all. Without the with, put up means give someone a bed."},
     {k:"Quantifiers", q:"There's ___ room in the car for one more.", o:["enough","plenty","many","several"], why:"Enough goes straight before a noun. Plenty needs of in standard English (plenty of room); plenty room is heard in Scotland and the US."},
     {k:"Spot the determiner", q:"Both teams played well.", ask:"Which word is the determiner?", spot:true, o:["Both","well","played","teams"], why:"Both goes in front of teams, so it's a determiner. Well is an adverb here, telling you how they played."},
@@ -85,13 +85,13 @@ const DAYS = [
   // Sat
   [ {k:"Articles", q:"I had ___ breakfast at seven.", o:["(nothing)","the","a"], why:"Meals in general take no article: have breakfast, have lunch. Add a word and it changes: a big breakfast, the breakfast at the hotel."},
     {k:"Phrasal verbs", q:"She takes ___ her mum: same laugh, same temper.", o:["after","to","up","over"], why:"Take after is resemble a parent or relative. Take to is start to like; take up is start a hobby; take over is seize control."},
-    {k:"Quantifiers", q:"___ of the cake has gone already.", o:["Most","Many","Few","Several"], why:"Most works with uncountables (most of the cake) and countables alike. Many, few and several need things you can count."},
+    {k:"Phrasal verbs", q:"Which of these is NOT natural English?", o:["Turn off it.","Turn it off.","Turn off the light.","Turn the light off."], why:"A particle can hop over a noun (turn the light off) but a pronoun must go first: turn it off, never turn off it. German goes further and sends its particle to the end of the clause every time."},
     {k:"Dialect", q:"Scotland: \"See ___ hill?\"", ask:"Yon hill means…", o:["that one over there","this one here","the young one","any old one"], why:"Yon is an old demonstrative, a third one beyond this and that: something away over there. It survives in standard English as yonder."},
     {k:"Other languages", q:"Japanese: Ashita wa yasumi desu ___! (Tomorrow's a day off, you know!)", o:["yo","ne","ka","no"], why:"Yo marks news for the listener: I'm telling you. Ne would ask them to agree; ka would make it a question."} ],
   // Sun (boss)
   [ {k:"Sunday boss", q:"___ a few people came: the hall was packed.", o:["Quite","Very","Too","So"], why:"Quite a few means lots, not a few. English is odd like that: a good few means plenty too."},
     {k:"Sunday boss", q:"The campfire went ___ in the rain.", o:["out","off","down","over"], why:"Fires and lights go out; alarms and bombs go off. Food goes off too, but fires never do."},
     {k:"Sunday boss", q:"There's ___ reason to worry.", o:["no","not","none","any"], why:"No is the determiner: no reason. Not needs an article (there's not a reason); none stands alone; any needs a negative (there isn't any reason)."},
-    {k:"Sunday boss", q:"We've had ___ rain than usual this autumn.", o:["less","fewer"], why:"Rain can't be counted, so less. Fewer only goes with plurals you can count: fewer storms, fewer wet days."},
+    {k:"Sunday boss", q:"German: Der Zug fährt um acht ___. (The train leaves at eight.)", o:["ab","an","aus","auf"], why:"Abfahren is depart and ankommen is arrive. The little prefix leaves its verb and ends the sentence, so you have to wait till the last word to find out what the train is doing."},
     {k:"Sunday boss", q:"German: Komm mal her!", ask:"What does mal do?", o:["softens it","means time","means twice","makes it past"], why:"Mal, short for einmal (once), softens a command: just come here a sec. Without it, Komm her! sounds sharper."} ]
 ];
