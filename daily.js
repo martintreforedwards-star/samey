@@ -89,7 +89,8 @@
   var GROUPS = [
     { name: "Meanings", note: "Synonyms, lost words and local words", ids: ["samey", "spinonym", "passe", "natter", "gaggle", "gamey", "dollop"] },
     { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony"] },
-    { name: "Grammar and sound", note: "Spelling, punctuation, grammar and how words sound", ids: ["dotty", "syntaxed", "twixt", "tiddly", "thee", "oxen", "octopi", "mispelt", "fixy", "phoney", "rhymey"] },
+    { name: "Spelling and sound", note: "Spelling, punctuation, word parts and how words sound", ids: ["dotty", "mispelt", "fixy", "phoney", "rhymey"] },
+    { name: "Grammar", note: "How sentences fit together, from prepositions to pronouns", ids: ["syntaxed", "twixt", "tiddly", "thee", "oxen", "octopi"] },
     { name: "Books, poems and phrases", note: "Literature and figures of speech", ids: ["incipit", "versed", "forsooth", "idiomy", "doornail", "splash", "whisper"] }
   ];
   var WORDS = ["", "", "", "", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty"];
