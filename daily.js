@@ -212,7 +212,31 @@
     });
     var cur = box.querySelector(".here");
     if (cur && box.scrollWidth > box.clientWidth && !box.dataset.scrolled) { box.dataset.scrolled = "1"; box.scrollLeft = Math.max(0, cur.offsetLeft - box.clientWidth / 2 + cur.offsetWidth / 2); }
+    nudgeBar(box);
     addMeta(box);
+  }
+  /* A one-off "wink" so people see the games bar scrolls: once a day, the bar glides about 80px and
+     springs back, then stays still. Skipped if the bar fits, if "reduce motion" is on, or if the
+     player touches the bar first. */
+  var NUDGE_KEY = "samey-bar-nudge";
+  function nudgeBar(box) {
+    if (box.dataset.nudged) return; box.dataset.nudged = "1";
+    if (box.scrollWidth <= box.clientWidth + 8) return;
+    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var today = new Date().toDateString(), last;
+    try { last = localStorage.getItem(NUDGE_KEY); } catch (e) {}
+    if (last === today) return;
+    var touched = false, stop = function () { touched = true; };
+    ["pointerdown", "wheel", "keydown"].forEach(function (t) { box.addEventListener(t, stop, { once: true, passive: true }); });
+    setTimeout(function () {
+      if (touched || document.hidden) return;
+      try { localStorage.setItem(NUDGE_KEY, today); } catch (e) {}
+      var start = box.scrollLeft, room = box.scrollWidth - box.clientWidth - start,
+        dist = room > 40 ? Math.min(80, room) : -Math.min(80, start); // go right if there's room, otherwise left
+      if (!dist) return;
+      box.scrollTo({ left: start + dist, behavior: "smooth" });
+      setTimeout(function () { if (!touched) box.scrollTo({ left: start, behavior: "smooth" }); }, 550);
+    }, 1200);
   }
   /* Feedback / Support links, a slim row just under the games bar. Added once per bar. */
   function icon(d) {
