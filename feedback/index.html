@@ -90,6 +90,7 @@
           <option value="Diachrony">Diachrony</option>
           <option value="Whisper">Whisper</option>
           <option value="Tiddly">Tiddly</option>
+          <option value="Thee">Thee</option>
           <option value="All / general">All / general</option>
         </select>
       </div>
@@ -171,6 +172,7 @@
   if (game === "diachrony") $("game").value = "Diachrony";
   if (game === "whisper") $("game").value = "Whisper";
   if (game === "tiddly") $("game").value = "Tiddly";
+  if (game === "thee") $("game").value = "Thee";
   const type = (q.get("type") || "").toLowerCase();
   const typeMap = { puzzle: "Puzzle issue", bug: "Bug", idea: "Idea", other: "Other" };
   if (typeMap[type]) $("type").value = typeMap[type];
@@ -202,6 +204,7 @@
   if (game === "diachrony") $("back").href = "/diachrony/";
   if (game === "whisper") $("back").href = "/whisper/";
   if (game === "tiddly") $("back").href = "/tiddly/";
+  if (game === "thee") $("back").href = "/thee/";
 
   $("fb").addEventListener("submit", async e => {
     e.preventDefault();
