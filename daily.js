@@ -88,7 +88,8 @@
     { id: "ruby", name: "Ruby", href: "/ruby/", c: "#a51d3a", blurb: "Book versus film: were Dorothy's slippers always ruby?", added: "2026-12-10" },
     { id: "fig", name: "Fig", href: "/fig/", c: "#8a3677", blurb: "Euphemisms: what does \"tired and emotional\" really mean?", added: "2026-12-10" },
     { id: "posh", name: "Posh", href: "/posh/", c: "#2a4a85", blurb: "Word-origin stories: true or myth?", added: "2026-12-10" },
-    { id: "gonzago", name: "Gonzago", href: "/gonzago/", c: "#7a2d8a", blurb: "Books inside books and plays inside plays.", added: "2026-12-10" }
+    { id: "gonzago", name: "Gonzago", href: "/gonzago/", c: "#7a2d8a", blurb: "Books inside books and plays inside plays.", added: "2026-12-10" },
+    { id: "thorn", name: "Thorn", href: "/thorn/", c: "#8a4b1c", blurb: "The letters English lost, and why it's Ye Olde.", added: "2026-12-10" }
   ];
   // A game shows "New" for 14 days after its added date, then the badge drops off by itself.
   GAMES.forEach(function (g) { if (g.added) g.isNew = (Date.now() - Date.parse(g.added)) < 14 * 864e5; });
@@ -97,7 +98,7 @@
   var GROUPS = [
     { name: "Meanings", note: "Synonyms, lost words and local words", ids: ["samey", "spinonym", "passe", "natter", "gaggle", "gamey", "dollop", "fig"] },
     { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony", "posh"] },
-    { name: "Spelling and sound", note: "Spelling, punctuation, word parts and how words sound", ids: ["dotty", "mispelt", "fixy", "phoney", "rhymey"] },
+    { name: "Spelling and sound", note: "Spelling, punctuation, word parts and how words sound", ids: ["dotty", "mispelt", "fixy", "phoney", "rhymey", "thorn"] },
     { name: "Grammar", note: "How sentences fit together, from prepositions to pronouns, plus a little logic", ids: ["syntaxed", "twixt", "tiddly", "thee", "oxen", "mote", "octopi", "ergo"] },
     { name: "Books, poems and phrases", note: "Literature, films of books and figures of speech", ids: ["incipit", "versed", "forsooth", "idiomy", "doornail", "splash", "whisper", "ruby", "gonzago"] }
   ];
