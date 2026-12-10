@@ -97,6 +97,7 @@
           <option value="Ergo">Ergo</option>
           <option value="Mote">Mote</option>
           <option value="Ruby">Ruby</option>
+          <option value="Fig">Fig</option>
           <option value="All / general">All / general</option>
         </select>
       </div>
@@ -185,6 +186,7 @@
   if (game === "ergo") $("game").value = "Ergo";
   if (game === "mote") $("game").value = "Mote";
   if (game === "ruby") $("game").value = "Ruby";
+  if (game === "fig") $("game").value = "Fig";
   const type = (q.get("type") || "").toLowerCase();
   const typeMap = { puzzle: "Puzzle issue", bug: "Bug", idea: "Idea", other: "Other" };
   if (typeMap[type]) $("type").value = typeMap[type];
@@ -223,6 +225,7 @@
   if (game === "ergo") $("back").href = "/ergo/";
   if (game === "mote") $("back").href = "/mote/";
   if (game === "ruby") $("back").href = "/ruby/";
+  if (game === "fig") $("back").href = "/fig/";
 
   $("fb").addEventListener("submit", async e => {
     e.preventDefault();
