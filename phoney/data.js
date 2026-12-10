@@ -341,3 +341,29 @@ const SENSE=[
   {t:'-ing',m:'ringing',w:['k[ing]','r[ing]','d[ing]','p[ing]'],o:'Ring, ding, ping, ting, zing: -ing rings on. King (Old English <i>cyning</i>) is no bell.'},
   {t:'scr-',m:'scraping',w:['[scr]een','[scr]ape','[scr]atch','[scr]ub'],o:'Scrape, scratch, scrub, scrawl, scrabble: scr- drags across a surface. Screen came from Old French <i>escren</i>, a protective panel.'}
 ];
+
+// Wednesday special: Sound pictures (ideophones). Words from other languages that paint a picture in sound.
+// People guess these better than chance, so the sound is the clue. w = the word, l = the language,
+// a = what it means, f = three decoys (other ideophones' meanings work well). Added 16 Dec 2026.
+const IDEO=[
+  {w:'doki doki',l:'Japanese',a:'a heart pounding',f:['something sticky','a soft drizzle','dozing off'],o:'<i>Doki doki</i> thumps like a heartbeat, from nerves or excitement. Japanese has hundreds of these doubled sound words.'},
+  {w:'kira kira',l:'Japanese',a:'glittering',f:['munching','plodding','a loud laugh'],o:'<i>Kira kira</i> is twinkling and glittering: the Japanese Twinkle, Twinkle, Little Star begins <i>kira kira hikaru</i>.'},
+  {w:'kiláŋ-kiláŋ',l:'Gbaya (Central Africa)',a:'zigzagging',f:['standing perfectly still','slurping','snoring'],o:'Gbaya, spoken in the Central African Republic and Cameroon, uses <i>kiláŋ-kiláŋ</i> for a zigzagging motion. Light, quick, back and forth.'},
+  {w:'fuwa fuwa',l:'Japanese',a:'soft and fluffy',f:['hard and spiky','loud and clanging','wet and slimy'],o:'<i>Fuwa fuwa</i>: candyfloss, pillows, fresh snow. The soft f and w do the work.'},
+  {w:'cwaka',l:'Xhosa (South Africa)',a:'total silence',f:['a sudden crash','fast running','bubbling water'],o:'In Xhosa, <i>cwaka</i> means to be silent. The c is a click, which is about as quiet as a sound gets.'},
+  {w:'gera gera',l:'Japanese',a:'a loud belly laugh',f:['a polite giggle','a whisper','a sigh'],o:'<i>Gera gera</i> is a big guffaw. A small giggle is <i>kusu kusu</i>: the hard g makes the laugh bigger.'},
+  {w:'loɓoto-loɓoto',l:'Gbaya (Central Africa)',a:'big animals plodding through mud',f:['a bird darting','leaves rustling','a door knock'],o:'Heavy, voiced sounds for heavy, slow movement: in West and Central African languages, b and d sounds tend to suggest big and heavy.'},
+  {w:'banjjak banjjak',l:'Korean',a:'twinkling',f:['crawling slowly','gulping','hopping'],o:'<i>Banjjak banjjak</i> (반짝반짝) is how Korean children sing Twinkle, Twinkle, Little Star.'},
+  {w:'zaa zaa',l:'Japanese',a:'pouring rain',f:['light drizzle','a cat purring','a whisper'],o:'<i>Zaa zaa</i> is heavy, pouring rain. Light drizzle is <i>shito shito</i>: buzzing z for a downpour, soft sh for a sprinkle.'},
+  {w:'kpuk',l:'Gbaya (Central Africa)',a:'a rap on the door',f:['a long sigh','a slow stroll','a soft pillow'],o:'Short, sharp and over in an instant: <i>kpuk</i> is a single knock.'},
+  {w:'eonggeum eonggeum',l:'Korean',a:'crawling slowly',f:['hopping quickly','sparkling','a heart racing'],o:'<i>Eonggeum eonggeum</i> (엉금엉금) is a tortoise-like crawl. A rabbit hops <i>kkangchung kkangchung</i>.'},
+  {w:'shiin',l:'Japanese',a:'dead silence',f:['a ringing bell','a sizzle','a scream'],o:'<i>Shiin</i> is the sound of silence, used in manga when a room goes quiet. A sound word for no sound at all.'},
+  {w:'gqi',l:'Xhosa (South Africa)',a:'suddenly appearing',f:['slowly fading','gently rocking','sinking'],o:'<i>Gqi</i>, with a click at the start, means to suddenly appear: a pop of sound for a pop into view.'},
+  {w:'beta beta',l:'Japanese',a:'sticky',f:['fluffy','sparkling','crunchy'],o:'<i>Beta beta</i> is sticky or clingy, for hands, sweat or an over-affectionate couple.'},
+  {w:'kkangchung kkangchung',l:'Korean',a:'hopping, like a rabbit',f:['crawling','swimming','sleeping'],o:'<i>Kkangchung kkangchung</i> (깡충깡충) bounces along. Repeating the word makes it a series of hops.'},
+  {w:'pika pika',l:'Japanese',a:'flashing and sparkling',f:['squishy','grumbling','dozing'],o:'<i>Pika pika</i> is a flash or sparkle, which is how a certain electric yellow mouse got his name.'},
+  {w:'bhuxe',l:'Xhosa (South Africa)',a:'standing motionless',f:['dancing','falling over','splashing'],o:'In Xhosa, <i>bhuxe</i> means to stand stock-still. Xhosa often brings these words in with <i>thi</i>, say: he said bhuxe.'},
+  {w:'uto uto',l:'Japanese',a:'nodding off',f:['shouting','sprinting','sneezing'],o:'<i>Uto uto</i> is drifting into a doze, perhaps on the train home. Soft vowels, no hard edges.'},
+  {w:'busu busu',l:'Tamil (South India)',a:'soft and bushy',f:['sharp and thin','hot and dry','loud and fast'],o:'Tamil has special words used only in pairs, like <i>busu busu</i>, soft and bushy. On its own, busu means nothing.'},
+  {w:'peko peko',l:'Japanese',a:'starving hungry',f:['full to bursting','fast asleep','wide awake'],o:'<i>Onaka ga peko peko</i>: my tummy is peko peko, I\'m starving. The stomach sounds empty.'}
+];
