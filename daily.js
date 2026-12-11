@@ -93,7 +93,8 @@
     { id: "gonna", name: "Gonna", href: "/gonna/", c: "#0f7c79", blurb: "Squashed words, from o'clock to fo'c'sle.", added: "2026-12-10" },
     { id: "selador", name: "Selador", href: "/selador/", c: "#3a4ea6", blurb: "Sound and meaning: why does kiki look spiky?", added: "2026-12-10" },
     { id: "namesake", name: "Namesake", href: "/namesake/", c: "#1d5fa8", blurb: "Places and things named after people.", added: "2026-12-11" },
-    { id: "fillum", name: "Fillum", href: "/fillum/", c: "#b5414f", blurb: "Sounds that sneak in, from hampster to fillum.", added: "2026-12-11" }
+    { id: "fillum", name: "Fillum", href: "/fillum/", c: "#b5414f", blurb: "Sounds that sneak in, from hampster to fillum.", added: "2026-12-11" },
+    { id: "lilt", name: "Lilt", href: "/lilt/", c: "#8e44ad", blurb: "Stress, tune and pauses: I never said SHE stole it.", added: "2026-12-11" }
   ];
   // A game shows "New" for 14 days after its added date, then the badge drops off by itself.
   GAMES.forEach(function (g) { if (g.added) g.isNew = (Date.now() - Date.parse(g.added)) < 14 * 864e5; });
@@ -102,7 +103,7 @@
   var GROUPS = [
     { name: "Meanings", note: "Synonyms, lost words and local words", ids: ["samey", "spinonym", "passe", "natter", "gaggle", "gamey", "dollop", "fig"] },
     { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony", "posh", "namesake"] },
-    { name: "Spelling and sound", note: "Spelling, punctuation, word parts and how words sound", ids: ["dotty", "mispelt", "fixy", "phoney", "rhymey", "thorn", "gonna", "fillum", "selador"] },
+    { name: "Spelling and sound", note: "Spelling, punctuation, word parts and how words sound", ids: ["dotty", "mispelt", "fixy", "phoney", "rhymey", "thorn", "gonna", "fillum", "selador", "lilt"] },
     { name: "Grammar", note: "How sentences fit together, from prepositions to pronouns, plus a little logic", ids: ["syntaxed", "twixt", "tiddly", "thee", "oxen", "mote", "octopi", "ergo"] },
     { name: "Books, poems and phrases", note: "Literature, films of books and figures of speech", ids: ["incipit", "versed", "forsooth", "idiomy", "doornail", "splash", "whisper", "ruby", "gonzago"] }
   ];
