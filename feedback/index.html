@@ -47,6 +47,10 @@
   button:disabled { opacity: .6; cursor: default; }
   .status { margin: 12px 0 0; min-height: 1.5em; color: var(--error); }
   .back { display: inline-block; margin-top: 20px; color: var(--accent); }
+  .nudge { display: none; margin: 12px 0 0; padding: 12px; border: 1px solid var(--accent); border-radius: 10px; }
+  .nudge p { margin: 0 0 10px; }
+  .nudge .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .nudge .plain { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
   .thanks { display: none; text-align: center; }
   .thanks h2 { margin: 0 0 8px; }
 </style>
@@ -146,6 +150,13 @@
 
     <p style="margin:0 0 14px;color:var(--muted);font-size:.9rem">What we do with your message: <a href="/privacy/" style="color:var(--accent)">privacy</a>.</p>
     <button id="send" type="submit">Send</button>
+    <div class="nudge" id="nudge" role="alert">
+      <p><b>No email?</b> Then we can't tell you when it's sorted, or ask what you meant. Add one?</p>
+      <div class="two">
+        <button id="addEmail" type="button">Add my email</button>
+        <button id="sendAnyway" type="button" class="plain">Send without</button>
+      </div>
+    </div>
     <p class="status" id="status" role="status"></p>
   </form>
 
@@ -272,10 +283,15 @@
   if (game === "hamlet") $("back").href = "/hamlet/";
   if (game === "lexicon") $("back").href = "/lexicon/";
 
+  let skipNudge = false;
+  $("addEmail").addEventListener("click", () => { $("nudge").style.display = "none"; $("send").style.display = ""; $("email").focus(); });
+  $("sendAnyway").addEventListener("click", () => { skipNudge = true; $("nudge").style.display = "none"; $("send").style.display = ""; $("send").click(); });
   $("fb").addEventListener("submit", async e => {
     e.preventDefault();
     const msg = $("message").value.trim();
     if (!msg) { $("status").textContent = "Please write a message first."; return; }
+    // No email: ask once, so we can reply. Still optional.
+    if (!$("email").value.trim() && !skipNudge) { $("nudge").style.display = "block"; $("send").style.display = "none"; return; }
     $("status").textContent = "";
     $("send").disabled = true;
     $("send").textContent = "Sending…";
