@@ -103,6 +103,7 @@
           <option value="Thorn">Thorn</option>
           <option value="Gonna">Gonna</option>
           <option value="Selador">Selador</option>
+          <option value="Namesake">Namesake</option>
           <option value="All / general">All / general</option>
         </select>
       </div>
@@ -197,6 +198,7 @@
   if (game === "thorn") $("game").value = "Thorn";
   if (game === "gonna") $("game").value = "Gonna";
   if (game === "selador") $("game").value = "Selador";
+  if (game === "namesake") $("game").value = "Namesake";
   const type = (q.get("type") || "").toLowerCase();
   const typeMap = { puzzle: "Puzzle issue", bug: "Bug", idea: "Idea", other: "Other" };
   if (typeMap[type]) $("type").value = typeMap[type];
@@ -241,6 +243,7 @@
   if (game === "thorn") $("back").href = "/thorn/";
   if (game === "gonna") $("back").href = "/gonna/";
   if (game === "selador") $("back").href = "/selador/";
+  if (game === "namesake") $("back").href = "/namesake/";
 
   $("fb").addEventListener("submit", async e => {
     e.preventDefault();
