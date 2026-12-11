@@ -327,10 +327,26 @@
     });
     var rest = GAMES.filter(function (g) { return !seen[g.id]; });
     if (rest.length) groups.push({ name: "More games", games: rest });
+    // Each theme folds away (an accordion). The page remembers which ones you open or close;
+    // otherwise the first theme with games still to play starts open.
+    var openKey = "samey-groups-open", openSaved = {};
+    try { openSaved = JSON.parse(localStorage.getItem(openKey) || "{}") || {}; } catch (e) {}
+    var firstToPlay = null;
+    groups.forEach(function (gr) { if (!firstToPlay && gr.games.some(function (g) { return !s.g[g.id]; })) firstToPlay = gr.name; });
+    if (!firstToPlay && groups.length) firstToPlay = groups[0].name;
     groups.forEach(function (gr) {
-      var sec = el("section", "sy-gsec"), gh = el("div", "sy-gsh"), h = el("h3", null, gr.name);
+      var sec = el("details", "sy-gsec"), gh = el("summary", "sy-gsh"), h = el("h3", null, gr.name);
       var played = gr.games.filter(function (g) { return s.g[g.id]; }).length;
-      gh.append(h, el("span", null, played + "/" + gr.games.length));
+      var fresh = gr.games.filter(function (g) { return g.isNew && !s.g[g.id]; }).length;
+      var meta = el("span", "sy-gsmeta");
+      if (fresh) meta.append(el("span", "sy-newb", fresh + " new"));
+      meta.append(el("span", "sy-gscount", played + "/" + gr.games.length), el("span", "sy-gschev"));
+      meta.lastChild.setAttribute("aria-hidden", "true");
+      gh.append(h, meta);
+      sec.open = gr.name in openSaved ? !!openSaved[gr.name] : gr.name === firstToPlay;
+      sec.addEventListener("toggle", function () {
+        try { var o = JSON.parse(localStorage.getItem(openKey) || "{}") || {}; o[gr.name] = sec.open; localStorage.setItem(openKey, JSON.stringify(o)); } catch (e) {}
+      });
       sec.append(gh);
       if (gr.note) sec.append(el("p", "sy-gsnote", gr.note));
       var grid = el("div", "sy-gcards");
@@ -383,11 +399,17 @@
       ".sy-ghead span{font-weight:700;color:" + T + ";font-size:.95rem}" +
       ".sy-gprog{height:8px;border-radius:999px;background:" + L + ";overflow:hidden}" +
       ".sy-gprog span{display:block;height:100%;background:" + T + ";border-radius:999px;transition:width .4s}" +
-      ".sy-gsec{display:flex;flex-direction:column;gap:8px;margin-top:10px}" +
-      ".sy-gsh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}" +
+      ".sy-gsec{border-bottom:1px solid " + L + "}" +
+      ".sy-gsec[open]{padding-bottom:12px}" +
+      ".sy-gsh{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:48px;padding:6px 0;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}" +
+      ".sy-gsh::-webkit-details-marker{display:none}" +
+      ".sy-gsh:focus-visible{outline:2px solid " + T + ";outline-offset:2px;border-radius:6px}" +
       ".sy-gsh h3{margin:0;font-family:var(--display,inherit);font-weight:800;font-size:1.15rem;color:" + I + "}" +
-      ".sy-gsh span{font-size:.85rem;font-weight:700;color:" + M + "}" +
-      ".sy-gsnote{margin:-6px 0 2px;font-size:.85rem;color:" + M + "}" +
+      ".sy-gsmeta{display:flex;align-items:center;gap:8px;flex:none}" +
+      ".sy-gscount{font-size:.85rem;font-weight:700;color:" + M + "}" +
+      ".sy-gschev{width:9px;height:9px;margin:0 4px 4px 2px;border-right:2.2px solid " + M + ";border-bottom:2.2px solid " + M + ";transform:rotate(45deg);transition:transform .2s}" +
+      ".sy-gsec[open] .sy-gschev{transform:rotate(-135deg);margin-bottom:-4px}" +
+      ".sy-gsnote{margin:0 0 10px;font-size:.85rem;color:" + M + "}" +
       ".sy-gcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}" +
       ".sy-gcard{display:flex;flex-direction:column;gap:6px;min-height:118px;padding:14px;border-radius:14px;border:1px solid " + L + ";background:" + S + ";color:" + I + ";text-decoration:none}" +
       ".sy-gcard:hover{border-color:" + I + "}" +
@@ -413,7 +435,7 @@
       ".sy-scard .sy-tick{width:22px;height:22px;stroke:" + OK + "}" +
       ".sy-scard.done .sy-gst{color:" + OK + "}" +
       "@media (min-width:480px){.sy-srow{grid-template-columns:repeat(3,minmax(0,1fr))}.sy-scard{min-height:118px}}" +
-      "@media (prefers-reduced-motion:reduce){.sy-gprog span{transition:none}}";
+      "@media (prefers-reduced-motion:reduce){.sy-gprog span,.sy-gschev{transition:none}}";
     var st = document.createElement("style"); st.textContent = css; document.head.append(st);
   }
   function renderNav() {
