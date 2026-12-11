@@ -143,8 +143,8 @@ const PUZZLES = {
  ]
 };
 
-const LABEL={sneaked:'Sneaked',eggcorn:'Eggcorn',shuffle:'Shuffle',danglers:'Danglers',garden:'Garden Path · Boss round'};
-const ASK={sneaked:'Which past tense is made up?',eggcorn:'Which phrase has been misheard?',shuffle:'Put the words back in order',danglers:'What does it literally say?',garden:'What does it actually mean?'};
+const LABEL={sneaked:'Sneaked',eggcorn:'Eggcorn',shuffle:'Shuffle',danglers:'Danglers',slot:'Slot',garden:'Garden Path · Boss round'};
+const ASK={sneaked:'Which past tense is made up?',eggcorn:'Which phrase has been misheard?',shuffle:'Put the words back in order',danglers:'What does it literally say?',slot:"Which one can't fill the gap?",garden:'What does it actually mean?'};
 
 const NEW_SNEAKED = [
   {opts:['think → thunk','drink → drank','sink → sank','shrink → shrank'],reveal:'Thunk is the sound of something landing. The past of think is thought.'},
@@ -426,6 +426,34 @@ const NEW_DANGLERS = [
   {sentence:'Wriggling on the hook, the fisherman looked at the worm.',opts:['The fisherman was wriggling on the hook','The worm was on the hook','The fisherman caught a fish','The worm escaped'],reveal:'Bad day to be a fisherman.'},
   {sentence:'Sticky and sweet, my little brother ate the candyfloss.',opts:['My little brother was sticky and sweet','The candyfloss was sticky','My brother bought candyfloss','The candyfloss had run out'],reveal:'To be fair, he might be both.'}
 ];
+// Slot rounds (slot and filler, after the linguists' tagmeme): every gap is a slot that only some words can fill.
+// opts[0] is the one that CAN'T fill it. From Sat 12 Dec 2026 a Slot round swaps in on Tuesdays (for Sneaked),
+// Thursdays (for Eggcorn) and Saturdays (for Danglers), so earlier days and saved results don't change.
+const NEW_SLOT = [
+  {sentence:'___ barked all night.',opts:['Quickly','The dog','Rover','It'],reveal:'The gap is the subject slot: it wants a noun, a name or a pronoun. Quickly is an adverb.'},
+  {sentence:'The children ___ the cake.',opts:['happy','ate','loved','iced'],reveal:'A verb slot: ate, loved and iced all fit. Happy is an adjective.'},
+  {sentence:'She lives ___ the station.',opts:['quickly','near','behind','opposite'],reveal:'That slot wants a preposition: near, behind, opposite.'},
+  {sentence:'We arrived ___.',opts:['the station','late','early','yesterday'],reveal:"Arrive can't take an object: we arrived at the station."},
+  {sentence:'It was ___ cold.',opts:['much','very','bitterly','quite'],reveal:'Much goes with comparatives (much colder), not plain adjectives.'},
+  {sentence:'___ students passed.',opts:['Every','Most','Few','All'],reveal:'Every wants a singular noun: every student passed.'},
+  {sentence:"I'd like ___ water.",opts:['a few','some','more','a little'],reveal:'Water is uncountable: some, more, a little. A few needs a plural.'},
+  {sentence:'He ___ swim.',opts:['to','can','must','will'],reveal:'A modal slot: can, must, will. "He to swim" is not a sentence.'},
+  {sentence:'They have ___ the film.',opts:['saw','seen','watched','loved'],reveal:'After have, a past participle: seen. Saw is the simple past.'},
+  {sentence:'She is ___ than her sister.',opts:['tallest','taller','older','kinder'],reveal:'Than wants a comparative. Tallest is a superlative.'},
+  {sentence:'The ___ man sat down.',opts:['very','old','tired','tall'],reveal:'Very needs an adjective after it: the very old man.'},
+  {sentence:'Give ___ the book.',opts:['I','me','her','them'],reveal:'An object slot: me, her, them. I is for subjects.'},
+  {sentence:"I'm looking forward to ___ you.",opts:['see','seeing','meeting','visiting'],reveal:'Here to is a preposition, so it wants an -ing form.'},
+  {sentence:'She made him ___.',opts:['to laugh','laugh','cry','wait'],reveal:'After make someone, the bare verb: made him laugh. (But: he was made to laugh.)'},
+  {sentence:"Let's meet ___ Monday.",opts:['in','on','next','this'],reveal:'On Monday, next Monday, this Monday. In is for months: in May.'},
+  {sentence:'He ran ___ the road.',opts:['among','along','across','down'],reveal:'Among needs a group: among the trees.'},
+  {sentence:'She seems ___.',opts:['happily','happy','tired','nice'],reveal:'Seem is a linking verb: it wants an adjective, not an adverb.'},
+  {sentence:'___ book is this?',opts:['Who','Whose','Which','What'],reveal:'Before a noun you need a determiner: whose, which, what. Who stands alone.'},
+  {sentence:'The film was ___.',opts:['boringly','boring','great','long'],reveal:'After was, an adjective. Boringly is an adverb.'},
+  {sentence:'Can you lend me ___ pen?',opts:['an','a','your','that'],reveal:'A or an goes by the next sound: a pen, an apple.'},
+  {sentence:'They ___ to the beach every summer.',opts:['goes','go','went','drive'],reveal:'They needs go, not goes.'},
+  {sentence:'I ___ my homework yesterday.',opts:['have done','did','finished','forgot'],reveal:"Yesterday pins it to the simple past. Have done can't take yesterday."}
+];
+
 const NEW_GARDEN = [
   {sentence:'The old man the boat.',opts:['Older people are crewing the boat','An old man owns a boat','The boat is very old','An old man is in the boat'],reveal:'"The old" are the people and "man" is the verb: they crew the boat.'},
   {sentence:'The complex houses married and single soldiers and their families.',opts:['The building is home to soldiers and their families','Some houses are complicated','Soldiers get married in complex houses','Families build complicated houses'],reveal:'"Complex" is the building and "houses" is what it does.'},
@@ -534,6 +562,9 @@ const POOL={};
 for(const t of TYPES){ const extra={sneaked:NEW_SNEAKED,eggcorn:NEW_EGGCORN,shuffle:NEW_SHUFFLE,danglers:NEW_DANGLERS}[t];
   POOL[t]=[...LAUNCH_ORDER.map(d=>PUZZLES[d].find(r=>r.type===t)), ...extra.map(r=>Object.assign({type:t},r))]; }
 POOL.garden=[PUZZLES[7].find(r=>r.type==='garden'), ...NEW_GARDEN.map(r=>Object.assign({type:'garden'},r))];
+POOL.slot=NEW_SLOT.map(r=>Object.assign({type:'slot'},r));
+const SLOT_FROM=Math.round((Date.UTC(2026,11,12)-Date.UTC(2026,9,17))/864e5);   // Sat 12 Dec 2026
+const SLOT_DAYS={2:[0,0],4:[1,1],6:[3,2]};   // weekday: [which round it replaces, its place in the week's three]
 const START=Date.UTC(2026,9,17);
 const dayDate=n=>new Date(START+n*864e5);   // read with UTC getters
 const keyOf=n=>{const d=dayDate(n);return d.getUTCFullYear()+'-'+String(d.getUTCMonth()+1).padStart(2,'0')+'-'+String(d.getUTCDate()).padStart(2,'0')};
@@ -543,6 +574,8 @@ const fmt=(n,o)=>dayDate(n).toLocaleDateString('en-GB',Object.assign({timeZone:'
 const mixPick=(j,L,r,R)=>(j%L+Math.ceil(Math.floor(j/L)*r/R))%L;
 function roundsFor(n){
   const rs=TYPES.map((t,r)=>POOL[t][mixPick(n,POOL[t].length,r,TYPES.length)]);
+  const sd=n>=SLOT_FROM&&SLOT_DAYS[dayDate(n).getUTCDay()];
+  if(sd) rs[sd[0]]=POOL.slot[(Math.floor((n-SLOT_FROM)/7)*3+sd[1])%POOL.slot.length];
   if(dayDate(n).getUTCDay()===0) rs.push(POOL.garden[(Math.floor((n+6)/7)-1)%POOL.garden.length]);
   return rs;
 }
