@@ -24,6 +24,10 @@ def text_of(gid):
     # drop the shared bits every page has, so they don't count as content
     out = re.sub(r"<style>.*?</style>", " ", out, flags=re.S)
     out = re.sub(r"<head>.*?</head>", " ", out, flags=re.S)
+    # drop the no-JavaScript list of other games, so game names like Thorn or Incipit don't count
+    out = re.sub(r"<noscript>.*?</noscript>", " ", out, flags=re.S)
+    # drop Samey's "close" synonym lists: they're puzzle words, not terms the player meets
+    out = re.sub(r'\bclose:"[^"]*"', " ", out)
     # keep the right answer but drop the wrong options, so a decoy word doesn't count as the game using it
     out = re.sub(r"\bo:\[(\"(?:[^\"\\]|\\.)*\")(?:,\s*\"(?:[^\"\\]|\\.)*\")*\]", r"o:[\1]", out)
     return out

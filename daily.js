@@ -434,9 +434,9 @@
     var spot = document.querySelector(".sy-bar") || document.querySelector(".sy-grid");
     if (!spot) return;
     var msg;
-    if (m === 10) { var n = 31 - d; msg = n === 1 ? "🎁 Something festive opens tomorrow: the samey.uk Advent calendar" : "🎁 The samey.uk Advent calendar opens in " + n + " days. Take a peek"; }
-    else if (d <= 24) msg = "🎄 Advent door " + d + " is open. Today's festive word round →";
-    else msg = "🎄 All 24 Advent doors are open. Catch up on any you missed →";
+    if (m === 10) { var n = 31 - d; msg = n === 1 ? "🎁 Advent calendar opens tomorrow →" : "🎁 Advent calendar opens in " + n + " days →"; }
+    else if (d <= 24) msg = "🎄 Advent door " + d + " is open →";
+    else msg = "🎄 All 24 Advent doors are open →";
     var box = el("div", "sy-advent"), a = el("a", null, msg), x = el("button", null, "×");
     a.href = "/advent/"; x.type = "button"; x.setAttribute("aria-label", "Hide for today");
     x.onclick = function () { try { localStorage.setItem(hideKey, dayKey(new Date())); } catch (e) {} box.remove(); };
@@ -449,7 +449,7 @@
     });
     if (!document.getElementById("sy-advent-css")) {
       var st = document.createElement("style"); st.id = "sy-advent-css";
-      st.textContent = ".sy-advent{display:flex;align-items:center;gap:6px;margin:0 0 10px;padding:4px 4px 4px 14px;border-radius:12px;background:#7a4a3a;color:#fff;font-family:var(--body,inherit);font-size:.92rem;font-weight:700;box-shadow:0 0 14px 2px rgba(214,40,40,.45);position:relative;overflow:hidden;isolation:isolate}" +
+      st.textContent = ".sy-advent{display:flex;align-items:center;gap:4px;margin:0 0 6px;padding:2px 2px 2px 12px;border-radius:10px;background:#7a4a3a;color:#fff;font-family:var(--body,inherit);font-size:.85rem;font-weight:700;box-shadow:0 0 8px 1px rgba(214,40,40,.35);position:relative;overflow:hidden;isolation:isolate}" +
         ".sy-advent::before{content:'';position:absolute;top:0;left:0;bottom:0;width:300%;z-index:-1;background:linear-gradient(90deg,#1b7a45,#d62828,#1b7a45,#d62828);will-change:transform;animation:sy-adv-shift 3s ease-in-out infinite alternate;pointer-events:none}" +
         "@keyframes sy-adv-shift{from{transform:translateX(0)}to{transform:translateX(-50%)}}" +
         ".sy-advent::after{content:'';position:absolute;top:0;bottom:0;left:0;width:30%;z-index:0;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);will-change:transform;animation:sy-adv-shine 4s ease-in-out infinite;pointer-events:none}" +
@@ -458,9 +458,9 @@
         "@keyframes sy-adv-twinkle{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:1;transform:scale(1.15)}}" +
         ".sy-advent a,.sy-advent button{position:relative;z-index:1}" +
         "@media (prefers-reduced-motion:reduce){.sy-advent::before,.sy-advent::after,.sy-adv-star{animation:none}.sy-advent::after{display:none}.sy-adv-star{opacity:.6}}" +
-        ".sy-advent a{flex:1;color:#fff;text-decoration:none;padding:8px 0;line-height:1.3}" +
+        ".sy-advent a{flex:1;min-width:0;color:#fff;text-decoration:none;padding:5px 0;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}" +
         ".sy-advent a:hover{text-decoration:underline}" +
-        ".sy-advent button{flex:none;width:36px;height:36px;border:0;border-radius:8px;background:rgba(255,255,255,.15);color:#fff;font-size:20px;line-height:1;cursor:pointer}" +
+        ".sy-advent button{flex:none;width:30px;height:30px;border:0;border-radius:8px;background:rgba(255,255,255,.15);color:#fff;font-size:17px;line-height:1;cursor:pointer}" +
         ".sy-advent a:focus-visible,.sy-advent button:focus-visible{outline:3px solid #fff;outline-offset:2px}";
       document.head.append(st);
     }
@@ -479,17 +479,17 @@
     if (!spot) return;
     var box = el("div", "sy-idea"), a = el("a"), x = el("button", null, "×");
     a.href = "/ideas/?from=" + encodeURIComponent(here);
-    a.append(el("span", "sy-idea-bulb", "💡"), el("span", null, "Got an idea for a new word game? "), el("b", null, "Tell me →"));
+    a.append(el("span", "sy-idea-bulb", "💡"), el("span", null, "Got a game idea? "), el("b", null, "Tell me →"));
     x.type = "button"; x.setAttribute("aria-label", "Hide this for now");
     x.onclick = function () { try { localStorage.setItem(hideKey, String(Date.now() + 30 * 864e5)); } catch (e) {} box.remove(); };
     box.append(a, x);
     if (!document.getElementById("sy-idea-css")) {
       var st = document.createElement("style"); st.id = "sy-idea-css";
-      st.textContent = ".sy-idea{display:flex;align-items:center;gap:4px;margin:0 0 10px;padding:2px 2px 2px 12px;border:1px dashed rgba(127,127,127,.45);border-radius:12px;font-family:var(--body,inherit);font-size:.9rem}" +
-        ".sy-idea a{flex:1;color:inherit;text-decoration:none;padding:8px 0;line-height:1.3}" +
+      st.textContent = ".sy-idea{display:flex;align-items:center;gap:4px;margin:0 0 6px;padding:0 2px 0 12px;border:1px dashed rgba(127,127,127,.45);border-radius:10px;font-family:var(--body,inherit);font-size:.85rem}" +
+        ".sy-idea a{flex:1;min-width:0;color:inherit;text-decoration:none;padding:5px 0;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}" +
         ".sy-idea a span{opacity:.85}.sy-idea a .sy-idea-bulb{opacity:1;margin-right:6px}.sy-idea a b{white-space:nowrap}" +
         ".sy-idea a:hover b{text-decoration:underline}" +
-        ".sy-idea button{flex:none;width:36px;height:36px;border:0;border-radius:8px;background:transparent;color:inherit;opacity:.6;font-size:20px;line-height:1;cursor:pointer}" +
+        ".sy-idea button{flex:none;width:30px;height:30px;border:0;border-radius:8px;background:transparent;color:inherit;opacity:.6;font-size:17px;line-height:1;cursor:pointer}" +
         ".sy-idea button:hover{opacity:1}.sy-idea a:focus-visible,.sy-idea button:focus-visible{outline:2px solid currentColor;outline-offset:2px}";
       document.head.append(st);
     }
