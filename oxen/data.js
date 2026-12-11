@@ -165,5 +165,48 @@ const DAYS = [
     {k:"Sunday boss", q:"They have ___ gold!", o:["struck","stricken","striked","strook"], why:"Struck. Stricken survives only as an adjective: grief-stricken."},
     {k:"Sunday boss", q:"Which of these is still a strong verb?", o:["fly (flew)","help","climb","laugh"], why:"Fly, flew, flown. Help (holp) and climb (clomb) went weak long ago."},
     {k:"Sunday boss", q:"Which plural is a double plural?", o:["children","oxen","mice","geese"], why:"Children: childer plus -en. Oxen has just the one ending; mice and geese change the vowel."},
-    {k:"Sunday boss", q:"\"He need not come.\" Why no -s on need?", o:["need is acting like a modal, like must","it's subjunctive","it's a typo","it's plural"], why:"In negatives and questions, need can act like must and can: no -s. Need he come? sounds old-fashioned but is correct."} ]
+    {k:"Sunday boss", q:"\"He need not come.\" Why no -s on need?", o:["need is acting like a modal, like must","it's subjunctive","it's a typo","it's plural"], why:"In negatives and questions, need can act like must and can: no -s. Need he come? sounds old-fashioned but is correct."} ],
+  // ===== Week 5: same ending, different sounds (allomorphs) =====
+  // Mon
+  [ {k:"Odd plurals", q:"One woman, two ___.", o:["women","womans","womens","womyn"], why:"The same vowel change as man and men, though in women you hear it in the first syllable: 'wimmin'."},
+    {k:"Strong verbs", q:"We ___ in the sea all afternoon.", o:["swam","swum","swimmed","swim"], why:"Swim, swam, swum. Swum for the simple past is common in dialect, but swam is standard."},
+    {k:"Ending sounds", q:"Cats, dogs, horses. Which plural ending is said 'iz'?", o:["horses","cats","dogs","none of them"], why:"The plural -s has three sounds: s after voiceless sounds (cats), z after voiced ones (dogs), and iz after hissing sounds (horses). One ending, three shapes: linguists call them allomorphs."},
+    {k:"Leftover endings", q:"The -th in warmth and length turns an adjective into…", o:["a noun","a verb","a plural","an adverb"], why:"Warm to warmth, long to length, strong to strength. The ending survives, but it rarely makes new words now."},
+    {k:"Other languages", q:"Spanish water is feminine, yet it's el agua, not la agua. Why?", o:["la turns to el before a stressed a sound","agua is masculine","it's a mistake","el is plural"], why:"La agua would run two stressed a sounds together, so el steps in: el agua fría (still feminine). One word, two shapes."} ],
+  // Tue
+  [ {k:"Odd plurals", q:"Two coins of one penny each are two…", o:["pennies","pence","pennys","penn"], also:["pence"], why:"Pennies for the coins, pence for the amount (it costs two pence). Both are old plurals of penny, so both score."},
+    {k:"Strong verbs", q:"She ___ a whole glass of water.", o:["drank","drunk","drinked","drunked"], why:"Drink, drank, drunk. Like sing, sang, sung."},
+    {k:"Ending sounds", q:"Which of these ends in a t sound?", o:["fished","buzzed","played","hummed"], why:"-ed is said t after voiceless sounds (fished), d after voiced ones (buzzed, played, hummed), and id after t or d (hunted)."},
+    {k:"Gender", q:"A female tiger is a…", o:["tigress","tigerine","tigeress","she-tiger"], why:"-ess comes from French, as in lioness and actress, though many -ess words are fading."},
+    {k:"Other languages", q:"Welsh: cath (cat), but fy nghath (my cat). The change at the start is…", o:["a mutation","a plural","a prefix","a misprint"], why:"Welsh changes a word's first sound after certain words: ei gath (his cat), ei chath (her cat), fy nghath. Each is a different shape of the same word."} ],
+  // Wed
+  [ {k:"Odd plurals", q:"One fungus, two ___.", o:["fungi","fungae","fungusi","fungen"], why:"Latin -us becomes -i, like cactus and cacti. Funguses is fine too."},
+    {k:"Strong verbs", q:"The phone ___ twice, then stopped.", o:["rang","rung","ringed","ranged"], why:"Ring, rang, rung. Ringed comes from the other ring, to put a ring on: the birds were ringed."},
+    {k:"Ending sounds", q:"In which word does -ed add a whole extra syllable?", o:["wanted","walked","rained","hoped"], why:"After t or d, -ed becomes 'id': want-id. Otherwise it just adds a t or d sound: walkt, raind, hopet."},
+    {k:"Leftover endings", q:"Whom, him and them all end in -m. It's a leftover of…", o:["an old case ending","a plural","the past tense","a feminine ending"], why:"Old English marked the dative with -m: hwām became whom, and him has been him all along."},
+    {k:"Other languages", q:"French: le garçon, but l'homme. Le becomes l' before…", o:["a vowel sound","a capital letter","a male noun","a long word"], why:"Just like a and an: one word, two shapes, chosen by the sound that comes next. The h in homme is silent."} ],
+  // Thu
+  [ {k:"Odd plurals", q:"One crisis, two ___.", o:["crises","crisises","crisi","crisae"], why:"Greek -is becomes -es, said 'cry-seez'. Thesis and analysis work the same way."},
+    {k:"Strong verbs", q:"He ___ on my foot on the dance floor.", o:["trod","treaded","trodden","tread"], why:"Tread, trod, trodden. Treaded is for tyres."},
+    {k:"Ending sounds", q:"Which plural ends in a z sound?", o:["bags","caps","books","chiefs"], why:"Bags ends in a voiced g, so the s is voiced too: 'bagz'. Caps, books and chiefs end in voiceless sounds, so a plain s."},
+    {k:"Gender", q:"In old legal language, an executrix is…", o:["a female executor","a female executioner","a female judge","a lawyer's clerk"], why:"Latin -trix marks a woman: executrix, aviatrix. Dominatrix is about the only one still common."},
+    {k:"Other languages", q:"Italian: il libro (the book), but lo zio (the uncle). Lo is used before…", o:["z, and s + consonant","vowels","family words","plurals"], why:"Italian's 'the' changes shape with the next sound: il libro, lo zio, lo studente, l'amico."} ],
+  // Fri
+  [ {k:"Odd plurals", q:"One phenomenon, two ___.", o:["phenomena","phenomenons","phenomenae","phenomenas"], why:"Greek -on becomes -a, like criterion and criteria."},
+    {k:"Strong verbs", q:"The lake ___ solid overnight.", o:["froze","freezed","frozen","frore"], why:"Freeze, froze, frozen. Frore is a real old form, though: Milton's 'the parching air burns frore'."},
+    {k:"Ending sounds", q:"Which one sounds like the odd one out?", o:["buzzed","kissed","missed","wished"], why:"Buzzed ends in a d sound. The others end in t, because s and sh are voiceless."},
+    {k:"Mood", q:"If it ___ not for you, I'd be lost.", o:["were","was","be","is"], also:["was"], why:"If it were not for is the subjunctive, for something that isn't so. Was is everyday speech, so both score."},
+    {k:"Other languages", q:"German: der Mann, die Männer. The dots on the ä show…", o:["the same change as man and men","stress","a silent letter","a long vowel"], why:"Umlaut: the same old vowel change that gave English men, feet and mice."} ],
+  // Sat
+  [ {k:"Odd plurals", q:"One thief, two ___.", o:["thieves","thiefs","thieven","thiefes"], why:"f turns to v, as in wife and wives. Chiefs and roofs never made the switch."},
+    {k:"Strong verbs", q:"St George ___ the dragon.", o:["slew","slain","slewed","slayn"], why:"Slay, slew, slain. Slayed has crept in too, especially in the slang sense: she slayed it."},
+    {k:"Ending sounds", q:"The judge's, Mum's, Jack's. Which 's is said 'iz'?", o:["the judge's","Mum's","Jack's","none of them"], why:"The possessive 's follows the plural rule: 'iz' after hissing and hushing sounds like j, s, z, sh and ch."},
+    {k:"Leftover endings", q:"An apron was once a napron. Where did the n go?", o:["to the a, making an","it fell silent","to the plural","to French"], why:"A napron was heard as an apron. Adder (a nadder) and umpire (a noumpere) split the same way."},
+    {k:"Other languages", q:"Japanese counts pens ippon, nihon, sanbon. The changing ending is…", o:["one counter in different shapes","three different words","a plural marker","a tense ending"], why:"The counter -hon (for long things) shifts to -pon or -bon, depending on the number before it."} ],
+  // Sun
+  [ {k:"Sunday boss", q:"One ending with several sound-shapes, like -s said s, z or iz. Linguists call these…", o:["allomorphs","homophones","allophones","synonyms"], why:"Allo- means other, morph means form. Allophones are the same idea for single sounds."},
+    {k:"Sunday boss", q:"Went is the past of go. A swap to a completely different word is called…", o:["suppletion","ablaut","umlaut","elision"], why:"Went was borrowed from wend. Be, is and was work the same way: different words standing in for one."},
+    {k:"Sunday boss", q:"Sing, sang, sung changes the vowel to show tense. That's called…", o:["ablaut","umlaut","suppletion","liaison"], why:"Ablaut is the vowel swap behind strong verbs. Umlaut is what gave us mouse and mice."},
+    {k:"Sunday boss", q:"Wife, wives. Why does the f turn to v?", o:["Old English voiced f between vowels","French spelling","a printers' rule","no reason"], why:"In Old English, f between vowels was said v. The plural wīfas had its f between vowels, so it voiced. Leaf, knife and wolf did the same."},
+    {k:"Sunday boss", q:"Turkish evler (houses) but kitaplar (books). Why -ler or -lar?", o:["vowel harmony","gender","case","stress"], why:"Turkish endings match the vowels of the word: front vowels take -ler, back vowels -lar."} ]
 ];
