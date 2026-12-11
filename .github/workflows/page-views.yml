@@ -1,0 +1,26 @@
+name: Page views
+
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "How many days back"
+        default: "30"
+  schedule:
+    - cron: "17 6 * * *"
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch page views from Cloudflare
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          DAYS: ${{ inputs.days }}
+        run: python3 .github/scripts/page_views.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: page-views
+          path: page-views.csv
