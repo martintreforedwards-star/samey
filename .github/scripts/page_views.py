@@ -35,7 +35,13 @@ for i in range(1, DAYS + 1):
         continue
     for row in out["data"]["viewer"]["accounts"][0]["rumPageloadEventsAdaptiveGroups"]:
         d = row["dimensions"]
-        key = (d["requestHost"], d["requestPath"] or "/")
+        host = d["requestHost"] or ""
+        if not host.endswith("samey.uk"):
+            continue  # skip other sites, e.g. playtheroute.uk
+        path = d["requestPath"] or "/"
+        if "." not in path.rsplit("/", 1)[-1] and not path.endswith("/"):
+            path += "/"  # count /versed and /versed/ together
+        key = ("samey.uk", path)
         views, visits = totals.get(key, (0, 0))
         totals[key] = (views + row["count"], visits + row["sum"]["visits"])
 
