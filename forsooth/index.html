@@ -83,6 +83,7 @@ footer{margin-top:18px;text-align:center}
 .ord .mt{text-align:left;padding-left:44px}
 .ord .mt[data-c]::after{top:50%;left:12px;right:auto;transform:translateY(-50%);width:24px;height:24px;line-height:24px;font-size:13px}
 .ord .val{display:block;font-weight:400;font-size:14px;color:var(--muted)}
+.notice{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:15px}
 .ordask{font-weight:600;text-align:center;margin:4px 0 12px}
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
@@ -91,11 +92,16 @@ footer{margin-top:18px;text-align:center}
 <main>
   <header><h1><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="14" fill="#7a1f3d"/><g fill="#f7f2ee"><circle cx="32" cy="19" r="8"/><circle cx="44.4" cy="28" r="8"/><circle cx="39.6" cy="42.6" r="8"/><circle cx="24.4" cy="42.6" r="8"/><circle cx="19.6" cy="28" r="8"/></g><circle cx="32" cy="32" r="9" fill="#b7862a"/><circle cx="32" cy="32" r="4" fill="#7a1f3d"/></svg>Forsooth</h1><div class="pips" id="pips" aria-hidden="true"></div></header>
   <nav class="sy-bar" aria-label="Games"></nav>
+  <div id="notice"></div>
   <div id="test"></div>
   <div id="app"></div>
   <footer><p class="muted"><a href="/feedback/?game=forsooth">Send feedback</a> · <a href="/support/?game=forsooth">Support the games</a></p></footer>
 </main>
 <script src="data.js"></script>
+<script>
+// Temporary notice about the Red herring wording fix. Shows until the end of Mon 14 Dec 2026, then disappears by itself.
+if(Date.now()<Date.UTC(2026,11,15))document.getElementById('notice').innerHTML='<p class="notice"><b>Sorry!</b> On some days the Red herring round said \u201cThree are Shakespeare\u201d when the three lines were really by someone else (Marlowe, Donne or Ben Jonson this week). The answers were right, but the question wasn\u2019t. It now names the right writer \u2013 thanks to the player who spotted it.</p>';
+</script>
 <script>
 // ---- Which day is on screen ----
 // Preview: today's puzzle depends on the weekday (see data.js). ?day=N plays Forsooth No. N; #test plays without saving.
@@ -164,7 +170,8 @@ function play(){
     body=`<div class="saying">${esc(R.d.t)}</div>${optBtns(R.opts,R.d.c,i,answered)}`;
     note=R.d.n;
   }else if(R.type==='odd'){
-    sub=D.x.f.includes('Chaucer')?'Three of these are Chaucer. Which isn’t?':'Three are Shakespeare, word for word. One is a misquote or an impostor. Which?';
+    // The question must match the day's set: f says what the three share (Shakespeare word for word, Marlowe, Donne, Jonson, The Tempest...).
+    sub=/exactly as Shakespeare/.test(D.x.f)?'Three are Shakespeare, word for word. One is a misquote or an impostor. Which?':'Three of these are '+D.x.f+'. Which isn’t?';
     body=`${optBtns(R.opts,R.d.odd,i,answered).replace('opts two','opts')}`;
     note=`The other three are ${R.d.f}. ${R.d.n}`;
   }else if(R.type==='order'){
