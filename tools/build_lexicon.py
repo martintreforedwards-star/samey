@@ -17,7 +17,7 @@ ids = [g for g, _ in games]
 def text_of(gid):
     folder = "" if gid == "samey" else gid
     out = ""
-    for f in ("index.html", "data.js"):
+    for f in ("index.html", "data.js", "rounds.js", "themes.js", "puzzles.js"):
         p = os.path.join(ROOT, folder, f)
         if os.path.exists(p):
             out += open(p, encoding="utf-8").read() + "\n"
@@ -28,7 +28,9 @@ def text_of(gid):
     out = re.sub(r"<noscript>.*?</noscript>", " ", out, flags=re.S)
     # drop Samey's "close" synonym lists: they're puzzle words, not terms the player meets
     out = re.sub(r'\bclose:"[^"]*"', " ", out)
-    # keep the right answer but drop the wrong options, so a decoy word doesn't count as the game using it
+    # where a question names its answer in a:"...", the option list is all decoys plus that answer, so drop it
+    out = re.sub(r'(\ba:"(?:[^"\\]|\\.)*",\s*)o:\[[^\]]*\]', r"\1", out)
+    # elsewhere the answer comes first: keep it but drop the wrong options, so a decoy word doesn't count as the game using it
     out = re.sub(r"\bo:\[(\"(?:[^\"\\]|\\.)*\")(?:,\s*\"(?:[^\"\\]|\\.)*\")*\]", r"o:[\1]", out)
     return out
 
