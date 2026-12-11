@@ -96,7 +96,8 @@
     { id: "fillum", name: "Fillum", href: "/fillum/", c: "#b5414f", blurb: "Sounds that sneak in, from hampster to fillum.", added: "2026-12-11" },
     { id: "lilt", name: "Lilt", href: "/lilt/", c: "#8e44ad", blurb: "Stress, tune and pauses: I never said SHE stole it.", added: "2026-12-11" },
     { id: "worser", name: "Worser", href: "/worser/", c: "#c4661f", blurb: "Comparing: comfier, further, and the most unkindest cut.", added: "2026-12-11" },
-    { id: "fork", name: "Fork", href: "/fork/", c: "#2d6a8c", blurb: "One sentence, two readings: who had the binoculars?", added: "2026-12-11" }
+    { id: "fork", name: "Fork", href: "/fork/", c: "#2d6a8c", blurb: "One sentence, two readings: who had the binoculars?", added: "2026-12-11" },
+    { id: "folderol", name: "Fol-de-rol", href: "/folderol/", c: "#3e6b2a", blurb: "Words from folk songs, shanties and carols.", added: "2026-12-11" }
   ];
   // A game shows "New" for 14 days after its added date, then the badge drops off by itself.
   GAMES.forEach(function (g) { if (g.added) g.isNew = (Date.now() - Date.parse(g.added)) < 14 * 864e5; });
@@ -107,7 +108,7 @@
     { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony", "posh", "namesake"] },
     { name: "Spelling and sound", note: "Spelling, punctuation, word parts and how words sound", ids: ["dotty", "mispelt", "fixy", "phoney", "rhymey", "thorn", "gonna", "fillum", "selador", "lilt"] },
     { name: "Grammar", note: "How sentences fit together, from prepositions to pronouns, plus a little logic", ids: ["syntaxed", "twixt", "tiddly", "thee", "oxen", "mote", "octopi", "ergo", "worser", "fork"] },
-    { name: "Books, poems and phrases", note: "Literature, films of books and figures of speech", ids: ["incipit", "versed", "forsooth", "idiomy", "doornail", "splash", "whisper", "ruby", "gonzago"] }
+    { name: "Books, poems and phrases", note: "Literature, films of books and figures of speech", ids: ["incipit", "versed", "forsooth", "idiomy", "doornail", "splash", "whisper", "ruby", "gonzago", "folderol"] }
   ];
   var WORDS = ["", "", "", "", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty"];
   var here = (location.pathname.split("/")[1] || "samey").toLowerCase();
