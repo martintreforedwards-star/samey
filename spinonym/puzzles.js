@@ -506,7 +506,8 @@ const QUIZ = [
   {ex:"Sandwich, after the Earl of Sandwich", a:"Eponym", o:["Toponym","Eponym","Pseudonym","Aptronym"], why:"Eponym: a word named after a person.", id:"eponym"},
   {ex:"Spoon + fork = spork · Smoke + fog = smog", a:"Portmanteau", o:["Portmanteau","Compound word","Clipping","Acronym"], why:"Portmanteau: two words blended into one.", id:"portmanteau"},
   {ex:"Laser, said as a word", a:"Acronym", o:["Initialism","Acronym","Backronym","Clipping"], why:"Acronym: initials said as a word.", id:"acronym"},
-  {ex:"Gym, from gymnasium", a:"Clipping", o:["Clipping","Hypocorism","Acronym","Back-formation"], why:"Clipping: a word shortened by cutting part off.", id:"clipping"}
+  {ex:"Gym, from gymnasium", a:"Clipping", o:["Clipping","Hypocorism","Acronym","Back-formation"], why:"Clipping: a word shortened by cutting part off.", id:"clipping"},
+  {ex:"“Welsh”, from Old English for ‘foreigner’, for the people who call themselves Cymry", a:"Xenonym", o:["Endonym","Xenonym","Demonym","Pseudonym"], why:"Xenonym: a name given to a people by outsiders, often an unflattering one.", id:"xenonym"}
 ];
 
 // Easter eggs, in the order they unlock. One per perfect bonus round, at most one a day.
