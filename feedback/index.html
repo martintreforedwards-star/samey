@@ -112,6 +112,7 @@
           <option value="Shades">Shades</option>
           <option value="Gift">Gift</option>
           <option value="Hamlet">Hamlet</option>
+          <option value="Lexicon">Lexicon</option>
           <option value="All / general">All / general</option>
         </select>
       </div>
@@ -215,6 +216,7 @@
   if (game === "shades") $("game").value = "Shades";
   if (game === "gift") $("game").value = "Gift";
   if (game === "hamlet") $("game").value = "Hamlet";
+  if (game === "lexicon") $("game").value = "Lexicon";
   const type = (q.get("type") || "").toLowerCase();
   const typeMap = { puzzle: "Puzzle issue", bug: "Bug", idea: "Idea", other: "Other" };
   if (typeMap[type]) $("type").value = typeMap[type];
@@ -268,6 +270,7 @@
   if (game === "shades") $("back").href = "/shades/";
   if (game === "gift") $("back").href = "/gift/";
   if (game === "hamlet") $("back").href = "/hamlet/";
+  if (game === "lexicon") $("back").href = "/lexicon/";
 
   $("fb").addEventListener("submit", async e => {
     e.preventDefault();

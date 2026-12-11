@@ -115,6 +115,8 @@
   ];
   var WORDS = ["", "", "", "", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty"];
   var here = (location.pathname.split("/")[1] || "samey").toLowerCase();
+  // Shared with pages that list the games themselves (the Lexicon and its audit page).
+  window.SameyGames = { games: GAMES, groups: GROUPS };
   var SET_KEY = "samey-set";
   /* Wordleverse players: Wordleverse links here with ?utm_source=wordleverse.net (and sends a referrer).
      Remember that for 60 days, so those players see a small "rate it on Wordleverse" line on result screens.
@@ -271,9 +273,11 @@
     var row = el("div", "sy-meta"), g = encodeURIComponent(here);
     var fb = el("a"); fb.href = "/feedback/?game=" + g;
     fb.append(icon("M4 5h16v11H9l-5 4z"), el("span", null, "Feedback"));
+    var lx = el("a"); lx.href = "/lexicon/" + (here === "lexicon" ? "" : "?game=" + g);
+    lx.append(icon("M5 4h10a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4zM5 16a4 4 0 0 1 4-4h10"), el("span", null, here === "lexicon" ? "Lexicon" : "Terms"));
     var sp = el("a", "sy-support"); sp.href = "/support/?game=" + g;
     sp.append(icon("M12 20s-7-4.4-9.2-8.6A4.8 4.8 0 0 1 12 6.6a4.8 4.8 0 0 1 9.2 4.8C19 15.6 12 20 12 20z"), el("span", null, "Support the games"));
-    row.append(fb, sp);
+    if (here === "lexicon") row.append(fb, sp); else row.append(fb, lx, sp);
     box.parentNode.insertBefore(row, box.nextSibling);
   }
   /* "New here? Start with these three": a small starter route above the full grid, so 21 games isn't daunting.

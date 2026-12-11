@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lexicon</title>
+<meta name="description" content="Every language term in the samey.uk games, in plain English: from ablaut and allomorph to zombie rules, with examples and the games where you'll meet them.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://samey.uk/lexicon/">
+<meta property="og:site_name" content="Samey and friends">
+<meta property="og:title" content="Lexicon: the words behind the word games">
+<meta property="og:description" content="From allomorph to zombie rule: every term in the samey.uk games, in plain English.">
+<meta property="og:image" content="https://samey.uk/lexicon/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="/lexicon/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1b1a17;--muted:#625f57;--line:#e4e0d6;--accent:#1f7a6d;--deep:#14403a;--chip:#eeebe2;--head:"Fraunces",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--bg:#111110;--card:#1b1a18;--ink:#f1eee7;--muted:#aaa59a;--line:#33312c;--accent:#6fcfbf;--deep:#f2c27a;--chip:#262521}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:680px;margin:0 auto;padding:16px 16px 48px}
+header{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+h1{font-family:var(--head);font-size:32px;margin:0;line-height:1}
+h1 svg{width:32px;height:32px;vertical-align:-6px;margin-right:6px}
+.lede{color:var(--muted);margin:0 0 14px}
+.search{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit}
+.search:focus{outline:3px solid var(--accent);outline-offset:1px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.chips button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font:600 14px/1.2 inherit;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--deep);border-color:var(--deep);color:var(--bg)}
+.az{display:flex;flex-wrap:wrap;gap:2px;margin:6px 0 14px}
+.az a{min-width:26px;text-align:center;padding:3px 0;border-radius:6px;color:var(--accent);font-weight:700;text-decoration:none;font-size:14px}
+.az a:hover{background:var(--chip)}
+.az span{min-width:26px;text-align:center;padding:3px 0;color:var(--line);font-weight:700;font-size:14px}
+.gamebar{background:var(--chip);border-radius:12px;padding:10px 14px;margin:0 0 14px;font-size:15px}
+.count{color:var(--muted);font-size:14px;margin:0 0 8px}
+.letter{font-family:var(--head);font-size:26px;margin:22px 0 6px;color:var(--accent);scroll-margin-top:12px}
+.term{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 10px;scroll-margin-top:12px}
+.term h2{font-family:var(--head);font-size:21px;margin:0 0 4px;line-height:1.25}
+.term h2 a{color:inherit;text-decoration:none}
+.term p{margin:0}
+.term .ex{color:var(--muted);font-style:italic;margin-top:4px}
+.played{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;font-size:13px;color:var(--muted)}
+.played a{--c:var(--accent);display:inline-block;padding:3px 10px;border-radius:999px;font-weight:700;font-size:13px;text-decoration:none;color:var(--ink);background:color-mix(in srgb,var(--c) 16%,var(--card));border:1px solid color-mix(in srgb,var(--c) 40%,var(--card))}
+.term:target{outline:3px solid var(--accent)}
+.empty{color:var(--muted);text-align:center;padding:30px 0}
+footer{margin-top:24px;text-align:center;color:var(--muted);font-size:15px}
+a{color:var(--accent)}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+</head>
+<body>
+<main>
+  <header><h1><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="12" fill="#14403a"/><path d="M14 18c6-3 12-3 18 1v29c-6-4-12-4-18-1z" fill="#f3efe4"/><path d="M50 18c-6-3-12-3-18 1v29c6-4 12-4 18-1z" fill="#d9f0ea"/><path d="M38 26h7M38 32h7M38 38h5" stroke="#1f7a6d" stroke-width="2.4" stroke-linecap="round"/><path d="M19 26h7M19 32h7" stroke="#f2a541" stroke-width="2.4" stroke-linecap="round"/></svg>Lexicon</h1></header>
+  <nav class="sy-bar" aria-label="Games"></nav>
+  <p class="lede">The words behind the word games: every language term in the samey.uk games, in plain English, with an example and the games where you'll meet it.</p>
+  <input class="search" id="q" type="search" placeholder="Search, e.g. allomorph, rhyme, false friend" aria-label="Search the Lexicon" autocomplete="off">
+  <div class="chips" id="groups" role="group" aria-label="Filter by section"></div>
+  <nav class="az" id="az" aria-label="Jump to letter"></nav>
+  <div id="gamebar"></div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div id="list"></div>
+  <footer>
+    <p>Dotty and Spinonym have their own detailed guides: the <a href="/dotty/glossary.html">mark glossary</a> and the <a href="/spinonym/glossary.html">-nym glossary</a>.</p>
+    <p>Missing a word, or think one's wrong? <a href="/feedback/?game=lexicon">Tell us</a> · <a href="/support/?game=lexicon">Support the games</a></p>
+  </footer>
+</main>
+<script src="terms.js"></script>
+<script src="/daily.js"></script>
+<script>
+(function(){
+  const SG=window.SameyGames||{games:[],groups:[]};
+  const GAME={};SG.games.forEach(g=>GAME[g.id]=g);
+  const GROUP_OF={};SG.groups.forEach(gr=>gr.ids.forEach(id=>GROUP_OF[id]=gr.name));
+  const $=s=>document.querySelector(s);
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const slug=t=>t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const fold=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+  const sortKey=t=>fold(t).replace(/^[^a-z]+/,'');
+  const terms=TERMS.slice().sort((a,b)=>sortKey(a.t).localeCompare(sortKey(b.t)));
+  const params=new URLSearchParams(location.search);
+  let game=params.get('game'); if(game&&!GAME[game])game=null;
+  let group=null,query='';
+
+  // Section chips
+  const gwrap=$('#groups');
+  [{name:'All'}].concat(SG.groups).forEach(gr=>{
+    const b=document.createElement('button');b.type='button';b.textContent=gr.name;
+    b.setAttribute('aria-pressed',gr.name==='All'?'true':'false');
+    b.onclick=()=>{group=gr.name==='All'?null:gr.name;gwrap.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));draw()};
+    gwrap.append(b);
+  });
+  $('#q').addEventListener('input',e=>{query=fold(e.target.value.trim());draw()});
+
+  function shown(){
+    return terms.filter(o=>{
+      if(game&&!o.g.includes(game))return false;
+      if(group&&!o.g.some(id=>GROUP_OF[id]===group))return false;
+      if(query&&!(fold(o.t+' '+o.d+' '+o.ex+' '+o.k.join(' ')).includes(query)))return false;
+      return true;
+    });
+  }
+  function draw(){
+    const list=shown();
+    $('#gamebar').innerHTML=game?`<div class="gamebar">Terms you'll meet in <b>${esc(GAME[game].name)}</b>. <a href="./">Show the whole Lexicon</a> · <a href="${GAME[game].href}">Back to ${esc(GAME[game].name)}</a></div>`:'';
+    $('#count').textContent=list.length===terms.length?`${terms.length} terms`:`${list.length} of ${terms.length} terms`;
+    let html='',cur='';const letters=new Set();
+    list.forEach(o=>{
+      const L=sortKey(o.t)[0].toUpperCase();
+      if(L!==cur){cur=L;letters.add(L);html+=`<h2 class="letter" id="letter-${L}">${L}</h2>`}
+      const chips=o.g.filter(id=>GAME[id]).map(id=>`<a href="${GAME[id].href}" style="--c:${GAME[id].c}">${esc(GAME[id].name)}</a>`).join('');
+      html+=`<article class="term" id="${slug(o.t)}"><h2><a href="#${slug(o.t)}">${esc(o.t)}</a></h2><p>${esc(o.d)}</p>${o.ex?`<p class="ex">${esc(o.ex)}</p>`:''}${chips?`<div class="played">Played in ${chips}</div>`:''}</article>`;
+    });
+    $('#list').innerHTML=html||'<p class="empty">No terms match that. Try another word, or <a href="/feedback/?game=lexicon">suggest one</a>.</p>';
+    $('#az').innerHTML='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(L=>letters.has(L)?`<a href="#letter-${L}">${L}</a>`:`<span aria-hidden="true">${L}</span>`).join('');
+  }
+  draw();
+  if(location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "210d8562172a4416bc59877612814183"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

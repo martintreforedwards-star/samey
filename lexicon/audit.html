@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Games audit</title>
+<link rel="icon" href="/lexicon/favicon.svg" type="image/svg+xml">
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1b1a17;--muted:#625f57;--line:#e4e0d6;--accent:#1f7a6d;--red:#c92a2a;--amber:#b7791f;--green:#2b8a3e;--chip:#eeebe2}
+@media (prefers-color-scheme:dark){:root{--bg:#111110;--card:#1b1a18;--ink:#f1eee7;--muted:#aaa59a;--line:#33312c;--accent:#6fcfbf;--red:#ff8787;--amber:#f2c27a;--green:#8ce99a;--chip:#262521}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:16px 14px 48px}
+h1{margin:0 0 4px;font-size:26px}h2{margin:28px 0 8px;font-size:19px}
+.muted{color:var(--muted)}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:760px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{position:sticky;top:0;background:var(--chip);cursor:pointer;white-space:nowrap;font-size:13px}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:0}
+.red{color:var(--red);font-weight:700}.amber{color:var(--amber);font-weight:700}.green{color:var(--green)}
+.terms{font-size:13px;color:var(--muted);max-width:420px}
+.summary{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.summary div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.summary b{display:block;font-size:22px}
+ol li,ul li{margin:4px 0}
+a{color:var(--accent)}
+code{background:var(--chip);padding:1px 5px;border-radius:4px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Games audit</h1>
+  <p class="muted">Not linked from the site. Built live from each game's own files every time it opens, so it can't go stale. Click a heading to sort.</p>
+  <div class="summary" id="summary"></div>
+
+  <h2>Every game</h2>
+  <div class="wrap"><table id="t"><thead><tr>
+    <th data-k="name">Game</th><th data-k="group">Section</th><th data-k="start">No. 1</th>
+    <th data-k="stock">Days of puzzles</th><th data-k="repeat">Repeats from</th><th data-k="left">Days left</th>
+    <th data-k="nterms">Terms</th><th data-k="how">How it's counted</th>
+  </tr></thead><tbody></tbody></table></div>
+  <p class="muted">Red: repeats within 14 days. Amber: within 30. Repeat dates are worked out only for games that take each whole day from one list of days. Older games that build each day from separate round lists (each recycling at its own pace), or keep their puzzles inside index.html, are marked "check by hand", with their list sizes.</p>
+
+  <h2>Overlaps: terms in four or more games</h2>
+  <ul id="overlap"></ul>
+
+  <h2>Terms in just one game</h2>
+  <p class="muted" id="single"></p>
+
+  <h2>Adding a new game: checklist</h2>
+  <ol>
+    <li>Add the game to <code>GAMES</code> and its section's <code>ids</code> in <code>daily.js</code>, with an <code>added</code> date for the New badge.</li>
+    <li>Add its folder and <code>data.js</code> to <code>PRECACHE</code> in <code>sw.js</code> and bump <code>VERSION</code>.</li>
+    <li>Add it to the feedback form (<code>feedback/index.html</code>: the option and the two <code>if (game === …)</code> lines) and to the home page's noscript list.</li>
+    <li>Add any new terms to <code>tools/lexicon_terms.py</code>, then run <code>python3 tools/build_lexicon.py</code> to rebuild the Lexicon.</li>
+    <li>Open this page and check the new game's row: terms, days of puzzles and repeat date.</li>
+  </ol>
+</main>
+<script src="terms.js"></script>
+<script src="/daily.js"></script>
+<script>
+(async function(){
+  const SG=window.SameyGames||{games:[],groups:[]};
+  const GROUP_OF={};SG.groups.forEach(gr=>gr.ids.forEach(id=>GROUP_OF[id]=gr.name));
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const today=new Date();const T0=Date.UTC(today.getFullYear(),today.getMonth(),today.getDate());
+  const fmt=ms=>new Date(ms).toLocaleDateString('en-GB',{timeZone:'UTC',day:'numeric',month:'short',year:'numeric'});
+  const termsOf=id=>TERMS.filter(o=>o.g.includes(id)).map(o=>o.t);
+  async function get(u){try{const r=await fetch(u,{cache:'no-store'});return r.ok?await r.text():null}catch(e){return null}}
+
+  async function inspect(g){
+    const dir=g.id==='samey'?'/':'/'+g.id+'/';
+    const html=await get(dir+'index.html')||await get(dir)||'';
+    const m=html.match(/START\s*=\s*Date\.UTC\((\d+)\s*,\s*(\d+)\s*,\s*(\d+)\)/);
+    const start=m?Date.UTC(+m[1],+m[2],+m[3]):null;
+    const data=await get(dir+'data.js');
+    let stock=null,how='check by hand';
+    if(data){
+      const names=[...data.matchAll(/^\s*const\s+([A-Za-z_]\w*)\s*=\s*\[/gm)].map(x=>x[1]);
+      try{
+        const lens=new Function(data+';return {'+names.map(n=>n+':'+n+'.length').join(',')+'};')();
+        const sizes=Object.entries(lens).map(([k,n])=>k+' '+n).join(', ');
+        // Only games that take the whole day from one list, DAYS[(N+WD)%DAYS.length], have a single repeat date.
+        if(lens.DAYS!=null&&/DAYS\[\(N\+WD\)%DAYS\.length\]/.test(html)){stock=lens.DAYS;how='one list of days';}
+        else how='mixes its own rounds: check by hand ('+sizes+')';
+      }catch(e){how='data.js could not be read here';}
+    }else how='puzzles inside index.html: check by hand';
+    const repeat=start!=null&&stock!=null?start+stock*864e5:null;
+    const left=repeat!=null?Math.round((repeat-T0)/864e5):null;
+    return {id:g.id,name:g.name,c:g.c,href:g.href,group:GROUP_OF[g.id]||'More games',start,stock,repeat,left,how,terms:termsOf(g.id),nterms:termsOf(g.id).length};
+  }
+
+  const rows=await Promise.all(SG.games.map(inspect));
+  const tbody=document.querySelector('#t tbody');
+  let sortK='left',dir=1;
+  function cls(l){return l==null?'':l<=14?'red':l<=30?'amber':'green'}
+  function draw(){
+    const v=rows.slice().sort((a,b)=>{const x=a[sortK],y=b[sortK];if(x==null&&y==null)return 0;if(x==null)return 1;if(y==null)return -1;return (x>y?1:x<y?-1:0)*dir});
+    tbody.innerHTML=v.map(r=>`<tr>
+      <td><span class="dot" style="background:${r.c}"></span><a href="${r.href}">${esc(r.name)}</a></td>
+      <td>${esc(r.group)}</td>
+      <td class="n">${r.start!=null?fmt(r.start):'–'}</td>
+      <td class="n">${r.stock??'–'}</td>
+      <td class="n">${r.repeat!=null?fmt(r.repeat):'–'}</td>
+      <td class="n ${cls(r.left)}">${r.left??'–'}</td>
+      <td><b>${r.nterms}</b><div class="terms">${esc(r.terms.join(', '))}</div></td>
+      <td class="terms">${esc(r.how)}</td></tr>`).join('');
+  }
+  document.querySelectorAll('th').forEach(th=>th.onclick=()=>{const k=th.dataset.k;dir=sortK===k?-dir:1;sortK=k;draw()});
+  draw();
+
+  const soon=rows.filter(r=>r.left!=null&&r.left<=14).length,amber=rows.filter(r=>r.left!=null&&r.left>14&&r.left<=30).length,hand=rows.filter(r=>r.stock==null).length;
+  document.getElementById('summary').innerHTML=`<div><b>${rows.length}</b>games</div><div><b>${TERMS.length}</b>Lexicon terms</div><div><b class="red">${soon}</b>repeat within 14 days</div><div><b class="amber">${amber}</b>within 30 days</div><div><b>${hand}</b>to check by hand</div>`;
+  const name=id=>(SG.games.find(g=>g.id===id)||{name:id}).name;
+  document.getElementById('overlap').innerHTML=TERMS.filter(o=>o.g.length>=4).sort((a,b)=>b.g.length-a.g.length).map(o=>`<li><b>${esc(o.t)}</b> (${o.g.length}): ${esc(o.g.map(name).join(', '))}</li>`).join('');
+  document.getElementById('single').textContent=TERMS.filter(o=>o.g.length===1).map(o=>o.t+' ('+name(o.g[0])+')').join(' · ');
+})();
+</script>
+</body>
+</html>
