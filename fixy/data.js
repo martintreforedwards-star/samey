@@ -34,7 +34,14 @@ const PRE = [
   {s: "accurate", c: "in", o: ["un", "dis", "im"], n: "In- before a vowel stays in-: inaccurate, inactive, inedible."},
   {s: "mortal", c: "im", o: ["un", "in", "dis"], n: "Im- before m, as in immature and immobile."},
   {s: "legitimate", c: "il", o: ["un", "in", "dis"], n: "Il- before l again."},
-  {s: "resistible", c: "ir", o: ["un", "in", "dis"], n: "Ir- before r. Irresistible is far more common than its positive."}
+  {s: "resistible", c: "ir", o: ["un", "in", "dis"], n: "Ir- before r. Irresistible is far more common than its positive."},
+  {s: "aerobic", c: "an", o: ["a", "un", "in"], n: "Greek a- (not) becomes an- before a vowel, just like a and an: atypical, but anaerobic."},
+  {s: "typical", c: "a", o: ["an", "in", "dis"], n: "Greek a- before a consonant. Before a vowel it would be an-, as in anaerobic. Untypical exists too."},
+  {s: "relate", c: "cor", o: ["con", "com", "col"], n: "Con- (with) changes shape to match the next sound: correlate, collect, compose. Same prefix, four forms."},
+  {s: "lateral", c: "col", o: ["con", "com", "cor"], n: "Con- becomes col- before l: collateral, collaborate, collide."},
+  {s: "firm", c: "af", o: ["ad", "ac", "ap"], n: "Latin ad- (to) copies the next consonant: affirm, appoint, accompany. Linguists call these shapes allomorphs."},
+  {s: "point", c: "ap", o: ["ad", "ac", "af"], n: "Ad- becomes ap- before p: appoint, approve, append."},
+  {s: "company", c: "ac", o: ["ad", "af", "ap"], n: "Ad- becomes ac- before c: accompany, accuse, accord."}
 ];
 
 // Round 2 · What does it mean? a = the prefix or suffix, c = its meaning, o = three wrong meanings, n = note.

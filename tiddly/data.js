@@ -165,5 +165,48 @@ const DAYS = [
     {k:"Sunday boss", q:"Gran was completely taken ___ by the scam.", o:["in","on","up","over"], why:"Taken in means fooled. Taken on is hired; taken up is started; taken over is controlled."},
     {k:"Sunday boss", q:"We stayed at ___ hotel by the sea.", o:["a","an"], also:["an"], why:"A hotel is standard, since the h is sounded. An hotel survives in older British usage, so both score."},
     {k:"Sunday boss", q:"German: Komm doch mit!", ask:"What does doch do here?", o:["urges you on","contradicts","means but","asks"], why:"In commands, doch adds encouragement: oh go on, come with us! Its other job is contradicting a negative."},
-    {k:"Sunday boss", q:"\"What a day!\"", ask:"What is what doing here?", o:["acting as a determiner","standing as a pronoun","asking a question","acting as a verb"], why:"In exclamations, what (a) goes in front of a noun: an exclamative determiner. What a day, what nonsense."} ]
+    {k:"Sunday boss", q:"\"What a day!\"", ask:"What is what doing here?", o:["acting as a determiner","standing as a pronoun","asking a question","acting as a verb"], why:"In exclamations, what (a) goes in front of a noun: an exclamative determiner. What a day, what nonsense."} ],
+  // ===== Week 5: little words with two shapes =====
+  // Mon
+  [ {k:"a or an", q:"In \"the apple\", the is usually said…", o:["thee","thuh","th'","tee"], why:"The has two shapes, just like a and an: 'thuh' before consonants (thuh pear), 'thee' before vowels (thee apple)."},
+    {k:"Phrasal verbs", q:"Please sit ___, the show's about to start.", o:["down","up","in","over"], why:"Sit down, stand up. The particle gives the direction."},
+    {k:"Quantifiers", q:"I've had ___ cups of tea today, three or four.", o:["several","much","a little","less"], why:"Several for a handful of things you can count. Much and a little go with things you can't."},
+    {k:"Little words, big jobs", q:"\"Oh, by the way, Sam rang.\"", ask:"What's by the way doing?", o:["changing the subject","giving directions","asking a question","ending the chat"], why:"By the way flags that what's coming is off the current topic."},
+    {k:"Other languages", q:"French: ma (my) + amie (friend, female) becomes…", o:["mon amie","m'amie","ma amie","mes amie"], why:"Before a vowel sound, ma turns into mon, even for a feminine noun. The same trick as a and an."} ],
+  // Tue
+  [ {k:"a or an", q:"A nadder became an adder. Which word went the other way, from an to a?", o:["newt","apple","owl","eagle"], why:"An ewt was heard as a newt. A nickname began as an eke-name (an extra name)."},
+    {k:"Phrasal verbs", q:"We need to come up ___ a plan.", o:["with","to","on","over"], why:"Come up with: think of. Three words working as one verb."},
+    {k:"Quantifiers", q:"There's ___ bread left. Can you get a loaf?", o:["no","none","few","many"], why:"No goes in front of a noun; none stands alone: there's none left."},
+    {k:"Spot the particle", q:"She gave up smoking.", ask:"Which word is a particle?", spot:true, o:["up","gave","smoking","she"], why:"Up belongs to gave: give up means stop. Without it, the meaning changes completely."},
+    {k:"Other languages", q:"Arabic: al-qamar (the moon), but ash-shams (the sun). Why does al- change?", o:["the l blends into some letters","the sun is plural","the sun is feminine","it's a misprint"], why:"Arabic 'the' takes the shape of 'sun letters' like sh, s, t and n: ash-shams. Before 'moon letters' it stays al-."} ],
+  // Wed
+  [ {k:"a or an", q:"\"Not just any band: THE Beatles.\" Stressed like this, the is said…", o:["thee","thuh","th'","de"], why:"Stressed the is 'thee', even before a consonant: not a Beatles, THE Beatles."},
+    {k:"Phrasal verbs", q:"The plane took ___ on time.", o:["off","up","out","over"], why:"Take off: leave the ground. Take over means something else entirely."},
+    {k:"Quantifiers", q:"___ of the biscuits have gone. There's one left.", o:["Most","Much","Less","Little"], why:"Most of works with things you can count; much of with things you can't."},
+    {k:"Little words, big jobs", q:"\"Actually, I'd rather stay in.\"", ask:"What's actually doing?", o:["softening a disagreement","stating a fact","asking a question","showing surprise"], why:"Actually often warns that you're about to go against what's been suggested, gently."},
+    {k:"Other languages", q:"German: in + dem Haus (in the house) usually becomes…", o:["im Haus","in Haus","indem Haus","ins Haus"], why:"In + dem squashes to im. Ins is in + das: ins Haus, into the house."} ],
+  // Thu
+  [ {k:"a or an", q:"There's ___ NHS hospital round the corner.", o:["an","a"], why:"It goes by how you say the letters: en-aitch-ess starts with a vowel sound, so an. But a NATO base, because NATO is said as a word."},
+    {k:"Phrasal verbs", q:"Can you look ___ my cat while I'm away?", o:["after","for","into","up"], why:"Look after: take care of. Look for means search."},
+    {k:"Quantifiers", q:"Don't worry, there's ___ milk: just enough for a cup.", o:["a little","little","a few","few"], why:"A little means some; little means hardly any. With things you can count it's a few and few."},
+    {k:"Spot the particle", q:"Hold on, I'm nearly ready.", ask:"Which word is a particle?", spot:true, o:["on","hold","nearly","ready"], why:"Hold on means wait. The on isn't about position at all."},
+    {k:"Other languages", q:"Welsh y (the) becomes yr before…", o:["a vowel","a consonant","a name","a plural"], why:"Yr afon (the river), y dref (the town), and 'r after a vowel: i'r dref. Three shapes of one word."} ],
+  // Fri
+  [ {k:"a or an", q:"Why do some people say \"an historic day\"?", o:["the h used to be dropped there","it's American","it's a typo","historic starts with a vowel"], why:"When the first syllable isn't stressed, the h was often dropped, so an made sense. Today both a and an are heard."},
+    {k:"Phrasal verbs", q:"The match was called ___ because of snow.", o:["off","out","up","in"], why:"Called off: cancelled."},
+    {k:"Quantifiers", q:"I've read ___ book in the series, all seven of them.", o:["every","all","both","each"], also:["each"], why:"Every stresses the whole set; each looks at them one by one. Both fit here."},
+    {k:"Little words, big jobs", q:"\"Anyway, where was I?\"", ask:"What's anyway doing?", o:["getting back on track","adding a reason","asking for directions","agreeing"], why:"Anyway closes a side-track and steers back to the main story."},
+    {k:"Other languages", q:"Spanish águila (eagle) is feminine. So 'an eagle' is…", o:["un águila","una águila","uno águila","unas águila"], why:"Like el agua, una becomes un before a stressed a sound, though the word stays feminine."} ],
+  // Sat
+  [ {k:"a or an", q:"A newt was once…", o:["an ewt","a nute","an newt","a ewt"], why:"An ewt was heard as a newt. The n jumped across, the opposite of an apron (once a napron)."},
+    {k:"Phrasal verbs", q:"She ___ up with her boyfriend last week.", o:["broke","fell","went","made"], why:"Broke up, or split up. Made up would mean they got back together."},
+    {k:"Quantifiers", q:"___ people came that we ran out of chairs.", o:["So many","So much","Too few","Such"], why:"So many with things you can count, so much with things you can't."},
+    {k:"Spot the particle", q:"The car broke down on the M6.", ask:"Which word is a particle?", spot:true, o:["down","broke","car","on"], why:"Broke down: stopped working. The on is a preposition, going with the M6."},
+    {k:"Other languages", q:"Korean marks the topic with -neun after a vowel and -eun after a consonant. That's…", o:["one particle with two shapes","two different particles","a plural","a tense"], why:"Just like a and an: Korean picks the shape by the sound before it."} ],
+  // Sun
+  [ {k:"Sunday boss", q:"A and an are two forms of one word, chosen by the next sound. Linguists call them…", o:["allomorphs","homonyms","antonyms","particles"], why:"Allo-, other, plus morph, form. Plural -s (cats, dogs, horses) has three."},
+    {k:"Sunday boss", q:"Which came first, a or an?", o:["an","a","both at once","neither"], why:"An comes from Old English ān, one. The n dropped off before consonants, leaving a."},
+    {k:"Sunday boss", q:"\"___ eyes have seen the glory.\" Which form went before vowels?", o:["mine","my"], why:"Mine before vowels and my before consonants, just like an and a. Thine and thy too."},
+    {k:"Sunday boss", q:"French les amis is said 'lay-zami'. The z sound is…", o:["the s of les, heard before a vowel","an added sound","a plural on amis","a mistake"], why:"Les has two shapes: 'lay' before consonants, 'layz' before vowels. It's called liaison."},
+    {k:"Sunday boss", q:"Which of these is right in standard British English?", o:["an MP","an UFO","an European","an one-way street"], why:"MP is said em-pee, starting with a vowel sound. UFO and European start with a y sound, and one with a w."} ]
 ];
