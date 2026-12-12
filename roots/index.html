@@ -104,6 +104,7 @@ a.primary{text-align:center;text-decoration:none}
 .xg-arrow{margin-left:auto;font-size:1.4rem;font-weight:700;flex:none;color:color-mix(in srgb,var(--c) 60%,var(--ink));transition:transform .15s}
 .xg-samey{--c:#1f7a6d}.xg-spinonym{--c:#d99a1e}.xg-dotty{--c:#E2405A}.xg-syntaxed{--c:#3B5BDB}.xg-passe{--c:#7B3F73}.xg-natter{--c:#B0186A}.xg-roots{--c:#8A5A2B}.xg-phoney{--c:#6741d9}.xg-rhymey{--c:#0b7285}.xg-babel{--c:#c2410c}.xg-rizz{--c:#2b8a3e}
 @media (prefers-reduced-motion:no-preference){.reveal{animation:up .2s ease-out}@keyframes up{from{transform:translateY(6px);opacity:.4}to{transform:none;opacity:1}}}
+.special{background:var(--chip);border-left:4px solid var(--accent);border-radius:10px;padding:10px 12px;margin:12px 0 0;font-size:15px;line-height:1.4}
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 </head>
@@ -136,7 +137,7 @@ const ROUNDS=[
 // from 23 Nov each list carries on from its first new item, then cycles through the whole list.
 const NEWFROM=Math.round((Date.UTC(2026,10,23)-START)/864e5);
 const OLDLEN={from:28,then:24,family:27,twins:27};
-const itemsFor=n=>ROUNDS.map(r=>r.list[n<NEWFROM?n%OLDLEN[r.key]:(OLDLEN[r.key]+n-NEWFROM)%r.list.length]);
+const itemsFor=n=>SPECIALS[keyOf(n)]?SPECIALS[keyOf(n)].items:ROUNDS.map(r=>r.list[n<NEWFROM?n%OLDLEN[r.key]:(OLDLEN[r.key]+n-NEWFROM)%r.list.length]);
 
 // ---- Which day is on screen ----
 // samey.uk/roots/#test plays today without saving; add ?day=N for Roots No. N (any day, past or future).
@@ -154,6 +155,7 @@ const N=Number.isInteger(td)&&td>=1&&(isTest||(ARCH&&td<=TODAY))?td-1:TODAY;
 const isArch=!isTest&&N<TODAY;
 const dateKey=keyOf(N);
 const items=itemsFor(N);
+const SPECIAL=SPECIALS[dateKey]||null;
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 
 // Seeded shuffle so everyone sees the same option order on the same day
@@ -172,7 +174,7 @@ function dots(){$('#dots').innerHTML=items.map((_,k)=>`<div class="dot ${st.res[
 
 function intro(){
   app.innerHTML=`<div class="card"><div class="tag">${isArch||isTest?fmt(N,{weekday:'long',day:'numeric',month:'long'}):'Today'}</div>
-  <div class="q">Four quick rounds on where words come from.</div>
+  <div class="q">Four quick rounds on where words come from.</div>${SPECIAL?`<p class="special"><b>Special: ${SPECIAL.name}.</b> ${SPECIAL.blurb}</p>`:''}
   <p class="muted" style="margin:6px 0 0">One go at each. You'll find out the story after every answer.</p>
   <ul class="rounds">${ROUNDS.map((r,k)=>`<li><b>${r.name}</b> · ${r.blurb}</li>`).join('')}</ul>
   <button class="primary" id="go">Play</button></div>`;

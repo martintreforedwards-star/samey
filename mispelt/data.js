@@ -62,3 +62,15 @@ const DAYS = [
     uk: {b: "tyre", a: "tire", n: "<i>Tire</i> is the older spelling, in England too (probably short for <i>attire</i>, the wheel's clothing). Britain revived <b>tyre</b> in the 1800s, just in time for rubber ones."}
   }
 ];
+
+// ---- Special days ----
+// A themed day swaps in its own entries for any of the rounds above (same shapes), keyed by date (UTC).
+// theme = a line shown at the top of the first round. Rounds not listed stay as normal for that weekday.
+const SPECIAL = {
+  '2026-12-14': {
+    theme: "<b>Special: Rank and file.</b> It's titles day across Samey and friends, from sergeants to sovereigns. Try <a href=\"/roots/\">Roots</a> for a whole day of them.",
+    std: {c: "lieutenant", x: ["leiutenant", "lieutenent"], n: "French <i>lieu</i>, “place”, plus <i>tenant</i>, “holding”: an officer who holds the place of the one above. Why the British say “lef-tenant” is a puzzle nobody has fully solved."},
+    blame: {w: "sovereign", i: 7, n: "Middle English had <i>soverain</i>, from French. In the 1400s people added a <b>g</b> because they thought it must be linked to <i>reign</i>. It isn't: it comes from Latin <i>super</i>, “above”."},
+    sound: {s: "The ___ inspected the troops before the parade.", c: "colonel", x: ["kernel"], n: "Italian <i>colonnello</i> led a column of soldiers. French turned it into <i>coronel</i>, and English took that sound. Later the spelling went back to the Italian l, but nobody changed how they said it."}
+  }
+};

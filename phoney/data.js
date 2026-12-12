@@ -367,3 +367,14 @@ const IDEO=[
   {w:'busu busu',l:'Tamil (South India)',a:'soft and bushy',f:['sharp and thin','hot and dry','loud and fast'],o:'Tamil has special words used only in pairs, like <i>busu busu</i>, soft and bushy. On its own, busu means nothing.'},
   {w:'peko peko',l:'Japanese',a:'starving hungry',f:['full to bursting','fast asleep','wide awake'],o:'<i>Onaka ga peko peko</i>: my tummy is peko peko, I\'m starving. The stomach sounds empty.'}
 ];
+
+// ---- Special days ----
+// A themed day swaps in its own item for any round that comes up that day (same shapes as above), keyed by date (UTC).
+// Rounds not listed stay as normal. The lists carry on the next day as if nothing happened.
+const SPECIALS={
+  '2026-12-14':{
+    silent:{w:'viscount',s:2,o:'A viscount is a vice-count, from Old French <i>visconte</i>. The s had already gone quiet in French before the word crossed the Channel, so it\'s VY-count.'},
+    odd:{t:'ch',w:['[ch]evalier','[ch]ief','[ch]ancellor','[ch]amberlain'],o:'Chief, chancellor and chamberlain came from French in the Middle Ages, when French still said <i>ch</i>. Chevalier, a French knight, arrived later, after French had softened it to <i>sh</i>.'},
+    stop:{p:'Wai# for the lieutenan#',o:'Wait and lieutenant both lose their final t. The middle t in lieutenant starts the stressed syllable (lef-TEN-ant), so it stays.'}
+  }
+};
