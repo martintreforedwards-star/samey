@@ -63,3 +63,11 @@ const WORDS = [
  {en:"ice",ok:["ice"],t:{fr:"glace",es:"hielo",de:"Eis",it:"ghiaccio",nl:"ijs",pt:"gelo",sv:"is",cy:"iâ",no:"is",da:"is",pl:"lód",fi:"jää",hu:"jég",tr:"buz",sw:"barafu",id:"es",ga:"oighear",cs:"led",el:"πάγος|págos",ru:"лёд|lyod",ja:"氷|kōri",hi:"बर्फ़|barf",ar:"جليد|jalid",ko:"얼음|eoreum",zh:"冰|bīng"}},
  {en:"summer",ok:["summer"],t:{fr:"été",es:"verano",de:"Sommer",it:"estate",nl:"zomer",pt:"verão",sv:"sommar",cy:"haf",no:"sommer",da:"sommer",pl:"lato",fi:"kesä",hu:"nyár",tr:"yaz",sw:"kiangazi",id:"musim panas",ga:"samhradh",cs:"léto",el:"καλοκαίρι|kalokaíri",ru:"лето|leto",ja:"夏|natsu",hi:"गर्मी|garmi",ar:"صيف|sayf",ko:"여름|yeoreum",zh:"夏天|xiàtiān"}}
 ];
+
+// ---- Special days ----
+// A themed day swaps in its own word, keyed by date (UTC). theme = a line shown on the intro.
+// The normal list isn't touched. Please get special words checked by speakers too.
+const SPECIAL_WORDS = {
+ '2026-12-14': {theme:"<b>Special: Rank and file.</b> It's titles day across Samey and friends, from sergeants to sovereigns. Try <a href=\"/roots/\">Roots</a> for a whole day of them. Watch Caesar's name turn up in the reels.",
+  en:"emperor",ok:["emperor","empress"],t:{fr:"empereur",es:"emperador",de:"Kaiser",it:"imperatore",nl:"keizer",pt:"imperador",sv:"kejsare",cy:"ymerawdwr",no:"keiser",da:"kejser",pl:"cesarz",fi:"keisari",hu:"császár",tr:"imparator",id:"kaisar",cs:"císař",el:"αυτοκράτορας|aftokrátoras",ru:"император|imperator",ja:"皇帝|kōtei",hi:"सम्राट|samraat",ar:"إمبراطور|imbarāṭūr",ko:"황제|hwangje",zh:"皇帝|huángdì"}}
+};

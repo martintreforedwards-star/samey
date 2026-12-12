@@ -128,6 +128,7 @@ a.primary{text-align:center;text-decoration:none}
 .xg-arrow{margin-left:auto;font-size:1.4rem;font-weight:700;flex:none;color:color-mix(in srgb,var(--c) 60%,var(--ink));transition:transform .15s}
 .xg-samey{--c:#1f7a6d}.xg-spinonym{--c:#d99a1e}.xg-dotty{--c:#E2405A}.xg-syntaxed{--c:#3B5BDB}.xg-passe{--c:#7B3F73}.xg-natter{--c:#B0186A}.xg-roots{--c:#8A5A2B}.xg-phoney{--c:#6741d9}.xg-rhymey{--c:#0b7285}.xg-babel{--c:#c2410c}.xg-rizz{--c:#2b8a3e}
 @media (prefers-reduced-motion:no-preference){.reveal{animation:up .2s ease-out}@keyframes up{from{transform:translateY(6px);opacity:.4}to{transform:none;opacity:1}}}
+.special{background:var(--chip);border-left:4px solid var(--accent);border-radius:10px;padding:10px 12px;margin:12px 0 0;font-size:15px;line-height:1.4}
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 </head>
@@ -188,7 +189,7 @@ function shuffle(a,r){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(
 const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z]/g,'');
 const split=v=>{const [s,r]=String(v).split('|');return{s,r:r||null,plain:r||s}};
 
-const WORD=WORDS[N%WORDS.length];
+const WORD=SPECIAL_WORDS[dateKey]||WORDS[N%WORDS.length];
 const LEVEL=LEVELS[dayDate(N).getUTCDay()];
 // Pick today's four languages, one per reel. Skip any whose word is the same as another reel's, or as the English.
 const REELS=(()=>{
@@ -278,7 +279,7 @@ function spin(i,done){
 
 function intro(){
   app.innerHTML=`<div class="card"><div class="tag">${isArch||isTest?fmt(N,{weekday:'long',day:'numeric',month:'long'}):'Today'}</div>
-  <div class="q">One word. Four mystery languages. What is it in English?</div>
+  <div class="q">One word. Four mystery languages. What is it in English?</div>${WORD.theme?`<p class="special">${WORD.theme}</p>`:''}
   <ul class="how"><li>Spin the first reel to see the word in a language we don't name.</li>
   <li>Stuck? Tap the next reel to spin it, or ask which language a reel is.</li>
   <li>You start with ${MAX} points. Each extra reel, clue or wrong guess costs one.</li>

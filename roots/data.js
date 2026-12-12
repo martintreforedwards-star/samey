@@ -253,3 +253,15 @@ const TWINS = [
  {w:"mint",a:"money",f:["mind","minute","mince"],o:"Both from Latin <i>moneta</i>. Rome's mint was in the temple of Juno Moneta."},
  {w:"frenzy",a:"frantic",f:["French","fringe","friend"],o:"Both from Greek <i>phrenitis</i>, inflammation of the brain."}
 ];
+
+// ---- Special days ----
+// A themed day swaps in its own four items (one per round, same shapes as above), keyed by date (UTC).
+// The normal lists aren't touched: they carry on the next day as if nothing happened.
+const SPECIALS = {
+ '2026-12-14': {name:'Rank and file', blurb:'Today every word is a title, from the barracks to the palace.', items:[
+  {w:"admiral",a:"Arabic",f:["Persian","Turkish","Greek"],o:"From Arabic <i>amīr</i>, ‘commander’, as in <i>amīr al-baḥr</i>, ‘commander of the sea’, via French. The d crept in later, from Latin <i>admirabilis</i>, ‘wonderful’."},
+  {w:"marshal",m:["a horse servant","an officer of the royal household","a top-ranking army commander"],o:"From Frankish <i>marhskalk</i>: <i>marh</i>, ‘horse’ (the same word as <i>mare</i>), and <i>skalk</i>, ‘servant’. Minding the king's horses mattered, so the job kept climbing. <i>Constable</i> did the same: Latin <i>comes stabuli</i>, ‘count of the stable’."},
+  {r:"duc",g:"to lead (Latin <i>ducere</i>)",y:["duke","aqueduct","conduct"],n:"duck",o:"<i>Duck</i> is plain Old English <i>duce</i>, ‘diver’. A duke was a Roman <i>dux</i>, a leader."},
+  {w:"kaiser",a:"tsar",f:["kiosk","geyser","seizure"],o:"Both from Julius <i>Caesar</i>, whose name came to mean emperor: <i>Kaiser</i> in German, and <i>tsar</i> in Russian, through Old Church Slavonic <i>tsěsarĭ</i>."}
+ ]}
+};

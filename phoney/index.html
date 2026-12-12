@@ -122,6 +122,7 @@ a.primary{text-align:center;text-decoration:none}
 .xg-arrow{margin-left:auto;font-size:1.4rem;font-weight:700;flex:none;color:color-mix(in srgb,var(--c) 60%,var(--ink));transition:transform .15s}
 .xg-samey{--c:#1f7a6d}.xg-spinonym{--c:#d99a1e}.xg-dotty{--c:#E2405A}.xg-syntaxed{--c:#3B5BDB}.xg-passe{--c:#7B3F73}.xg-natter{--c:#B0186A}.xg-roots{--c:#8A5A2B}.xg-phoney{--c:#6741d9}.xg-rhymey{--c:#0b7285}.xg-babel{--c:#c2410c}.xg-rizz{--c:#2b8a3e}
 @media (prefers-reduced-motion:no-preference){.reveal{animation:up .2s ease-out}@keyframes up{from{transform:translateY(6px);opacity:.4}to{transform:none;opacity:1}}}
+.special{background:var(--chip);border-left:4px solid var(--accent);border-radius:10px;padding:10px 12px;margin:12px 0 0;font-size:15px;line-height:1.4}
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 </head>
@@ -157,6 +158,8 @@ const T={
   ideo:{name:'Sound pictures',blurb:'Wednesday special: guess a word from another language by its sound',list:IDEO}
 };
 // Corrections shown on a given day's puzzle (intro and results), keyed by date.
+// Themed days: a line on the intro and results.
+const THEMES={'2026-12-14':"<b>Special: Rank and file.</b> It's titles day across Samey and friends, from sergeants to sovereigns. Try <a href=\"/roots/\">Roots</a> for a whole day of them."};
 const NOTES={
   '2026-11-20':'<b>Correction:</b> today\'s Odd sound out round had the wrong answer. <i>Pressure</i> (with an <i>sh</i> sound) is the odd one out, not measure. Thanks to the player who spotted it!'
 };
@@ -186,7 +189,7 @@ function plan(n){
     if(d===n)today=keys.map(k=>({k,c:seen[k]||0}));
     keys.forEach(k=>seen[k]=(seen[k]||0)+1);
   }
-  return today.sort((x,y)=>PLAY_ORDER.indexOf(x.k)-PLAY_ORDER.indexOf(y.k)).map(({k,c})=>{const L=T[k].list,i=n<NEWFROM?c%OLDLEN[k]:L.length===OLDLEN[k]?c%L.length:(OLDLEN[k]+c-(base[k]||0))%L.length;return{key:k,...T[k],it:L[i]}});
+  return today.sort((x,y)=>PLAY_ORDER.indexOf(x.k)-PLAY_ORDER.indexOf(y.k)).map(({k,c})=>{const L=T[k].list,i=n<NEWFROM?c%OLDLEN[k]:L.length===OLDLEN[k]?c%L.length:(OLDLEN[k]+c-(base[k]||0))%L.length;const sp=(SPECIALS[keyOf(n)]||{})[k];return{key:k,...T[k],it:sp||L[i]}});
 }
 
 // ---- Which day is on screen ----
@@ -206,7 +209,7 @@ const isArch=!isTest&&N<TODAY;
 const dateKey=keyOf(N);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const ROUNDS=plan(N);
-const noteHTML=()=>NOTES[dateKey]?`<div class="note" role="note">${NOTES[dateKey]}</div>`:'';
+const noteHTML=()=>(NOTES[dateKey]?`<div class="note" role="note">${NOTES[dateKey]}</div>`:'')+(THEMES[dateKey]?`<p class="special">${THEMES[dateKey]}</p>`:'');
 const items=ROUNDS.map(r=>r.it);
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 
