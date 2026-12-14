@@ -345,8 +345,8 @@ const MENU = [
  {w:"chilli con carne",l:"Spanish",a:"Chilli with meat",f:["Spicy beef","Hot stew","Chilli and beans"],o:"A Tex-Mex favourite."},
  {w:"pad thai",l:"Thai",a:"Thai stir-fry",f:["Thai noodles","Peanut noodles","Street food"],o:"<i>Pad</i> means stir-fried."},
  {w:"teriyaki",l:"Japanese",a:"Glossy grill",f:["Sweet sauce","Soy chicken","Fire roast"],o:"<i>Teri</i> is the shine of the glaze and <i>yaki</i> is grilling."},
- {w:"smörgåsbord",l:"Swedish",a:"Sandwich table",f:["Butter feast","Cold buffet","Swedish table"],o:"English uses it for any big spread of choices."},
  {w:"Apfelstrudel",l:"German",a:"Apple whirlpool",f:["Apple pie","Apple roll","Apple layers"],o:"The rolled pastry swirls like a whirlpool."},
+ {w:"smörgåsbord",l:"Swedish",a:"Sandwich table",f:["Butter feast","Cold buffet","Swedish table"],o:"English uses it for any big spread of choices."},
  {w:"risotto",l:"Italian",a:"Little rice",f:["Rice stew","Creamy rice","Cooked rice"],o:"From <i>riso</i>, ‘rice’."},
  // ---- New from 15 Dec 2026 ----
  {"w": "cappuccino", "l": "Italian", "a": "Little Capuchin", "f": ["Little cup", "Little cap", "Little coffee"], "o": "The colour of the coffee and milk was likened to the brown habits of Capuchin friars."},
