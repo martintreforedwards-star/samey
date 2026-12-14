@@ -205,5 +205,48 @@ const DAYS = [
     r1: {p: "a promise of tapsters", real: true, n: "Real, from the Book of St Albans. Tapsters served the ale."},
     r2: {p: "a fidget of tailors", real: false, n: "Made up. The real one is a disguising of tailors."},
     m: [["judges", "sentence"], ["doctors", "doctrine"], ["bishops", "bench"], ["friars", "skulk"]]
+  },
+  /* ---------- Week 5 (added 14 Dec 2026; first plays 18 Jan 2027) ---------- */
+  /* Mon */ {
+    g1: {a: "kittens", c: "kindle", o: ["litter", "clutch", "brood"], n: "A “kyndyll of yong cattis” in the Book of St Albans (1486). Litter is the everyday word, which is why it isn't an option."},
+    g2: {a: "flamingos", c: "flamboyance", o: ["parliament", "ostentation", "sleuth"], n: "A modern coinage, and a fitting one: flamingo and flamboyant both go back to the idea of flame."},
+    r1: {p: "a clowder of cats", real: true, n: "Real. Clowder is an old form of clutter."},
+    r2: {p: "a prance of ponies", real: false, n: "Made up. The real one is a string of ponies."}
+  },
+  /* Tue */ {
+    g1: {a: "moles", c: "labour", o: ["bury", "murder", "dazzle"], n: "A “labour of mollis” in the Book of St Albans: always digging."},
+    g2: {a: "giraffes", c: "tower", o: ["journey", "leap", "bask"], n: "A tower when they stand still. A journey when they're on the move."},
+    r1: {p: "a knot of toads", real: true, n: "Real, from the lists. Toads gather in knots in spring."},
+    r2: {p: "a pounce of pumas", real: false, n: "Made up. Pumas mostly hunt alone."}
+  },
+  /* Wed */ {
+    g1: {a: "sparrows", c: "host", o: ["skein", "covey", "wisp"], n: "A “host of sparowis” in the Book of St Albans."},
+    g2: {a: "otters", c: "romp", o: ["raft", "bloat", "pod"], n: "A romp on land. On the water they're a raft, which is why raft is a trap."},
+    r1: {p: "a nye of pheasants", real: true, n: "Real. Also spelt nide, from French nid, a nest."},
+    r2: {p: "a ripple of trout", real: false, n: "Made up. Fish usually come in shoals or schools."}
+  },
+  /* Thu */ {
+    g1: {a: "hares", c: "husk", o: ["bury", "skulk", "drove"], n: "A “huske of haris” in the Book of St Albans. Some lists give a down of hares."},
+    g2: {a: "squirrels", c: "dray", o: ["skulk", "bury", "bask"], n: "Strictly, a drey is a squirrel's nest. A scurry of squirrels is listed too."},
+    r1: {p: "a pace of asses", real: true, n: "Real, from the Book of St Albans. Asses are known for going at their own pace."},
+    r2: {p: "a mumble of moths", real: false, n: "Made up. Moths have no traditional collective noun."}
+  },
+  /* Fri */ {
+    g1: {a: "badgers", c: "cete", o: ["sett", "sleuth", "skulk"], n: "A “sete of graies” in the Book of St Albans (grey was an old word for badger). A sett is their burrow."},
+    g2: {a: "quail", c: "bevy", o: ["covey", "wisp", "fall"], n: "A “beuy of quayles”. Covey is for partridges, which is what makes it tempting."},
+    r1: {p: "a bale of turtles", real: true, n: "Real, from modern lists. Turtles bob together like bales floating in water."},
+    r2: {p: "a sniffle of shrews", real: false, n: "Made up. Shrews are fiercely solitary."}
+  },
+  /* Sat */ {
+    g1: {a: "curlews", c: "herd", o: ["siege", "sedge", "wisp"], n: "A “herde of curlewys” in the Book of St Albans. Not just for cows."},
+    g2: {a: "plovers", c: "congregation", o: ["convocation", "parliament", "exaltation"], n: "A “congregacion of pluuers”. Convocation is for eagles."},
+    r1: {p: "a sord of mallards", real: true, n: "Real, from the Book of St Albans: a flock of mallards rising from the water."},
+    r2: {p: "a tumble of tortoises", real: false, n: "Made up. The real one is a creep of tortoises."}
+  },
+  /* Sun */ {
+    g1: {a: "harpers", c: "melody", o: ["blast", "bench", "eloquence"], n: "A “melody of harpers” in the Book of St Albans."},
+    g2: {a: "merchants", c: "faith", o: ["promise", "sentence", "hastiness"], n: "A “faith of merchants”. Whether it was meant kindly is anyone's guess."},
+    r1: {p: "a draught of butlers", real: true, n: "Real, from the Book of St Albans. Butlers looked after the bottles."},
+    r2: {p: "a ledger of clerks", real: false, n: "Made up. Clerks were too busy writing the lists."}
   }
 ];
