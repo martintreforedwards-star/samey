@@ -102,7 +102,10 @@ const TODAY=Math.max(0,Math.round((Date.UTC(now.getFullYear(),now.getMonth(),now
 const isTest=location.hash==='#test';
 const td=parseInt(params.get('day'),10);
 const N=Number.isInteger(td)&&td>=1?td-1:TODAY;
-const D=DAYS[(N+WD)%DAYS.length];
+// Two weeks until 14 Dec 2026 (kept, so the archive doesn't change). From Tue 15 Dec the new week plays first (its Monday
+// lands on 21 Dec), then all the weeks take turns. Every day still falls on its own weekday.
+const NEWFROM=Math.round((Date.UTC(2026,11,15)-START)/864e5), P=(N-NEWFROM+1)%DAYS.length;
+const D=N<NEWFROM?DAYS[(N+WD)%14]:DAYS[P>=1&&P<=7?14+P%7:P===0?0:P-7];
 const NR=D.length;
 const SKEY='splash-'+keyOf(N);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
