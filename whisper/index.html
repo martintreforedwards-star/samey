@@ -102,7 +102,10 @@ const TODAY=Math.max(0,Math.round((Date.UTC(now.getFullYear(),now.getMonth(),now
 const isTest=location.hash==='#test';
 const td=parseInt(params.get('day'),10);
 const N=Number.isInteger(td)&&td>=1?td-1:TODAY;
-const P=DAYS[(N+WD)%DAYS.length];
+// Whisper started with one week (6 to 14 Dec 2026 replay it). From 15 Dec the days carry on into the newer weeks,
+// lined up so each data day still falls on its own weekday, then cycle through all the weeks.
+const NEWFROM=Math.round((Date.UTC(2026,11,15)-START)/864e5);
+const P=N<NEWFROM?DAYS[(N+WD)%7]:DAYS[(N+WD-7)%DAYS.length];
 const C=P.c, L=C.length, GOES=L-1;          // 6 lines, 5 goes
 const SKEY='whisper-'+keyOf(N);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
