@@ -100,7 +100,16 @@ const COUPLET=[
   {l:['Full fathom five thy father lies;','Of his bones are coral made;','Those are pearls that were his eyes:','Nothing of him that doth ___'],a:'fade',f:['die','rot','vanish'],by:'William Shakespeare, The Tempest',o:'Fade rhymes with made (ABAB: lies and eyes, made and fade). Vanish has an extra syllable.'},
   {l:['Oh, East is East, and West is West, and never the twain shall meet,','Till Earth and Sky stand presently at God\'s great Judgment ___'],a:'Seat',f:['Day','Throne','Hour'],by:'Rudyard Kipling, 1889',o:'Seat rhymes with meet. Day is the usual phrase, but it misses the rhyme.'},
   {l:['The rain came down on Canterbury Lane;','I\'d left my brolly on the morning ___'],a:'train',f:['bus','coach','carriage'],by:ORIG,o:'Train rhymes with lane. Carriage adds a syllable and misses the rhyme.'},
-  {l:['A student asked me what a poem\'s for;','I said, to make the ordinary ___'],a:'more',f:['bright','special','wonderful'],by:ORIG,o:'More rhymes with for and ends on the beat. Wonderful and special trail off on weak syllables.'}
+  {l:['A student asked me what a poem\'s for;','I said, to make the ordinary ___'],a:'more',f:['bright','special','wonderful'],by:ORIG,o:'More rhymes with for and ends on the beat. Wonderful and special trail off on weak syllables.'},
+ // ---- New from 24 Dec 2026 ----
+ {"l": ["The snow came down on Christmas Eve,", "and nobody wanted the fire to ___"], "a": "leave", "f": ["go", "die", "stop"], "by": "Original verse", "o": "Leave rhymes with Eve and lands on the beat."},
+ {"l": ["I lost my glove upon the bus,", "but I don't want to make a ___"], "a": "fuss", "f": ["scene", "noise", "drama"], "by": "Original verse", "o": "Fuss rhymes with bus. The others don't rhyme at all."},
+ {"l": ["The robin hopped across the lawn", "and sang to greet the frosty ___"], "a": "dawn", "f": ["morning", "day", "sun"], "by": "Original verse", "o": "Dawn rhymes with lawn. Morning adds a weak extra syllable and doesn't rhyme."},
+ {"l": ["We ate so much on Boxing Day,", "we slept the afternoon ___"], "a": "away", "f": ["through", "off", "long"], "by": "Original verse", "o": "Away rhymes with day and ends on the beat: a-WAY."},
+ {"l": ["The kettle sang, the toast was brown,", "the sleepy cat came padding ___"], "a": "down", "f": ["in", "round", "home"], "by": "Original verse", "o": "Down rhymes with brown."},
+ {"l": ["My uncle tells the same old joke;", "he laughs so hard he starts to ___"], "a": "choke", "f": ["cough", "cry", "wheeze"], "by": "Original verse", "o": "Choke rhymes with joke."},
+ {"l": ["The old year goes, the new one's here,", "so raise a glass and give a ___"], "a": "cheer", "f": ["toast", "shout", "wave"], "by": "Original verse", "o": "Cheer rhymes with here."},
+ {"l": ["The tide came in across the sand", "and took the castle we had ___"], "a": "planned", "f": ["built", "made", "dug"], "by": "Original verse", "o": "Planned rhymes with sand. Built is what we did, but it doesn't rhyme."}
 ];
 
 // Fix the line. The [bracketed] word breaks the metre; a puts it right. Every decoy still breaks it.
@@ -137,7 +146,18 @@ const FIX=[
   {l:'In a beautiful [emerald] boat',a:'pea-green',f:['green','olive-coloured','jade'],by:'Edward Lear, 1871',p:'in a BEAU-ti-ful PEA-green BOAT',o:'Pea-green gives two syllables, stressed first. Green and jade crash two beats together; olive-coloured is far too long.'},
   {l:'The [socks] were hung by the chimney with care',a:'stockings',f:['tights','hose','little stockings'],by:'Clement Clarke Moore, 1823',p:'the STOCK-ings were HUNG by the CHIM-ney with CARE',o:'Da-da-DUM all the way. Stockings gives a stress and then a weak syllable to start the gallop. Tights and hose are a syllable short.'},
   {l:'The ticket barrier [blocked] my card',a:'refused',f:['stopped','wouldn\'t take','rejected'],by:ORIG,p:'the TICK-et BAR-ri-ER re-FUSED my CARD',o:'The line needs da-DUM before card. Re-FUSED does it. Stopped is a syllable short; rejected one too long.'},
-  {l:'I read the [newspaper] from the back to front',a:'paper',f:['news','magazine','Guardian'],by:ORIG,p:'i READ the PA-per FROM the BACK to FRONT',o:'Paper gives two syllables, DUM-da. News is one short; magazine and Guardian are one too many.'}
+  {l:'I read the [newspaper] from the back to front',a:'paper',f:['news','magazine','Guardian'],by:ORIG,p:'i READ the PA-per FROM the BACK to FRONT',o:'Paper gives two syllables, DUM-da. News is one short; magazine and Guardian are one too many.'},
+ // ---- New from 24 Dec 2026 ----
+ {"l": "The [cat] slept beneath the tree", "a": "lion", "f": ["cat", "elephant", "crocodile"], "by": "Original verse", "p": "the LI-on SLEPT be-NEATH the TREE", "o": "Lion gives two syllables, DUM-da. Cat is one short; elephant and crocodile are one too many."},
+ {"l": "She drank a cup of [tea] in the sun", "a": "coffee", "f": ["tea", "espresso", "cappuccino"], "by": "Original verse", "p": "she DRANK a CUP of COF-fee IN the SUN", "o": "Coffee fills the gap with DUM-da. Tea leaves a hole; espresso and cappuccino trip over the beat."},
+ {"l": "The [aeroplane] flew high above the town", "a": "jet", "f": ["aeroplane", "helicopter", "airliner"], "by": "Original verse", "p": "the JET flew HIGH a-BOVE the TOWN", "o": "Jet is one strong beat. The others pile in extra syllables."},
+ {"l": "I wrapped the [gifts] beside the fire", "a": "presents", "f": ["gifts", "decorations", "Christmas cards"], "by": "Original verse", "p": "i WRAPPED the PRES-ents BY the FIRE", "o": "Presents gives DUM-da. Gifts is one short, and the others are too long."},
+ {"l": "We built a [den] upon the hill", "a": "snowman", "f": ["den", "fort", "snow sculpture"], "by": "Original verse", "p": "we BUILT a SNOW-man ON the HILL", "o": "Snowman is DUM-da. Den and fort are one beat short; snow sculpture is one too many."},
+ {"l": "The [wren] sang upon the gate", "a": "robin", "f": ["wren", "thrush", "nightingale"], "by": "Original verse", "p": "the ROB-in SANG up-ON the GATE", "o": "Robin is DUM-da. Wren and thrush are short; nightingale has a syllable to spare."},
+ {"l": "My [gran] knitted me a hat", "a": "granny", "f": ["gran", "nan", "grandmother"], "by": "Original verse", "p": "my GRAN-ny KNIT-ted ME a HAT", "o": "Granny gives DUM-da. Gran and nan are a beat short; grandmother is one too long."},
+ {"l": "The [sea] glittered in the sun", "a": "ocean", "f": ["sea", "waves", "Mediterranean"], "by": "Original verse", "p": "the O-cean GLIT-tered IN the SUN", "o": "Ocean is DUM-da. Sea and waves are one short, and Mediterranean is far too long."},
+ {"l": "We danced until the [candles] went out", "a": "stars", "f": ["candles", "lanterns", "fairy lights"], "by": "Original verse", "p": "we DANCED un-TIL the STARS went OUT", "o": "Stars is one strong beat. The others add an extra syllable and the line stumbles."},
+ {"l": "The [cat] chased a ball of wool", "a": "kitten", "f": ["cat", "pussycat", "Persian cat"], "by": "Original verse", "p": "the KIT-ten CHASED a BALL of WOOL", "o": "Kitten is DUM-da. Cat is one short; the others are too long."}
 ];
 
 // Name the metre. p shows the stresses in capitals. Answer must be one of the four in METRES.
@@ -182,7 +202,16 @@ const METRE=[
   {l:'Hickory, dickory, dock',a:'Dactylic',by:'Nursery rhyme',p:'HICK-o-ry, DICK-o-ry, DOCK',o:'DUM-da-da twice, then a single thump, like the clock striking one.'},
   {l:'Pussy cat, pussy cat, where have you been?',a:'Dactylic',by:'Nursery rhyme',p:'PUS-sy cat, PUS-sy cat, WHERE have you BEEN',o:'DUM-da-da three times, ending on a lone beat.'},
   {l:'Take her up tenderly, lift her with care',a:'Dactylic',by:'Thomas Hood, 1844',p:'TAKE her up TEN-der-ly, LIFT her with CARE',o:'DUM-da-da, falling and gentle, from <i>The Bridge of Sighs</i>.'},
-  {l:'Cannon to right of them, cannon to left of them',a:'Dactylic',by:'Alfred, Lord Tennyson, 1854',p:'CAN-non to RIGHT of them, CAN-non to LEFT of them',o:'DUM-da-da, four times: the hoofbeats of <i>The Charge of the Light Brigade</i>.'}
+  {l:'Cannon to right of them, cannon to left of them',a:'Dactylic',by:'Alfred, Lord Tennyson, 1854',p:'CAN-non to RIGHT of them, CAN-non to LEFT of them',o:'DUM-da-da, four times: the hoofbeats of <i>The Charge of the Light Brigade</i>.'},
+ // ---- New from 24 Dec 2026 ----
+ {"l": "Shall I compare thee to a summer's day?", "a": "Iambic", "by": "William Shakespeare, 1609", "p": "shall I com-PARE thee TO a SUM-mer's DAY", "o": "da-DUM five times: iambic pentameter, the beat of the sonnets."},
+ {"l": "The boy stood on the burning deck", "a": "Iambic", "by": "Felicia Hemans, 1826", "p": "the BOY stood ON the BURN-ing DECK", "o": "da-DUM four times: iambic tetrameter, from Casabianca."},
+ {"l": "Jack and Jill went up the hill", "a": "Trochaic", "by": "Nursery rhyme", "p": "JACK and JILL went UP the HILL", "o": "DUM-da, with the last weak beat dropped so the line ends on a stress."},
+ {"l": "It was many and many a year ago", "a": "Anapaestic", "by": "Edgar Allan Poe, 1849", "p": "it was MA-ny and MA-ny a YEAR a-GO", "o": "da-da-DUM, rolling like the sea in Annabel Lee."},
+ {"l": "Deck the halls with boughs of holly", "a": "Trochaic", "by": "Traditional carol, words by Thomas Oliphant, 1862", "p": "DECK the HALLS with BOUGHS of HOL-ly", "o": "DUM-da four times: trochaic tetrameter."},
+ {"l": "God rest ye merry, gentlemen", "a": "Iambic", "by": "Traditional carol", "p": "god REST ye MER-ry, GEN-tle-MEN", "o": "da-DUM four times. The comma belongs after merry: God keep you merry, gentlemen."},
+ {"l": "Good King Wenceslas looked out", "a": "Trochaic", "by": "John Mason Neale, 1853", "p": "GOOD king WEN-ces-LAS looked OUT", "o": "DUM-da, with the last weak beat dropped."},
+ {"l": "Merrily, merrily, shall I live now", "a": "Dactylic", "by": "William Shakespeare, The Tempest", "p": "MER-ri-ly, MER-ri-ly, SHALL I live NOW", "o": "DUM-da-da: Ariel's song, light on its feet."}
 ];
 
 // Rhyme scheme. Answer is one of SCHEMES.
@@ -228,7 +257,16 @@ const SCHEME=[
   {l:['In winter I get up at night','And dress by yellow candle-light.','In summer, quite the other way,','I have to go to bed by day.'],a:'AABB',by:'Robert Louis Stevenson, 1885',o:'Night/light, then way/day: two rhyming couplets.'},
   {l:['I was angry with my friend;','I told my wrath, my wrath did end.','I was angry with my foe:','I told it not, my wrath did grow.'],a:'AABB',by:'William Blake, 1794',o:'Friend/end, foe/grow. The neat couplets make the poem sound like a lesson.'},
   {l:['\'Twas the night before Christmas, when all through the house','Not a creature was stirring, not even a mouse;','The stockings were hung by the chimney with care,','In hopes that St. Nicholas soon would be there;'],a:'AABB',by:'Clement Clarke Moore, 1823',o:'House/mouse, care/there: rhyming couplets all the way through.'},
-  {l:['The kitchen smells of toast and tea,','The radio is on for me;','The cat is curled up on the chair,','The rain can do its worst out there.'],a:'AABB',by:ORIG,o:'Tea/me, chair/there: two couplets.'}
+  {l:['The kitchen smells of toast and tea,','The radio is on for me;','The cat is curled up on the chair,','The rain can do its worst out there.'],a:'AABB',by:ORIG,o:'Tea/me, chair/there: two couplets.'},
+ // ---- New from 24 Dec 2026 ----
+ {"l": ["The frost has painted every pane,", "The garden sparkles white;", "The robin's back to sing again,", "And stars come out at night."], "a": "ABAB", "by": "Original verse", "o": "Pane/again, white/night: they take turns."},
+ {"l": ["The kettle's on, the door is wide;", "The neighbours wander in", "With mince pies in a biscuit tin,", "And bring the cold inside."], "a": "ABBA", "by": "Original verse", "o": "Wide/inside wrap around in/tin."},
+ {"l": ["We lost the dog upon the beach;", "He found a sandwich out of reach;", "He ran so far, he ran so fast,", "But came back home for tea at last."], "a": "AABB", "by": "Original verse", "o": "Beach/reach, fast/last: two couplets."},
+ {"l": ["My grandad kept a fishing boat", "Down by the harbour wall;", "He'd sail out when the sky was grey", "And bring back none at all."], "a": "ABCB", "by": "Original verse", "o": "Only wall/all rhyme. Boat and grey don't."},
+ {"l": ["The train was late, the platform cold,", "The tannoy crackled through;", "Its weary voice, a story old,", "Said, ‘Sorry for the queue.’"], "a": "ABAB", "by": "Original verse", "o": "Cold/old, through/queue."},
+ {"l": ["The snowman wears my father's hat;", "He's grown a little round and fat;", "But when the sun comes out at noon,", "I think he'll leave us very soon."], "a": "AABB", "by": "Original verse", "o": "Hat/fat, noon/soon."},
+ {"l": ["I wrote my wishes on a card", "For candles, books and snow,", "For friends who come and friends who go,", "For nights that aren't too hard."], "a": "ABBA", "by": "Original verse", "o": "Card/hard on the outside, snow/go inside."},
+ {"l": ["The library is quiet now,", "The readers all gone home;", "A single lamp is burning on", "An old forgotten tome."], "a": "ABCB", "by": "Original verse", "o": "Home/tome rhyme; now and on don't."}
 ];
 
 // Tap the stress (Sunday boss). Words split by spaces, syllables by ·. b has one digit per syllable: 1 = stressed.
@@ -245,5 +283,10 @@ const STRESS=[
   {t:'Come live with me and be my love',b:'01010101',m:'Iambic tetrameter',by:'Christopher Marlowe, 1599'},
   {t:'Fair is foul, and foul is fair',b:'1010101',m:'Trochaic tetrameter, last syllable dropped',by:'William Shakespeare, Macbeth'},
   {t:'I sprang to the stir·rup, and Jor·is, and he',b:'01001001001',m:'Anapaestic tetrameter, first foot short',by:'Robert Browning, 1845'},
-  {t:'Hick·o·ry, dick·o·ry, dock',b:'1001001',m:'Dactylic',by:'Nursery rhyme'}
+  {t:'Hick·o·ry, dick·o·ry, dock',b:'1001001',m:'Dactylic',by:'Nursery rhyme'},
+ // ---- New from 24 Dec 2026 ----
+ {"t": "Ring-a-ring o' ros·es", "b": "101010", "m": "Trochaic trimeter", "by": "Nursery rhyme"},
+ {"t": "O lit·tle town of Beth·le·hem", "b": "01010101", "m": "Iambic tetrameter", "by": "Phillips Brooks, 1868"},
+ {"t": "While shep·herds watched their flocks by night", "b": "01010101", "m": "Iambic tetrameter", "by": "Nahum Tate, 1700"},
+ {"t": "Hark the her·ald an·gels sing", "b": "1010101", "m": "Trochaic tetrameter, last syllable dropped", "by": "Charles Wesley, 1739"}
 ];
