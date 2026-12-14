@@ -257,5 +257,55 @@ const DAYS = [
     m: [["Jeeves", "My Man Jeeves"], ["whizzpopper", "The BFG"], ["Eeyorish", "Winnie-the-Pooh"], ["mithril", "The Fellowship of the Ring"]],
     q: {ask: "Oldest to newest coinage", i: [["Jeeves", "1915"], ["Eeyorish", "1926"], ["mithril", "1954"], ["whizzpopper", "1982"]], n: "Eeyore, Pooh's gloomy donkey friend, made his debut in 1926. Eeyorish came later."},
     s: {t: "whizzpopper", c: "The BFG", o: ["Matilda", "The Twits", "George's Marvellous Medicine"], n: "Roald Dahl (1982): a whizzpopper is a fart, and in giant country it's perfectly polite."}
+  },
+  /* ---------- Week 6 (first plays 28 Dec 2026) ---------- */
+  /* Mon: Dickens */ {
+    p: {t: "gamp", h: "An umbrella, especially a big, baggy one.", c: "Charles Dickens", o: ["Wilkie Collins", "Anthony Trollope", "Elizabeth Gaskell"], n: "After Mrs Sarah Gamp, the gin-loving nurse in Martin Chuzzlewit (1844), who never went anywhere without hers."},
+    x: {f: "words from Dickens's novels", w: ["gamp", "bumbledom", "Pecksniffian"], odd: "Dickensian", n: "Dickensian was coined by critics and readers, not by Dickens himself."},
+    m: [["gamp", "Martin Chuzzlewit"], ["Micawberish", "David Copperfield"], ["Gradgrind", "Hard Times"], ["scrooge", "A Christmas Carol"]],
+    q: {ask: "Oldest to newest coinage, by the book's date", i: [["Pickwickian", "1836"], ["bumbledom", "1838"], ["scrooge", "1843"], ["gamp", "1844"]], n: "Dickens published most of his novels in monthly parts, so a word could catch on before the book was finished."},
+    s: {t: "Artful Dodger", c: "Oliver Twist", o: ["Great Expectations", "Bleak House", "Our Mutual Friend"], n: "Jack Dawkins, Fagin's best pickpocket. Now any slippery character."}
+  },
+  /* Tue: children's books */ {
+    p: {t: "golden ticket", h: "A rare, much-wanted ticket or chance.", c: "Roald Dahl", o: ["Enid Blyton", "C. S. Lewis", "J. K. Rowling"], n: "Charlie and the Chocolate Factory (1964): five golden tickets, hidden in Wonka bars."},
+    x: {f: "words from Roald Dahl", w: ["gobblefunk", "snozzcumber", "Oompa-Loompa"], odd: "Womble", n: "Wombles are fiction too, but Elisabeth Beresford's (1968), not Dahl's."},
+    m: [["golden ticket", "Roald Dahl"], ["Womble", "Elisabeth Beresford"], ["hard stare", "Michael Bond"], ["Woozle", "A. A. Milne"]],
+    q: {ask: "Oldest to newest coinage", i: [["Woozle", "1926"], ["hard stare", "1958"], ["golden ticket", "1964"], ["Womble", "1968"]], n: "Paddington's hard stare has silenced many a rude grown-up since 1958."},
+    s: {t: "Woozle effect", c: "Winnie-the-Pooh", o: ["The Wind in the Willows", "Peter Pan", "Alice in Wonderland"], n: "Pooh and Piglet track a Woozle round a spinney, following their own footprints. Researchers use the name for a claim that gets repeated until it seems proven."}
+  },
+  /* Wed: Kipling */ {
+    p: {t: "just-so story", h: "A neat explanation of how something came to be, which can't be proved.", c: "Rudyard Kipling", o: ["Robert Louis Stevenson", "H. Rider Haggard", "Arthur Conan Doyle"], n: "From his Just So Stories (1902): How the Leopard Got His Spots, How the Camel Got His Hump."},
+    x: {f: "phrases coined by Kipling", w: ["just-so story", "Kim's game", "the female of the species"], odd: "the Great Game", n: "Kipling made the Great Game famous in Kim, but an army officer, Arthur Conolly, used it first."},
+    m: [["Kim's game", "Kim"], ["just-so story", "Just So Stories"], ["Mowgli", "The Jungle Book"], ["the female of the species", "a poem of 1911"]],
+    q: {ask: "Oldest to newest", i: [["The Jungle Book", "1894"], ["Kim", "1901"], ["Just So Stories", "1902"], ["The Female of the Species", "1911"]], n: "The poem's full line says the female is 'more deadly than the male'."},
+    s: {t: "Kim's game", c: "Kim", o: ["The Jungle Book", "Stalky & Co.", "Captains Courageous"], n: "Kim trains his memory by studying a tray of objects, then naming them. Scouts, and spies, took the game up."}
+  },
+  /* Thu: fantasy */ {
+    p: {t: "mathom", h: "Anything you have no use for but can't bear to throw away.", c: "J. R. R. Tolkien", o: ["C. S. Lewis", "Terry Pratchett", "T. H. White"], n: "A hobbit word in The Lord of the Rings. Ideal for unwanted Christmas presents."},
+    x: {f: "words from Tolkien", w: ["mathom", "hobbit", "mithril"], odd: "Narnia", n: "Narnia is C. S. Lewis's. He took the name from a real Roman town, Narnia, now Narni in Italy."},
+    m: [["mathom", "J. R. R. Tolkien"], ["Narnia", "C. S. Lewis"], ["Discworld", "Terry Pratchett"], ["muggle", "J. K. Rowling"]],
+    q: {ask: "Oldest to newest", i: [["hobbit", "1937"], ["Narnia", "1950"], ["Discworld", "1983"], ["muggle", "1997"]], n: "Tolkien and Lewis were friends, and both members of an Oxford writers' group called the Inklings."},
+    s: {t: "He Who Must Not Be Named", c: "Harry Potter", o: ["The Lord of the Rings", "The Chronicles of Narnia", "His Dark Materials"], n: "Lord Voldemort. Now a joke name for anyone people would rather not mention."}
+  },
+  /* Fri: science fiction */ {
+    p: {t: "feelies", h: "Films you can feel as well as see and hear.", c: "Aldous Huxley", o: ["George Orwell", "H. G. Wells", "Ray Bradbury"], n: "Brave New World (1932). Huxley's 'talkies' with touch. Happy New Year."},
+    x: {f: "words from science fiction", w: ["feelies", "tractor beam", "gas giant"], odd: "black hole", n: "Black hole came from physicists in the 1960s, not from a story."},
+    m: [["feelies", "Aldous Huxley"], ["tractor beam", "E. E. 'Doc' Smith"], ["gas giant", "James Blish"], ["karass", "Kurt Vonnegut"]],
+    q: {ask: "Oldest to newest coinage", i: [["tractor beam", "1931"], ["feelies", "1932"], ["gas giant", "1952"], ["karass", "1963"]], n: "Astronomers took gas giant from Blish's story and now use it for Jupiter and Saturn."},
+    s: {t: "karass", c: "Cat's Cradle", o: ["Slaughterhouse-Five", "Brave New World", "Catch-22"], n: "Vonnegut (1963): a group of people linked by fate without knowing it. A granfalloon is a false one."}
+  },
+  /* Sat: names */ {
+    p: {t: "Fiona", h: "A girl's name that was rare or unknown before a poet used it.", c: "James Macpherson", o: ["Walter Scott", "Robert Burns", "J. M. Barrie"], n: "His Ossian poems of the 1760s made it a name. It's from Gaelic fionn, fair."},
+    x: {f: "names made popular by books", w: ["Wendy", "Fiona", "Cedric"], odd: "Margaret", n: "Margaret is centuries older than any of them."},
+    m: [["Wendy", "J. M. Barrie"], ["Cedric", "Walter Scott"], ["Fiona", "James Macpherson"], ["Coraline", "Neil Gaiman"]],
+    q: {ask: "Oldest to newest", i: [["Fiona", "1760s"], ["Cedric", "1819"], ["Wendy", "1904"], ["Coraline", "2002"]], n: "Gaiman has said Coraline began as a typing slip for Caroline."},
+    s: {t: "Cedric", c: "Ivanhoe", o: ["Rob Roy", "Waverley", "Kenilworth"], n: "Scott probably mangled Cerdic, an early Saxon king. Little Lord Fauntleroy (whose name was Cedric) made it fashionable."}
+  },
+  /* Sun: comic coinages */ {
+    p: {t: "oojah-cum-spiff", h: "All right, splendid, in fine order.", c: "P. G. Wodehouse", o: ["Evelyn Waugh", "Noël Coward", "E. F. Benson"], n: "Wodehouse's characters declare everything 'oojah-cum-spiff' when all is well."},
+    x: {f: "words from Lewis Carroll", w: ["chortle", "galumph", "mimsy"], odd: "gruntled", n: "Gruntled (pleased) is Wodehouse's joke on disgruntled."},
+    m: [["mimsy", "Lewis Carroll"], ["oojah-cum-spiff", "P. G. Wodehouse"], ["Pooh-Bah", "W. S. Gilbert"], ["Mrs Malaprop", "Richard Brinsley Sheridan"]],
+    q: {ask: "Oldest to newest", i: [["Mrs Malaprop", "1775"], ["mimsy", "1871"], ["Pooh-Bah", "1885"], ["Jeeves", "1915"]], n: "Sheridan's The Rivals, Through the Looking-Glass, The Mikado, then Wodehouse."},
+    s: {t: "mimsy", c: "Through the Looking-Glass", o: ["Alice's Adventures in Wonderland", "The Hunting of the Snark", "Sylvie and Bruno"], n: "From Jabberwocky. Humpty Dumpty explains that mimsy is flimsy and miserable."}
   }
 ];
