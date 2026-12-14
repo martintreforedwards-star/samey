@@ -1,7 +1,7 @@
 // Namesake: a daily game of places and things named after people.
 // 5 rounds a day: who was it named after?, countries, states and cities, science and medicine,
 // plates and plants, then either "renamed" or "named or not?" (a trap round).
-// 21 days. DAYS run Monday first; WD in index.html lines them up with the real weekday.
+// 28 days. DAYS run Monday first; WD in index.html lines them up with the real weekday.
 // Mon-Wed gentle, Thu-Sat trickier, Sunday = boss day.
 // Round fields: k = category, q = question, ask = question shown under q,
 // o = options (answer first; shuffled per day), also = other options that also score, why = shown after answering.
@@ -116,5 +116,41 @@ const DAYS = [
     {k:"Sunday boss", q:"The decibel is a tenth of a bel, which is named after…", o:["Alexander Graham Bell","a church bell","Bell Labs","Bel, a Babylonian god"], why:"Engineers at Bell Labs named it in the 1920s after the founder of their company."},
     {k:"Sunday boss", q:"Constantinople, named after Emperor Constantine, was earlier called…", o:["Byzantium","Rome","Nicaea","Troy"], why:"Constantine made it his capital in 330. It's Istanbul today."},
     {k:"Sunday boss", q:"Seattle is named after…", o:["Chief Si'ahl of the Duwamish and Suquamish","a Scottish trader","a missionary","a Spanish sailor"], why:"The settlers anglicised his name. He was said to dislike hearing it used after his death."},
-    {k:"Sunday boss", q:"Halley's Comet is named after Edmond Halley because he…", o:["predicted its return","discovered it","died as it passed","saw it from Oxford"], why:"He worked out that it came back about every 76 years and predicted 1758. He died 16 years before it returned, on time."} ]
+    {k:"Sunday boss", q:"Halley's Comet is named after Edmond Halley because he…", o:["predicted its return","discovered it","died as it passed","saw it from Oxford"], why:"He worked out that it came back about every 76 years and predicted 1758. He died 16 years before it returned, on time."} ],
+  // ===== Week 4 (first plays 28 Dec 2026) =====
+  [ {k:"Who was it named after?", q:"The leotard is named after…", o:["Jules Léotard, a French trapeze artist","a ballet school","a Paris tailor","a Roman gladiator"], why:"The flying trapeze was his act, and his close-fitting costume took his name."},
+    {k:"Countries, states and cities", q:"Georgia, the US state, is named after…", o:["King George II","St George","the country Georgia","a governor called George"], why:"It was founded as a British colony in 1732."},
+    {k:"Science and medicine", q:"The diesel engine is named after…", o:["Rudolf Diesel","a German town","an oil company","a Latin word for 'fuel'"], why:"He patented his engine in the 1890s."},
+    {k:"Plates and plants", q:"The pavlova is named after…", o:["Anna Pavlova, a Russian ballerina","a New Zealand chef","an Australian racehorse","a Russian town"], why:"Created after her tours of the 1920s. Australia and New Zealand both claim it."},
+    {k:"Named or not?", q:"cardigan · sandwich · wellington · anorak", ask:NOT, o:["anorak","cardigan","sandwich","wellington"], why:"Anorak comes from an Inuit word. The others are an earl, an earl and a duke."} ],
+  [ {k:"Who was it named after?", q:"The teddy bear is named after…", o:["Theodore Roosevelt, US president","a London toymaker","a bear at Berlin Zoo","a children's book"], why:"After a 1902 hunting trip on which he refused to shoot a tethered bear."},
+    {k:"Countries, states and cities", q:"Hobart, in Tasmania, is named after…", o:["Lord Hobart, the colonial secretary","a ship","a convict","a whaling captain"], why:"Robert Hobart was Secretary of State for War and the Colonies when it was founded in 1804."},
+    {k:"Science and medicine", q:"Braille is named after…", o:["Louis Braille, blind from childhood","a French army officer","a Swiss printer","a Belgian school"], why:"He built on a French army system of raised dots, and published his own in 1829, aged about 20."},
+    {k:"Plates and plants", q:"The wisteria is named after…", o:["Caspar Wistar, an American doctor","a Chinese garden","a Japanese emperor","a wisp of mist"], why:"Spelling has been argued over ever since: wistaria is also found."},
+    {k:"Renamed", q:"Harare, Zimbabwe's capital, was once called Salisbury, after…", o:["Lord Salisbury, the British prime minister","Salisbury Cathedral","a missionary","a gold prospector"], why:"It was renamed in 1982."} ],
+  [ {k:"Who was it named after?", q:"The Ritz hotels are named after…", o:["César Ritz, a Swiss hotelier","a French palace","a London street","a brand of crackers"], why:"Hence 'ritzy' and 'putting on the Ritz'. The crackers came later."},
+    {k:"Countries, states and cities", q:"Delaware, through its river and bay, is named after…", o:["Lord De La Warr, a governor of Virginia","a Native American people","a river god","a Dutch trader"], why:"The Lenape people living there came to be called the Delaware too."},
+    {k:"Science and medicine", q:"The pascal, the unit of pressure, is named after…", o:["Blaise Pascal","a Paris street","a Latin word for 'pressure'","a weather balloon"], why:"The French thinker also experimented with air pressure on a mountain."},
+    {k:"Plates and plants", q:"The praline is named after…", o:["a French duke, whose cook is said to have made it","a New Orleans street","a Belgian chocolatier","a nun called Praline"], why:"The Duke of Plessis-Praslin, in the 1600s."},
+    {k:"Named or not?", q:"mesmerise · boycott · galvanise · hypnotise", ask:NOT, o:["hypnotise","mesmerise","boycott","galvanise"], why:"Hypnotise is from Greek hypnos, sleep. The others are Franz Mesmer, Charles Boycott and Luigi Galvani."} ],
+  [ {k:"Who was it named after?", q:"The Plimsoll line on a ship's side is named after…", o:["Samuel Plimsoll, an MP","a shoe maker","a ship","a sea captain"], why:"He campaigned for a load line to stop overloaded ships sinking. Plimsoll shoes were named after it."},
+    {k:"Countries, states and cities", q:"Auckland is named after…", o:["Lord Auckland, a Governor-General of India","a Maori chief","a ship","a Scottish town"], why:"George Eden, Earl of Auckland, had been First Lord of the Admiralty too."},
+    {k:"Science and medicine", q:"The Fibonacci numbers are named after…", o:["Leonardo of Pisa, known as Fibonacci","a Roman engineer","an Arab astronomer","a Florentine banker"], why:"His 1202 book brought Hindu-Arabic numerals to Europe."},
+    {k:"Plates and plants", q:"The margherita pizza is said to be named after…", o:["Queen Margherita of Italy","the daisy","a pizza maker's wife","a saint"], why:"The story goes that it was made for her in Naples in 1889, in the colours of the flag."},
+    {k:"Renamed", q:"New Amsterdam was renamed New York in 1664 after…", o:["the Duke of York, later James II","the city of York","a Dutch governor","King George"], why:"The English took it from the Dutch. Happy New Year's Eve, New York."} ],
+  [ {k:"Who was it named after?", q:"July is named after…", o:["Julius Caesar","Juno, queen of the gods","a Roman festival","a general"], why:"It was renamed in his honour after his death. Happy New Year."},
+    {k:"Countries, states and cities", q:"Pittsburgh is named after…", o:["William Pitt the Elder","a coal pit","a fort commander","a Scottish town"], why:"The British renamed Fort Duquesne in 1758, after the statesman."},
+    {k:"Science and medicine", q:"The Gregorian calendar is named after…", o:["Pope Gregory XIII","Gregorian chant","a Greek astronomer","St Gregory of Tours"], why:"He brought it in in 1582. Britain changed over in 1752, losing 11 days."},
+    {k:"Plates and plants", q:"Fettuccine Alfredo is named after…", o:["Alfredo di Lelio, a Roman restaurateur","a Fiat car","a pope","a tenor"], why:"His buttery pasta became famous with American film stars visiting Rome."},
+    {k:"Named or not?", q:"dahlia · fuchsia · daisy · begonia", ask:NOT, o:["daisy","dahlia","fuchsia","begonia"], why:"Daisy is the day's eye: it opens in the morning."} ],
+  [ {k:"Who was it named after?", q:"To bowdlerise is named after…", o:["Thomas Bowdler, who cut the rude bits out of Shakespeare","a Victorian bishop","a London printer","a schoolmaster"], why:"His Family Shakespeare came out in 1807."},
+    {k:"Countries, states and cities", q:"Durban is named after…", o:["Sir Benjamin D'Urban, a governor of the Cape","a Zulu king","a ship","a Dutch trader"], why:"Named in 1835. Its Zulu name is eThekwini."},
+    {k:"Science and medicine", q:"The Mohs scale of hardness is named after…", o:["Friedrich Mohs, a German mineralogist","a mining company","a Latin word for 'stone'","a diamond"], why:"Talc is 1, diamond is 10."},
+    {k:"Plates and plants", q:"The sequoia tree is often said to be named after…", o:["Sequoyah, who created a Cherokee writing system","a Spanish priest","a Californian river","a botanist's wife"], why:"The botanist who named it didn't say why, so it isn't certain."},
+    {k:"Renamed", q:"Lake Albert, named after Prince Albert, was renamed in the 1970s after…", o:["President Mobutu of Zaire","a local chief","a river","Queen Victoria"], why:"It went back to Lake Albert in 1997."} ],
+  [ {k:"Sunday boss", q:"A word or place named after a person is called…", o:["an eponym","a synonym","a toponym","a pseudonym"], why:"From Greek epi, upon, and onoma, name."},
+    {k:"Sunday boss", q:"America is named after…", o:["Amerigo Vespucci","Christopher Columbus","a Native American word","a Spanish king"], why:"A German mapmaker put the name on a map in 1507."},
+    {k:"Sunday boss", q:"Which of these is named after a fictional character?", o:["a scrooge","a boycott","a cardigan","a sandwich"], why:"From Dickens's A Christmas Carol, 1843."},
+    {k:"Sunday boss", q:"Mount Everest's Nepali name is…", o:["Sagarmatha","Chomolungma","Annapurna","Kangchenjunga"], why:"Chomolungma is its Tibetan name. Kangchenjunga and Annapurna are other peaks."},
+    {k:"Sunday boss", q:"The Hoover Dam is named after…", o:["Herbert Hoover, US president","the vacuum cleaner family","a river","its builder"], why:"Hoover backed the project as Commerce Secretary. It was called Boulder Dam for a while."} ]
 ];
