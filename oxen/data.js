@@ -208,5 +208,48 @@ const DAYS = [
     {k:"Sunday boss", q:"Went is the past of go. A swap to a completely different word is called…", o:["suppletion","ablaut","umlaut","elision"], why:"Went was borrowed from wend. Be, is and was work the same way: different words standing in for one."},
     {k:"Sunday boss", q:"Sing, sang, sung changes the vowel to show tense. That's called…", o:["ablaut","umlaut","suppletion","liaison"], why:"Ablaut is the vowel swap behind strong verbs. Umlaut is what gave us mouse and mice."},
     {k:"Sunday boss", q:"Wife, wives. Why does the f turn to v?", o:["Old English voiced f between vowels","French spelling","a printers' rule","no reason"], why:"In Old English, f between vowels was said v. The plural wīfas had its f between vowels, so it voiced. Leaf, knife and wolf did the same."},
-    {k:"Sunday boss", q:"Turkish evler (houses) but kitaplar (books). Why -ler or -lar?", o:["vowel harmony","gender","case","stress"], why:"Turkish endings match the vowels of the word: front vowels take -ler, back vowels -lar."} ]
+    {k:"Sunday boss", q:"Turkish evler (houses) but kitaplar (books). Why -ler or -lar?", o:["vowel harmony","gender","case","stress"], why:"Turkish endings match the vowels of the word: front vowels take -ler, back vowels -lar."} ],
+  // ===== Week 6 =====
+  // Mon
+  [ {k:"Odd plurals", q:"One stimulus, two ___.", o:["stimuli","stimuluses","stimula","stimulae"], why:"A Latin -us word that really does take -i in English."},
+    {k:"Strong verbs", q:"He ___ a hole in the snow.", o:["dug","digged","dag","dugged"], why:"Dig, dug, dug. Digged was standard in the King James Bible."},
+    {k:"Mood", q:"\"So help me God.\" Help here is…", o:["subjunctive: may God help me","an order","past tense","a noun"], why:"A wish, in the old subjunctive: no -s on help."},
+    {k:"Gender", q:"A female horse is a…", o:["mare","doe","jenny","sow"], why:"Mare, from Old English mere. A jenny is a female donkey."},
+    {k:"Other languages", q:"German das Mädchen (the girl) is grammatically…", o:["neuter, because of the -chen ending","feminine","masculine","plural"], why:"-chen makes a little one, and all little ones are neuter."} ],
+  // Tue
+  [ {k:"Odd plurals", q:"One referendum, two ___.", o:["referendums","referenda","referendi","referendae"], also:["referenda"], why:"Both are used. Referendums is the usual choice in Britain."},
+    {k:"Strong verbs", q:"The cat ___ under the bed.", o:["slunk","slinked","slank","slinks"], why:"Slink, slunk, slunk."},
+    {k:"Leftover endings", q:"The -kin in lambkin and bumpkin means…", o:["little","female","family","cloth"], why:"From Dutch -ken. Napkin is a little nappe, a French cloth."},
+    {k:"Mood", q:"\"Heaven forbid!\" Forbid here is…", o:["subjunctive: may heaven forbid it","past tense","an order to heaven","a noun"], why:"Another wish fossil. Not heaven forbids."},
+    {k:"Other languages", q:"French beau (handsome) becomes bel before…", o:["a vowel sound: un bel homme","a plural","a feminine noun","a number"], why:"Like nouveau, nouvel an (New Year)."} ],
+  // Wed
+  [ {k:"Odd plurals", q:"One tomato, two ___.", o:["tomatoes","tomatos","tomatoe's","tomatii"], why:"Tomatoes and potatoes take -es. Pianos, photos and radios don't."},
+    {k:"Strong verbs", q:"The balloon ___ when it hit the tree.", o:["burst","bursted","brust","bursten"], why:"Burst, burst, burst. Brust is the old form, with the r and s swapped."},
+    {k:"Gender", q:"A female deer is a…", o:["doe","sow","ewe","mare"], why:"Doe. Rabbits and hares have does too."},
+    {k:"Leftover endings", q:"The -ling in duckling and gosling means…", o:["little or young","female","many","made of"], why:"Also in darling: dear-ling, little dear."},
+    {k:"Other languages", q:"Latin: amo, amas, amat. The -t in amat means…", o:["he, she or it","I","you","they"], why:"I love, you love, he or she loves. English kept just the -s."} ],
+  // Thu
+  [ {k:"Odd plurals", q:"One court martial, two ___.", o:["courts martial","court martials","courts martials","court-martiales"], also:["court martials"], why:"Courts martial is the traditional form, with the adjective after. Court martials is now common too."},
+    {k:"Strong verbs", q:"The bee ___ me on the arm.", o:["stung","stang","stinged","stunged"], why:"Sting, stung, stung. Stang survives in some dialects."},
+    {k:"Mood", q:"I demand that she ___ the money back.", o:["give","gives","gave","giving"], also:["gives"], why:"After demand that, the subjunctive give. Gives is common in British English, so both score."},
+    {k:"Gender", q:"A female ferret is a…", o:["jill","jenny","doe","hob"], why:"Jill and hob: female and male."},
+    {k:"Other languages", q:"Swedish has two genders, called common and…", o:["neuter","feminine","masculine","plural"], why:"En for common (en katt), ett for neuter (ett hus). Old masculine and feminine merged."} ],
+  // Fri
+  [ {k:"Odd plurals", q:"One spoonful, two ___.", o:["spoonfuls","spoonsful","spoons-full","spoonfulls"], also:["spoonsful"], why:"Spoonfuls is standard. Spoonsful is older and still found."},
+    {k:"Strong verbs", q:"She has ___ the front-page story.", o:["written","wrote","writed","writ"], why:"Write, wrote, written. Writ survives as a noun: a legal writ."},
+    {k:"Leftover endings", q:"The -ock in hillock means…", o:["small","female","old","many"], why:"A small hill. The ending has worn away in many words."},
+    {k:"Mood", q:"\"Woe betide you!\" Betide is…", o:["subjunctive: may woe befall you","past tense","a noun","plural"], why:"Not woe betides: it's a wish (or a curse)."},
+    {k:"Other languages", q:"Icelandic still changes names for case. Give it to Jón is…", o:["Gefðu Jóni það","Gefðu Jón það","Gefðu Jóns það","Gefðu Jónar það"], why:"Jón, Jón, Jóni, Jóns: the dative adds -i."} ],
+  // Sat
+  [ {k:"Odd plurals", q:"One headquarters, two ___.", o:["headquarters","headquarter","headsquarters","headquarterses"], why:"Same in the singular and plural, like series and species."},
+    {k:"Strong verbs", q:"The dog ___ the bone in the garden.", o:["hid","hidded","hode","hidden"], why:"Hide, hid, hidden."},
+    {k:"Gender", q:"A female pig is a…", o:["sow","ewe","doe","jenny"], why:"Sow and boar."},
+    {k:"Mood", q:"\"Truth be told…\" Be here is…", o:["subjunctive: if truth be told","an order","plural","a noun"], why:"Not truth is told: the old subjunctive again."},
+    {k:"Other languages", q:"In Hindi, the verb in 'I went' changes depending on…", o:["whether the speaker is a man or a woman","the listener","the time of day","nothing"], why:"Main gayā (a man), main gayī (a woman)."} ],
+  // Sun
+  [ {k:"Sunday boss", q:"Cherubim and seraphim take their plural -im from…", o:["Hebrew","Latin","Greek","Old English"], why:"Cherubs is the everyday English plural."},
+    {k:"Sunday boss", q:"Brethren is a double plural because…", o:["it has a vowel change and -en","it means two brothers","it's Latin","it's Welsh"], why:"Brother, then brether (like men), then -en on top (like oxen)."},
+    {k:"Sunday boss", q:"Be, was and is come from how many different old roots?", o:["three","one","two","seven"], why:"English be is stitched together from three Indo-European roots."},
+    {k:"Sunday boss", q:"Which of these had an old strong past tense, shope?", o:["shape","sing","ride","freeze"], why:"Shape, shope, shapen. Misshapen keeps the old participle."},
+    {k:"Sunday boss", q:"Which of these is NOT a strong verb?", o:["walk","swim","ride","bite"], why:"Walk just adds -ed. Strong verbs change their vowel: swam, rode, bit."} ]
 ];
