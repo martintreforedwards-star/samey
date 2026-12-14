@@ -1,4 +1,5 @@
-// Mispelt puzzles: one week, Monday first. The game picks today's entry by weekday.
+// Mispelt puzzles: weeks of seven days, Monday first. The game picks today's entry by weekday.
+// Up to 14 Dec 2026 only the first week was played; from 15 Dec the weeks take turns (see index.html).
 // Difficulty dots rise Monday (1) to Friday (5); weekends are 3.
 // Every answer comes with a note (n): a short story about the word, shown after answering.
 // The aim: the difficulty comes from how odd English spelling is, never from making anyone feel bad.
@@ -60,6 +61,106 @@ const DAYS = [
     became: {q: "Norman French gave English the <i>cherise</i>.", c: "cherry", x: ["chervil", "cress"], n: "<i>Cherise</i> sounded plural, so a single <b>cherry</b> was coined around 1300. The French kept theirs: <i>cerise</i>."},
     sound: {s: "She would ___ over old maps for hours.", c: "pore", x: ["pour"], n: "To <b>pore</b> over something is a medieval verb of unknown origin. It has nothing to do with skin pores (from Greek) or with pouring."},
     uk: {b: "tyre", a: "tire", n: "<i>Tire</i> is the older spelling, in England too (probably short for <i>attire</i>, the wheel's clothing). Britain revived <b>tyre</b> in the 1800s, just in time for rubber ones."}
+  },
+  // ===== Week 2 (new from 15 Dec 2026) =====
+  /* Mon */ {
+    std: {c: "necessary", x: ["neccessary", "necessery"], n: "From Latin <i>necesse</i>, “unavoidable”. One collar and two sleeves: one c, two s."},
+    blame: {w: "subtle", i: 2, n: "Medieval English borrowed <i>sotil</i> from French. In the 1500s scholars added a <b>b</b> to match Latin <i>subtilis</i>. Nobody has ever said it."},
+    became: {q: "Watch out: there's a <i>nadder</i> in the long grass!", c: "adder", x: ["otter", "ladder"], n: "Old English <i>nædre</i> meant a snake. “A nadder” was heard as “an adder”, and the n slid across, just as it did in apron."},
+    sound: {s: "The head teacher is the ___ of the school.", c: "principal", x: ["principle"], n: "Both come from Latin <i>princeps</i>, “first”. A <b>principal</b> is the chief person; a <b>principle</b> is a rule or belief."},
+    uk: {b: "grey", a: "gray", n: "Both spellings are old, and both were used in Britain for centuries. Britain settled on <b>grey</b>, America on <b>gray</b>."}
+  },
+  /* Tue */ {
+    std: {c: "accommodate", x: ["accomodate", "acommodate"], n: "Latin <i>ad-</i> “to” + <i>commodus</i> “fitting”. Plenty of room here: two c's and two m's."},
+    blame: {w: "salmon", i: 2, n: "Medieval English had <i>samoun</i>, from French. Scholars put in an <b>l</b> to match Latin <i>salmo</i>, but nobody started saying it."},
+    became: {q: "Spanish traders sold <i>naranjas</i>, and English shoppers bought “a norange”.", c: "orange", x: ["melon", "lemon"], n: "The word came from Arabic <i>nāranj</i> through Spanish and French. In French and English the first n got lost, much as it did with adder."},
+    sound: {s: "We waited with ___ breath for the results.", c: "bated", x: ["baited"], n: "<b>Bated</b> is short for <i>abated</i>, “held back”. Shakespeare used it in The Merchant of Venice. Baited breath would smell of worms."},
+    uk: {b: "programme", a: "program", ctx: "on TV", n: "English had <i>program</i> first. The French-looking <b>programme</b> took over in Britain in the 1800s. For computers, Britain uses <i>program</i> too."}
+  },
+  /* Wed */ {
+    std: {c: "definitely", x: ["definately", "definitly"], n: "From Latin <i>finis</i>, “end”, as in <i>finite</i>. Spot the word <i>finite</i> inside it and you won't reach for an a."},
+    blame: {w: "indict", i: 4, n: "Medieval English wrote <i>endite</i>, and said it to rhyme with <i>write</i>. Around 1600 a <b>c</b> went in to match Latin <i>indictare</i>. We still say “in-dite”."},
+    became: {q: "Bring the <i>nauger</i> and we'll bore a hole in this plank.", c: "auger", x: ["hammer", "awl"], n: "Old English <i>nafogār</i>, a tool for boring a wheel's hub. “A nauger” became “an auger”, the same slip as adder and apron."},
+    sound: {s: "Mix the colours on your ___ before you start painting.", c: "palette", x: ["palate", "pallet"], n: "<b>Palette</b> (a painter's board) is French for a little shovel. A <i>palate</i> is the roof of your mouth; a <i>pallet</i> is a wooden platform or a straw bed."},
+    uk: {b: "mould", a: "mold", ctx: "fungus or shape", n: "Webster trimmed the u for America. Britain kept the older <b>-ould</b> spelling, as in <i>shoulder</i> and <i>boulder</i>."}
+  },
+  /* Thu */ {
+    std: {c: "occurrence", x: ["occurence", "ocurrence"], n: "Latin <i>ob-</i> + <i>currere</i>, “to run”, the root of <i>current</i> and <i>courier</i>. Double c, double r."},
+    blame: {w: "victuals", i: 2, n: "Medieval English had <i>vitaille</i>, from French. Scholars added a <b>c</b> from Latin <i>victualia</i>. It's still said “vittles”."},
+    became: {q: "Old English speakers told each other a <i>rædels</i> to pass the time.", c: "riddle", x: ["rumour", "ballad"], n: "<i>Rædels</i> was one riddle, but the final s sounded plural, so speakers dropped it, just as they did with pease and pea."},
+    sound: {s: "Don't let the noise ___ you. Keep going.", c: "faze", x: ["phase"], n: "<b>Faze</b> comes from an old dialect word, <i>feeze</i>, “to frighten”. A <i>phase</i>, from Greek, is a stage, like the moon's."},
+    uk: {b: "kerb", a: "curb", ctx: "edge of the pavement", n: "Both are versions of the same word, meaning a border or restraint. Britain uses <b>kerb</b> for the road edge and keeps <i>curb</i> for holding back."}
+  },
+  /* Fri */ {
+    std: {c: "conscience", x: ["concience", "consience"], n: "Latin <i>con-</i> “with” + <i>scientia</i> “knowing”. There's <i>science</i> hiding inside it."},
+    blame: {w: "could", i: 3, n: "Medieval English wrote <i>coude</i>. In the 1500s an <b>l</b> was added to match <i>would</i> and <i>should</i>, where the l had once been said. In could it never was."},
+    became: {q: "The children found a hairy <i>chatepelose</i> munching the cabbages.", c: "caterpillar", x: ["centipede", "earwig"], n: "Old French <i>chatepelose</i> means “hairy cat”. English speakers reshaped it to look like <i>cater</i> (to eat greedily) and <i>pillar</i> (a plunderer)."},
+    sound: {s: "The circus ___ toured every town on the coast.", c: "troupe", x: ["troop"], n: "Both are the same French word, <i>troupe</i>, “a band”. English kept <b>troupe</b> for performers and <i>troop</i> for soldiers."},
+    long: {c: "antidisestablishmentarianism", x: ["antidisestablishmenterianism", "antidisestablismentarianism"], n: "Opposition to disestablishment: removing the Church of England's place as the state church. A real Victorian debate, now mostly famous for its length."}
+  },
+  /* Sat */ {
+    std: {c: "millennium", x: ["millenium", "milennium"], n: "Latin <i>mille</i> “thousand” + <i>annus</i> “year”. The double n comes from <i>annus</i>, as in <i>annual</i> and <i>anniversary</i>."},
+    blame: {w: "foreign", i: 5, n: "Medieval English had <i>forein</i>, from French <i>forain</i>, “outside”. A <b>g</b> crept in on the model of <i>reign</i> and <i>sovereign</i>. The words aren't related."},
+    became: {q: "At an Old English wedding, all eyes were on the <i>brydguma</i>.", c: "bridegroom", x: ["bridesmaid", "best man"], n: "<i>Guma</i> meant man. When the word died out, people swapped in <i>groom</i>, which then meant a lad or servant. So the bride-man became a bride-servant."},
+    sound: {s: "The magician's ___ of hand fooled everyone.", c: "sleight", x: ["slight"], n: "<b>Sleight</b> is from Old Norse <i>slœgð</i>, “cunning”, a cousin of <i>sly</i>. <i>Slight</i>, meaning small or thin, is a different word."},
+    uk: {b: "storey", a: "story", ctx: "floor of a building", n: "Possibly from Latin <i>historia</i>: some say medieval buildings had a painted story on each level. Britain uses the <b>-ey</b> to tell it apart from a tale."}
+  },
+  /* Sun */ {
+    std: {c: "questionnaire", x: ["questionaire", "questionnair"], n: "Borrowed from French in the early 1900s, double n, <i>-aire</i> ending and all."},
+    blame: {w: "phlegm", i: 4, n: "Medieval English had <i>fleume</i>. Scholars respelt it after Greek <i>phlegma</i>, adding a <b>g</b> that's silent here but said in <i>phlegmatic</i>."},
+    became: {q: "The fishmonger had a basket of <i>crevices</i> fresh from the river.", c: "crayfish", x: ["cuttlefish", "catfish"], n: "Old French <i>crevice</i> (a crab). English speakers heard a <i>fish</i> in the end, though it isn't one."},
+    sound: {s: "The new mayor has a real ___ for public speaking.", c: "flair", x: ["flare"], n: "<b>Flair</b> is French, from <i>flairer</i>, “to smell”: a nose for something. A <i>flare</i> is a sudden flame."},
+    uk: {b: "defence", a: "defense", n: "Both spellings were used in Britain for centuries. Britain settled on <b>-ce</b>; America kept <b>-se</b>, closer to Latin <i>defensum</i>."}
+  },
+  // ===== Week 3 =====
+  /* Mon */ {
+    std: {c: "privilege", x: ["priviledge", "privelege"], n: "Latin <i>privilegium</i>: <i>privus</i> “private” + <i>lex</i> “law”. A law for one person. No d anywhere."},
+    blame: {w: "ghost", i: 1, n: "Old English <i>gāst</i>. When William Caxton set up England's first printing press in the 1470s, his Flemish-trained typesetters spelt it with <b>gh</b>, as in Flemish <i>gheest</i>. It stuck."},
+    became: {q: "Medieval builders added a lean-to <i>pentis</i> against the castle wall.", c: "penthouse", x: ["gatehouse", "outhouse"], n: "Old French <i>apentis</i>, a lean-to. English reshaped the end into <i>house</i>. Today it's the poshest flat at the top."},
+    sound: {s: "The church bells rang out a joyful ___.", c: "peal", x: ["peel"], n: "<b>Peal</b> is short for <i>appeal</i>, a summons to church. <i>Peel</i>, from Latin <i>pilare</i>, is what you do to an orange."},
+    uk: {b: "catalogue", a: "catalog", n: "From Greek <i>katalogos</i>, a list. America gradually shortened it to <b>catalog</b>; Britain kept the French-style <b>-ogue</b>, as in <i>dialogue</i>."}
+  },
+  /* Tue */ {
+    std: {c: "cemetery", x: ["cemetary", "cemetry"], n: "From Greek <i>koimētērion</i>, “sleeping place”. Three e's, like a row of headstones."},
+    blame: {w: "aghast", i: 2, n: "Medieval English had <i>agast</i>, “frightened”. The <b>h</b> came in by association with <i>ghost</i>, which had just got its own h."},
+    became: {q: "He looked very <i>shamefast</i> when he was caught.", c: "shamefaced", x: ["two-faced", "red-faced"], n: "<i>Shamefast</i> meant held fast by shame. People heard <i>face</i> in it, and it fits: shame shows on your face."},
+    sound: {s: "Wait for your ___, then walk on stage.", c: "cue", x: ["queue"], n: "Actors' scripts once marked entrances with <i>q</i>, maybe for Latin <i>quando</i>, “when”. <b>Queue</b>, a line, is French for a tail."},
+    uk: {b: "pyjamas", a: "pajamas", n: "From Hindi and Urdu <i>pāyjāma</i>, “leg garment”, brought home from India. Britain went with <b>py-</b>, America with <b>pa-</b>."}
+  },
+  /* Wed */ {
+    std: {c: "restaurant", x: ["restaraunt", "resturant"], n: "French <i>restaurer</i>, “to restore”. The first Paris restaurants sold restoring broths."},
+    blame: {w: "whole", i: 0, n: "Old English <i>hāl</i>, related to <i>hale</i> and <i>heal</i>. In the 1400s some people spelt it with a <b>w</b> to show a dialect way of saying it. The spelling stayed, the sound didn't."},
+    became: {q: "Spanish sailors grumbled about the <i>cucarachas</i> in the ship's biscuits.", c: "cockroach", x: ["cockerel", "woodlouse"], n: "Spanish <i>cucaracha</i>, made to sound like English: <i>cock</i> and <i>roach</i>. It has nothing to do with either."},
+    sound: {s: "The baby was ___ on Christmas Day.", c: "born", x: ["borne"], n: "Both come from the verb <i>bear</i>. <b>Born</b> is used for birth; <i>borne</i> means carried, as in “airborne”."},
+    uk: {b: "sceptic", a: "skeptic", n: "From Greek <i>skeptikos</i>, “thoughtful”. Britain kept the Latin-style <b>sc</b>, America went back to the Greek k sound in spelling too."}
+  },
+  /* Thu */ {
+    std: {c: "pharaoh", x: ["pharoah", "pharoh"], n: "From an Egyptian phrase for “great house”, the palace, through Hebrew and Greek. The a comes before the o."},
+    blame: {w: "isle", i: 1, n: "Medieval English had <i>ile</i>, from French. In the 1500s scholars added an <b>s</b> from Latin <i>insula</i>. Then <i>island</i> caught it too."},
+    became: {q: "Old English speakers gathered for a <i>byrgels</i> in the churchyard.", c: "burial", x: ["service", "harvest"], n: "Like <i>rædels</i> and riddle, <i>byrgels</i> sounded plural, so the s was dropped, and it ended up looking like <i>-ial</i> words."},
+    sound: {s: "Our local ___ helped get the bus stop moved.", c: "councillor", x: ["counsellor"], n: "A <b>councillor</b> sits on a council. A <i>counsellor</i> gives counsel (advice). Two different Latin words, <i>concilium</i> and <i>consilium</i>."},
+    uk: {b: "jewellery", a: "jewelry", n: "From French <i>jouel</i>, a jewel. Britain doubles the l and keeps the extra e; America trims both."}
+  },
+  /* Fri */ {
+    std: {c: "parallel", x: ["paralell", "parrallel"], n: "Greek <i>para allēlois</i>, “beside one another”. The two l's in the middle stand side by side, like parallel lines."},
+    blame: {w: "gherkin", i: 1, n: "From early modern Dutch <i>gurkkijn</i>, a little cucumber. English spelling added an <b>h</b>, which also stops readers saying the g like a j."},
+    became: {q: "Her hands were sore and she had an <i>angnægl</i> on her thumb.", c: "hangnail", x: ["toenail", "fingertip"], n: "Old English <i>ang</i> meant painful (as in <i>anguish</i>). Once that word was forgotten, people heard <i>hang</i>, which suits a loose flap of skin."},
+    sound: {s: "The hurricane will ___ havoc on the coast.", c: "wreak", x: ["reek"], n: "<b>Wreak</b> is Old English <i>wrecan</i>, “to drive out, avenge”. To <i>reek</i> is to smell strongly."},
+    long: {c: "honorificabilitudinitatibus", x: ["honorificabilitudinatibus", "honorificabilitudinitatibas"], n: "Shakespeare gave it to the clown Costard in Love's Labour's Lost. With 27 letters, it's the longest word in his plays."}
+  },
+  /* Sat */ {
+    std: {c: "bureaucracy", x: ["beaurocracy", "bureacracy"], n: "French <i>bureau</i>, “desk”, plus Greek <i>kratos</i>, “power”. Literally rule by desks."},
+    blame: {w: "aisle", i: 2, n: "From French <i>aile</i>, a wing of a church. In the 1700s people mixed it up with <i>isle</i> and borrowed its silent <b>s</b>."},
+    became: {q: "The new word for a woman, <i>femelle</i>, looked a lot like <i>male</i> once English got hold of it.", c: "female", x: ["feline", "fellow"], n: "Old French <i>femelle</i>, from Latin <i>femella</i>, a little woman. English respelt it to match <i>male</i>, but the two words aren't related."},
+    sound: {s: "The branch of the apple tree, or ___, broke in the wind.", c: "bough", x: ["bow"], n: "<b>Bough</b> is Old English <i>bōg</i>. The <i>bow</i> you take on stage comes from Old English <i>būgan</i>, to bend."},
+    uk: {b: "licence", a: "license", ctx: "the noun", n: "Britain uses <b>licence</b> for the noun and <i>license</i> for the verb, like practice and practise. America uses <i>license</i> for both."}
+  },
+  /* Sun */ {
+    std: {c: "manoeuvre", x: ["manouevre", "manoeuver"], n: "French <i>manœuvre</i>, from Latin <i>manu operari</i>, “to work by hand”. America simplified it to <i>maneuver</i>."},
+    blame: {w: "scent", i: 1, n: "From French <i>sentir</i>, “to feel, smell”. English wrote <i>sent</i> until the 1600s, when a <b>c</b> appeared, perhaps on the model of <i>scene</i> and <i>science</i>."},
+    became: {q: "We picked wild <i>moussérons</i> in the woods for supper.", c: "mushroom", x: ["mustard", "marrow"], n: "From French <i>mousseron</i>. English speakers reshaped it with <i>room</i> on the end, which it has nothing to do with."},
+    sound: {s: "Close the window, there's a terrible ___.", c: "draught", x: ["draft"], n: "Same word, two spellings. In Britain a <b>draught</b> is a breeze (or a beer from the tap); a <i>draft</i> is a first version."},
+    uk: {b: "aeroplane", a: "airplane", n: "<b>Aeroplane</b> is from French <i>aéroplane</i>, from Greek <i>aēr</i>. America respelt it as <i>airplane</i>."}
   }
 ];
 
