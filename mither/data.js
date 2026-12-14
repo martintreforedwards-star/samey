@@ -372,17 +372,88 @@ const THEMES = {
       {big: "barney", q: "What does it mean?", c: "a row", x: ["a dance", "a pub", "a nap"], n: "<i>Barney</i>, an argument or fight, a word Polari shared with general British slang."},
       {big: "minced", q: "What does it mean?", c: "walked off daintily", x: ["ate quickly", "chopped up", "shouted"], n: "To <i>mince</i>, walk with small, affected steps. So: “The food was awful and dreary, so we had a row and flounced off.”"}
     ]
+  },
+  tongue6: {
+    name: "Which tongue?", sub: "One, two, three across the isles. Which language is this?",
+    qs: [
+      {big: "un, dau, tri", q: "Which language?", c: "Welsh", x: ["Cornish", "Manx", "Irish"], n: "Welsh. Compare Latin <i>unus, duo, tres</i>: they're all distant cousins."},
+      {big: "aon, dhà, trì", q: "Which language?", c: "Scottish Gaelic", x: ["Irish", "Manx", "Welsh"], n: "Scottish Gaelic. The h in <i>dhà</i> softens the d."},
+      {big: "a haon, a dó, a trí", q: "Which language?", c: "Irish", x: ["Scottish Gaelic", "Manx", "Cornish"], n: "Irish, counting with the little word <i>a</i> in front, as you do when just counting."},
+      {big: "onan, dew, tri", q: "Which language?", c: "Cornish", x: ["Welsh", "Manx", "Scots"], n: "Cornish. <i>Tri</i> is the same as Welsh, its closest relation."},
+      {big: "nane, jees, tree", q: "Which language?", c: "Manx", x: ["Irish", "Scottish Gaelic", "Cornish"], n: "Manx, spelt the English way. <i>Jees</i> sounds a lot like Irish <i>dó</i> once you know the d softened."}
+    ]
+  },
+  cousin6: {
+    name: "Cousin words", sub: "One word across the Celtic languages. Which is the missing one?",
+    qs: [
+      {q: "<b>bird</b>: Welsh <i>aderyn</i> · Cornish <i>edhen</i> · Gaelic <i>eun</i> · Irish <i>éan</i> · Manx <b>?</b>", c: "eean", x: ["edhen", "ayn", "eunag"], n: "Manx <i>eean</i>, like Irish <i>éan</i>. Welsh and Cornish are the other branch."},
+      {q: "<b>salt</b>: Welsh <i>halen</i> · Gaelic <i>salann</i> · Irish <i>salann</i> · Manx <i>sollan</i> · Cornish <b>?</b>", c: "holan", x: ["salann", "sollan", "sal"], n: "Cornish <i>holan</i>, like Welsh <i>halen</i>. The Gaelic side's <i>salann</i> is closer to Latin <i>sal</i>."},
+      {q: "<b>eye</b>: Welsh <i>llygad</i> · Cornish <i>lagas</i> · Gaelic <i>sùil</i> · Manx <i>sooill</i> · Irish <b>?</b>", c: "súil", x: ["llygad", "lagas", "seel"], n: "Irish <i>súil</i>. The Welsh and Cornish words are twins of each other."},
+      {q: "<b>wind</b>: Cornish <i>gwyns</i> · Gaelic <i>gaoth</i> · Irish <i>gaoth</i> · Manx <i>geay</i> · Welsh <b>?</b>", c: "gwynt", x: ["gaoth", "geay", "gwin"], n: "Welsh <i>gwynt</i>, a cousin of Latin <i>ventus</i> and English <i>wind</i>."},
+      {q: "<b>hand</b>: Welsh <i>llaw</i> · Cornish <i>leuv</i> · Irish <i>lámh</i> · Manx <i>laue</i> · Gaelic <b>?</b>", c: "làmh", x: ["llaw", "laue", "leuv"], n: "Scottish Gaelic <i>làmh</i>. All five go back to the same old Celtic word."}
+    ]
+  },
+  map6: {
+    name: "Map it", sub: "Which language gave these places their names?",
+    qs: [
+      {big: "Lis-", q: "As in Lisburn and Lismore. Which language?", c: "Irish", x: ["Welsh", "Old Norse", "Scots"], n: "Irish <i>lios</i>, a ring fort, the earthen enclosure round an old farmstead."},
+      {big: "-by", q: "As in Grimsby and Whitby. Which language?", c: "Old Norse", x: ["Old English", "Latin", "Welsh"], n: "Old Norse <i>býr</i>, a farm or village. There are hundreds across the old Danelaw."},
+      {big: "Bryn-", q: "As in Brynmawr and Brynamman. Which language?", c: "Welsh", x: ["Cornish", "Irish", "Old Norse"], n: "Welsh <i>bryn</i>, a hill. Brynmawr is the big hill."},
+      {big: "Inch-", q: "As in Inchcolm and Inchmurrin. Which language?", c: "Scottish Gaelic", x: ["Scots", "Old Norse", "Cornish"], n: "Gaelic <i>innis</i>, an island or a riverside meadow. Nothing to do with inches."},
+      {big: "Porth-", q: "As in Porthcurno and Porthleven. Which language?", c: "Cornish", x: ["Old Norse", "Irish", "Scottish Gaelic"], n: "Cornish <i>porth</i>, a cove or harbour, from Latin <i>portus</i>. Welsh has it too, as in Porthmadog."}
+    ]
+  },
+  lallans7: {
+    name: "Lallans", sub: "Scots and Ulster Scots. What does it mean?",
+    qs: [
+      {big: "braw", q: "If the weather's braw, it's…", c: "fine, lovely", x: ["bitterly cold", "wet and windy", "foggy"], n: "Scots <i>braw</i>, fine or splendid, a cousin of English <i>brave</i>."},
+      {big: "gallus", q: "Glasgow. A gallus wee boy is…", c: "bold and cheeky", x: ["shy", "small for his age", "lost"], n: "From <i>gallows</i>: once ‘fit to be hanged’, now said with admiration."},
+      {big: "sleekit", q: "Burns's “wee, sleekit, cow'rin, tim'rous beastie” is a mouse that's…", c: "sleek and smooth-coated", x: ["sly", "starving", "scruffy"], n: "In Burns it means sleek. Today sleekit more often means sly and underhand."},
+      {big: "ben", q: "If someone's ben the hoose, they're…", c: "through in the other room", x: ["out the back", "upstairs", "on the doorstep"], n: "<i>Ben</i>, the inner room, and <i>but</i>, the outer one: a but and ben is a two-room cottage."},
+      {big: "gurn", q: "Ulster Scots. If a wean's gurning, they're…", c: "crying or whingeing", x: ["pulling faces", "laughing", "sulking quietly"], n: "In Ulster and Scotland gurning is whining. In Cumbria it's pulling faces, with a world championship at Egremont."}
+    ]
+  },
+  hidden3: {
+    name: "Hidden tongues", sub: "The quieter languages of these islands: Romani, Shelta and the cants.",
+    qs: [
+      {q: "Chav probably comes from Angloromani <i>chavvi</i>, meaning…", c: "child", x: ["thief", "stranger", "friend"], n: "Long used in Kent for a child or youngster before it became a sneer."},
+      {big: "wonga", q: "Slang for money, probably from Angloromani <i>wanga</i>, which meant…", c: "coal", x: ["gold", "bread", "silver"], n: "Coal, and then money: both kept you going."},
+      {q: "Which slang word for a knife came from Romani?", c: "shiv", x: ["blade", "chopper", "cutter"], n: "From Romani <i>chiv</i>, a blade. It's also spelt chiv."},
+      {big: "cove", q: "In old thieves' cant, a cove was…", c: "a man, a chap", x: ["a hiding place", "a stolen horse", "a prison"], n: "Common in the 1700s and 1800s, and in Dickens: the Artful Dodger uses it."},
+      {big: "nab", q: "In thieves' cant, to nab meant…", c: "to seize or steal", x: ["to sleep", "to tell lies", "to run away"], n: "Cant from the 1600s that went mainstream: police still nab suspects."}
+    ]
+  },
+  story3: {
+    name: "Story day", sub: "Languages lost, saved and brought back.",
+    qs: [
+      {q: "Which year's Welsh Language Act said Welsh and English should be treated equally in public life in Wales?", c: "1993", x: ["1963", "1973", "2003"], n: "A later law, in 2011, made Welsh an official language in Wales."},
+      {q: "What is the Irish-language TV channel in Ireland called?", c: "TG4", x: ["S4C", "BBC Alba", "RTÉ Gaeilge"], n: "It began in 1996 as Teilifís na Gaeilge."},
+      {q: "In which year was a single Standard Written Form agreed for revived Cornish?", c: "2008", x: ["1908", "1958", "1988"], n: "After decades of rival spellings, it gave schools and signs one way to write the language."},
+      {q: "The Bunscoill Ghaelgagh, a primary school that teaches in Manx, opened in…", c: "2001", x: ["1951", "1971", "2021"], n: "Its pupils are among the first native speakers of Manx since Ned Maddrell's day."},
+      {q: "Irish became an official working language of the European Union in…", c: "2007", x: ["1973", "1995", "2019"], n: "Full use across EU business followed in 2022."}
+    ]
+  },
+  polari6: {
+    name: "Polari Sunday", sub: "The boss round. Translate this Polari sentence one word at a time.",
+    sentence: "The crimper had nishta for the rent, so he sold his drag and went home on his plates for a cackle.",
+    qs: [
+      {big: "crimper", q: "What does it mean?", c: "a hairdresser", x: ["a tailor", "a landlord", "a barman"], n: "<i>Crimper</i>, from crimping hair. It's still heard in British slang."},
+      {big: "nishta", q: "What does it mean?", c: "nothing", x: ["plenty", "a little", "a promise"], n: "<i>Nishta</i>, nothing, probably from Yiddish <i>nishto</i>, there isn't."},
+      {big: "drag", q: "What does it mean?", c: "clothes, especially a woman's clothes worn by a man", x: ["a car", "a cigarette", "a heavy bag"], n: "Polari gave English drag, as in drag queen."},
+      {big: "plates", q: "What does it mean?", c: "feet", x: ["hands", "dishes", "shoes"], n: "Rhyming slang, plates of meat, which Polari took on board."},
+      {big: "cackle", q: "What does it mean?", c: "a chat, a gossip", x: ["a laugh at someone", "a drink", "a dance"], n: "To <i>cackle</i>, to chatter. So: “The hairdresser had nothing for the rent, so he sold his clothes and walked home for a gossip.”"}
+    ]
   }
 };
 // Monday first. Each weekday works through its own list, one step per week, then starts again.
 // Step 0 is launch week (23 to 29 Nov 2026), so the first days played never change.
 // Friday and Saturday still alternate the four strands (launch week was a "New tongues" week).
 const SLOTS = [
-  ["tongue", "tongue2", "tongue3", "tongue4", "tongue5"],
-  ["cousin", "cousin2", "cousin3", "cousin4", "cousin5"],
-  ["map", "map2", "map3", "map4", "map5"],
-  ["lallans", "lallans2", "lallans3", "lallans4", "lallans5", "lallans6"],
-  ["newt", "hidden", "newt2", "hidden2", "newt3"],
-  ["ghost", "story", "ghost2", "story2", "ghost3"],
-  ["polari", "polari2", "polari3", "polari4", "polari5"]
+  ["tongue", "tongue2", "tongue3", "tongue4", "tongue5", "tongue6"],
+  ["cousin", "cousin2", "cousin3", "cousin4", "cousin5", "cousin6"],
+  ["map", "map2", "map3", "map4", "map5", "map6"],
+  ["lallans", "lallans2", "lallans3", "lallans4", "lallans5", "lallans6", "lallans7"],
+  ["newt", "hidden", "newt2", "hidden2", "newt3", "hidden3"],
+  ["ghost", "story", "ghost2", "story2", "ghost3", "story3"],
+  ["polari", "polari2", "polari3", "polari4", "polari5", "polari6"]
 ];
