@@ -207,5 +207,55 @@ const DAYS = [
     m: [["Jessica", "The Merchant of Venice"], ["Vanessa", "Cadenus and Vanessa"], ["Pamela", "Arcadia"], ["mentor", "The Odyssey"]],
     q: {ask: "Oldest to newest coinage", i: [["tintinnabulation", "1849"], ["Gilded Age", "1873"], ["trilby", "1894"], ["triffid", "1951"]], n: "The trilby hat is named after the heroine of George du Maurier's novel Trilby (1894), who wore one on stage."},
     s: {t: "Knickerbocker", c: "A History of New York", o: ["The Legend of Sleepy Hollow", "Rip Van Winkle", "The Last of the Mohicans"], n: "Washington Irving published his comic history (1809) as the work of an imaginary old Dutchman, Diedrich Knickerbocker. New Yorkers became Knickerbockers, and so did baggy Dutch-style breeches."}
+  },
+  /* ---------- Week 5 (first plays 21 Dec 2026) ---------- */
+  /* Mon */ {
+    p: {t: "heffalump", h: "A child's word for an elephant, or an imaginary beast.", c: "A. A. Milne", o: ["Beatrix Potter", "Kenneth Grahame", "Enid Blyton"], n: "In Winnie-the-Pooh (1926), Pooh and Piglet dig a trap to catch one."},
+    x: {f: "words coined in fiction", w: ["heffalump", "trilby", "Wendy house"], odd: "teddy bear", n: "Teddy bears are named after a real man, US President Theodore Roosevelt."},
+    m: [["Wendy house", "Peter Pan"], ["trilby", "Trilby"], ["Oompa-Loompa", "Charlie and the Chocolate Factory"], ["Quidditch", "Harry Potter and the Philosopher's Stone"]],
+    q: {ask: "Oldest to newest coinage", i: [["Wendy house", "1904"], ["heffalump", "1926"], ["Oompa-Loompa", "1964"], ["Quidditch", "1997"]], n: "In Peter Pan, the Lost Boys build a little house around Wendy. Barrie also made Wendy a popular name."},
+    s: {t: "trilby (the hat)", c: "Trilby", o: ["The Prisoner of Zenda", "Little Lord Fauntleroy", "Three Men in a Boat"], n: "George du Maurier's 1894 novel. In the stage version the heroine wore a soft felt hat, and the hat took her name."}
+  },
+  /* Tue */ {
+    p: {t: "time machine", h: "A device for travelling through time.", c: "H. G. Wells", o: ["Jules Verne", "Arthur Conan Doyle", "Mary Shelley"], n: "The Time Machine (1895). Others had imagined travelling in time, but Wells gave us the machine."},
+    x: {f: "science fiction coinages", w: ["ansible", "heat-ray", "Babel fish"], odd: "laser", n: "Laser was named by real physicists: light amplification by stimulated emission of radiation."},
+    m: [["ansible", "Rocannon's World"], ["Babel fish", "The Hitchhiker's Guide to the Galaxy"], ["heat-ray", "The War of the Worlds"], ["atomic bomb", "The World Set Free"]],
+    q: {ask: "Oldest to newest science fiction coinage", i: [["heat-ray", "1898"], ["atomic bomb", "1914"], ["ansible", "1966"], ["Babel fish", "1978"]], n: "Ursula K. Le Guin's ansible lets people talk across light years instantly. Plenty of later writers borrowed it."},
+    s: {t: "atomic bomb", c: "The World Set Free", o: ["The War in the Air", "The Shape of Things to Come", "The First Men in the Moon"], n: "H. G. Wells, 1914, thirty years before the real thing. The physicist Leo Szilard read it in 1932, and soon after came up with the idea of a nuclear chain reaction."}
+  },
+  /* Wed */ {
+    p: {t: "Bunburying", h: "Inventing an imaginary friend or relative as an excuse to get out of things.", c: "Oscar Wilde", o: ["George Bernard Shaw", "Noël Coward", "W. S. Gilbert"], n: "In The Importance of Being Earnest (1895), Algernon invents a sickly friend called Bunbury whenever he wants to escape."},
+    x: {f: "words coined in fiction", w: ["Bunburying", "Pooterish", "Lady Bountiful"], odd: "busybody", n: "Busybody is just busy + body, in English since the 1500s."},
+    m: [["Pooterish", "The Diary of a Nobody"], ["Lady Bountiful", "The Beaux' Stratagem"], ["bumbledom", "Oliver Twist"], ["Fauntleroy", "Little Lord Fauntleroy"]],
+    q: {ask: "Oldest to newest, by when the book or play appeared", i: [["Lady Bountiful", "1707"], ["Fauntleroy", "1886"], ["Pooterish", "1892"], ["Bunburying", "1895"]], n: "Some of these words caught on a few years after the characters did."},
+    s: {t: "Pooterish", c: "The Diary of a Nobody", o: ["Three Men in a Boat", "The Pickwick Papers", "Diary of a Provincial Lady"], n: "Charles Pooter is the self-important clerk in George and Weedon Grossmith's comic novel (1892)."}
+  },
+  /* Thu */ {
+    p: {t: "droog", h: "A gang member or thug.", c: "Anthony Burgess", o: ["George Orwell", "Aldous Huxley", "Alan Sillitoe"], n: "A Clockwork Orange (1962). Alex and his gang speak Nadsat, a slang built from Russian, where <i>drug</i> means friend."},
+    x: {f: "words coined in fiction", w: ["droog", "granfalloon", "Mary Sue"], odd: "groupie", n: "Groupie came out of the 1960s music scene, not a story."},
+    m: [["droog", "A Clockwork Orange"], ["granfalloon", "Cat's Cradle"], ["Mary Sue", "A Trekkie's Tale"], ["genetic engineering", "Dragon's Island"]],
+    q: {ask: "Oldest to newest coinage", i: [["genetic engineering", "1951"], ["droog", "1962"], ["granfalloon", "1963"], ["Mary Sue", "1973"]], n: "Mary Sue comes from a 1973 Star Trek fan story that mocked too-perfect heroines."},
+    s: {t: "granfalloon", c: "Cat's Cradle", o: ["Slaughterhouse-Five", "Breakfast of Champions", "Catch-22"], n: "Kurt Vonnegut (1963): a proud but meaningless group, like people who happen to come from the same place."}
+  },
+  /* Fri */ {
+    p: {t: "Dulcinea", h: "A sweetheart, especially an idealised one.", c: "Miguel de Cervantes", o: ["François Rabelais", "Lope de Vega", "Giovanni Boccaccio"], n: "Don Quixote's lady love: in fact a farm girl he has hardly met."},
+    x: {f: "words from Don Quixote", w: ["quixotic", "Dulcinea", "Rosinante"], odd: "picaresque", n: "Picaresque comes from Spanish <i>pícaro</i>, a rogue, and the old Spanish tales about rogues, not from Cervantes's novel."},
+    m: [["Dulcinea", "Don Quixote"], ["cloud-cuckoo-land", "The Birds"], ["Laputan", "Gulliver's Travels"], ["Pantagruelian", "Pantagruel"]],
+    q: {ask: "Oldest to newest, by when the book or play appeared", i: [["cloud-cuckoo-land", "414 BC"], ["Pantagruelian", "1532"], ["Dulcinea", "1605"], ["Laputan", "1726"]], n: "Laputa is Swift's flying island of dreamy, impractical scientists."},
+    s: {t: "cloud-cuckoo-land", c: "The Birds", o: ["The Frogs", "Lysistrata", "The Clouds"], n: "Aristophanes' comedy (414 BC): two Athenians persuade the birds to build a city in the sky."}
+  },
+  /* Sat */ {
+    p: {t: "worm (in computing)", h: "A program that copies itself from computer to computer across a network.", c: "John Brunner", o: ["William Gibson", "Philip K. Dick", "J. G. Ballard"], n: "In The Shockwave Rider (1975) a hero sets loose a self-copying ‘tapeworm’. Real computer worms followed in the 1980s."},
+    x: {f: "science fiction coinages (books, radio and film)", w: ["Babel fish", "lightsaber", "droid"], odd: "satellite", n: "Satellite is from Latin <i>satelles</i>, an attendant. Kepler used it for Jupiter's moons in 1611."},
+    m: [["worm", "The Shockwave Rider"], ["droid", "Star Wars"], ["time machine", "The Time Machine"], ["Nadsat", "A Clockwork Orange"]],
+    q: {ask: "Oldest to newest science fiction coinage", i: [["time machine", "1895"], ["worm", "1975"], ["droid", "1977"], ["Babel fish", "1978"]], n: "Droid is short for android, a word that is much older."},
+    s: {t: "lightsaber", c: "Star Wars", o: ["Star Trek", "Flash Gordon", "Dune"], n: "George Lucas's 1977 film. Early drafts of the script called it a laser sword."}
+  },
+  /* Sun */ {
+    p: {t: "Jeeves", h: "A perfect manservant who always knows best.", c: "P. G. Wodehouse", o: ["Evelyn Waugh", "Agatha Christie", "E. F. Benson"], n: "Bertie Wooster's valet first appeared in 1915. Today a brilliant butler or fixer is a Jeeves."},
+    x: {f: "words coined in fiction", w: ["Jeeves", "Eeyorish", "whizzpopper"], odd: "dogsbody", n: "Dogsbody was Royal Navy slang for a junior officer who did the dull jobs."},
+    m: [["Jeeves", "My Man Jeeves"], ["whizzpopper", "The BFG"], ["Eeyorish", "Winnie-the-Pooh"], ["mithril", "The Fellowship of the Ring"]],
+    q: {ask: "Oldest to newest coinage", i: [["Jeeves", "1915"], ["Eeyorish", "1926"], ["mithril", "1954"], ["whizzpopper", "1982"]], n: "Eeyore, Pooh's gloomy donkey friend, made his debut in 1926. Eeyorish came later."},
+    s: {t: "whizzpopper", c: "The BFG", o: ["Matilda", "The Twits", "George's Marvellous Medicine"], n: "Roald Dahl (1982): a whizzpopper is a fart, and in giant country it's perfectly polite."}
   }
 ];
