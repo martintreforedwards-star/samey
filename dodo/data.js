@@ -209,5 +209,55 @@ const DAYS = [
     m: [["gill", "quarter of a pint"], ["peck", "two gallons"], ["stone", "14 pounds"], ["hundredweight", "112 pounds"]],
     q: {ask: "Oldest to newest", i: [["decimal day", "1971"], ["pound coin", "1983"], ["£2 coin", "1998"], ["plastic £5 note", "2016"]], n: "Decimal day was 15 February 1971."},
     s: {t: "give me a ring", c: "The bell inside a telephone", o: ["A doorbell", "A buzzer", "A dial tone"], n: "Telephones had real bells until the 1980s. Mobiles kept the word."}
+  },
+  /* ---------- Week 5 (first plays 21 Dec 2026) ---------- */
+  /* Mon */ {
+    p: {t: "bobby-dazzler", h: "“Ooh, that new hat of yours is a real bobby-dazzler.”", c: "Something or someone outstanding", o: ["A policeman's whistle", "A flashy con man", "A firework"], n: "Northern dialect, from <i>dazzle</i>. Nothing to do with the police."},
+    x: {f: "old words for a fuss", w: ["to-do", "hoo-ha", "brouhaha"], odd: "shindig", n: "A shindig is a lively party, not a fuss, though one can lead to the other."},
+    m: [["slacks", "trousers"], ["plimsolls", "trainers"], ["mackintosh", "raincoat"], ["pinafore", "apron"]],
+    q: {ask: "Oldest to newest, by first broadcast", i: [["BBC radio", "1922"], ["BBC television", "1936"], ["ITV", "1955"], ["Channel 4", "1982"]], n: "BBC television stopped for the whole of the Second World War, from 1939 to 1946."},
+    s: {t: "roll down the window", c: "Car windows wound up and down by a handle", o: ["Roller blinds", "Shop shutters", "Garage doors"], n: "Most car windows are electric now, but we still roll them down."}
+  },
+  /* Tue */ {
+    p: {t: "jiggery-pokery", h: "“There's been some jiggery-pokery with the raffle tickets.”", c: "Sneaky trickery", o: ["A lively dance", "A muddle of paperwork", "Poking the fire"], n: "Probably from Scots <i>joukery-pawkery</i>, from <i>jouk</i>, to dodge."},
+    x: {f: "old words for nonsense", w: ["poppycock", "codswallop", "tommyrot"], odd: "hobnob", n: "To hobnob is to mix with important people. It once meant to drink together, taking turns."},
+    m: [["settee", "sofa"], ["bureau", "desk"], ["standard lamp", "floor lamp"], ["tallboy", "chest of drawers"]],
+    q: {ask: "Oldest to newest way to pay", i: [["cheque", "1659"], ["Bank of England note", "1694"], ["Barclaycard", "1966"], ["contactless card", "2007"]], n: "The oldest surviving British cheque was written in London in 1659."},
+    s: {t: "film (a video on your phone)", c: "Photographic film", o: ["Cling film", "A thin layer of dust", "The cinema"], n: "Phones have no film in them, but we still film things."}
+  },
+  /* Wed */ {
+    p: {t: "valise", h: "“He packed his valise for a weekend in Brighton.”", c: "A small travelling bag", o: ["A dressing gown", "A hatbox", "A wooden trunk"], n: "Borrowed from French in the 1600s. Today it's a suitcase or a holdall."},
+    x: {f: "1920s dances", w: ["Charleston", "Black Bottom", "shimmy"], odd: "twist", n: "The twist was a 1960s craze, set off by Chubby Checker's 1960 hit."},
+    m: [["typist", "word processor"], ["milkman", "supermarket"], ["coalman", "central heating"], ["rag-and-bone man", "recycling centre"]],
+    q: {ask: "Smallest to largest old liquid measure", i: [["gill", "¼ pint"], ["pint", "1 pint"], ["quart", "2 pints"], ["gallon", "8 pints"]], n: "The pint survives in pubs and on milk bottles. The rest are fading fast."},
+    s: {t: "the save icon", c: "Floppy disks", o: ["Filing cabinets", "Cassette tapes", "Hard drives"], n: "Plenty of people who click it every day have never held a floppy disk."}
+  },
+  /* Thu */ {
+    p: {t: "hoity-toity", h: "“We don't need her hoity-toity ways round here.”", c: "Snooty and superior", o: ["Giggly and silly", "Fussy about food", "Loud and showy"], n: "A rhyming word from the 1600s, when it first meant giddy, frolicking behaviour."},
+    x: {f: "old words for a pub", w: ["alehouse", "tavern", "taproom"], odd: "chophouse", n: "A chophouse was a restaurant serving chops and steaks."},
+    m: [["meat safe", "fridge"], ["kitchen range", "cooker"], ["scrubbing board", "washing machine"], ["pestle and mortar", "food processor"]],
+    q: {ask: "Oldest to newest at the Royal Mail", i: [["the Penny Black", "1840"], ["postcodes (first trial)", "1959"], ["first- and second-class post", "1968"], ["Postman Pat", "1981"]], n: "Postcodes were first tried in Norwich."},
+    s: {t: "car boot", c: "The luggage box on a horse-drawn coach", o: ["Riding boots", "Wheel clamps", "Tyre treads"], n: "Coaches had a boot for luggage long before cars. Americans say trunk."}
+  },
+  /* Fri */ {
+    p: {t: "inkwell", h: "“Dip your nib in the inkwell, and mind you don't blot.”", c: "A pot of ink set into a school desk", o: ["A fountain pen cartridge", "A tray for drying letters", "A rubber stamp pad"], n: "Many old school desks still have the hole where it sat."},
+    x: {f: "old words for a bag", w: ["reticule", "portmanteau", "carpetbag"], odd: "pomander", n: "A pomander was a ball of sweet-smelling spices, carried to ward off bad smells."},
+    m: [["carbon paper", "photocopier"], ["typewriter", "keyboard"], ["Rolodex", "contacts app"], ["fax", "email"]],
+    q: {ask: "Smallest to largest", i: [["dozen", "12"], ["baker's dozen", "13"], ["score", "20"], ["gross", "144"]], n: "A gross is a dozen dozens. A score survives in “three score years and ten”."},
+    s: {t: "run out of steam", c: "Steam engines", o: ["Kettles", "Steam irons", "Saunas"], n: "A locomotive that ran low on steam slowed to a stop, just like us on a Friday."}
+  },
+  /* Sat */ {
+    p: {t: "balderdash", h: "“Don't talk balderdash, man!”", c: "Nonsense", o: ["Cheek", "Showing off", "Swearing"], n: "In the 1590s it meant a frothy liquid, then a mix of drinks such as beer and milk. Nonsense came later."},
+    x: {f: "old women's garments", w: ["bloomers", "petticoat", "pinafore"], odd: "cravat", n: "A cravat is a man's neckcloth, the ancestor of the tie."},
+    m: [["slide projector", "laptop slideshow"], ["Polaroid", "phone photo"], ["VHS tape", "streaming"], ["video shop", "download"]],
+    q: {ask: "Oldest to newest way to watch a film at home in Britain", i: [["VHS", "1978"], ["DVD", "1998"], ["Blu-ray", "2006"], ["Netflix", "2012"]], n: "VHS won the 1980s format war against Betamax."},
+    s: {t: "lock, stock and barrel", c: "The parts of an old gun", o: ["Brewery equipment", "A shopkeeper's stock-take", "Canal locks"], n: "A musket had a lock (the firing part), a stock (the wooden handle) and a barrel. All three meant the whole thing."}
+  },
+  /* Sun */ {
+    p: {t: "candlewick", h: "“Gran's spare bed had a pink candlewick bedspread.”", c: "A tufted cotton fabric, used for bedspreads", o: ["A long thin taper", "A lacy net curtain", "A knitted tea cosy"], n: "Named after the thick cotton yarn used for candle wicks. Very 1970s."},
+    x: {f: "old words for a fight", w: ["fisticuffs", "fracas", "donnybrook"], odd: "hullabaloo", n: "A hullabaloo is a noisy fuss. A donnybrook is named after a rowdy fair held at Donnybrook in Dublin."},
+    m: [["gaol", "jail"], ["shew", "show"], ["connexion", "connection"], ["to-day", "today"]],
+    q: {ask: "First to last to close on the British high street", i: [["Woolworths", "2009"], ["Blockbuster", "2013"], ["Toys R Us", "2018"], ["Debenhams", "2021"]], n: "Woolworths had been on British high streets since 1909."},
+    s: {t: "ringing off the hook", c: "Phones that hung on a hook", o: ["Bells on a door", "Coat hooks", "Fishing lines"], n: "Old phones hung on a hook when not in use. Busy ones rang so much they seemed to shake loose."}
   }
 ];
