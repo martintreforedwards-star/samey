@@ -116,6 +116,7 @@ const D=DAYS[WK*7+WD];
 const CYC=Math.floor((Math.floor(EPOCH/7)-2966)/WEEKS); // how many times the weeks have come round
 // Any round but the match round can hold a list: each time the weeks come round, the next one is used.
 for(const k of['p','s','x','q','w'])if(Array.isArray(D[k]))D[k]=D[k][((CYC%D[k].length)+D[k].length)%D[k].length];
+if(Array.isArray(D.m[0][0]))D.m=D.m[((CYC%D.m.length)+D.m.length)%D.m.length]; // match round as a list of sets
 const THEME=WD===6?'Hobbies and pastimes':'';
 const SKEY='gamey-'+keyOf(N);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));

@@ -300,3 +300,76 @@ const DAYS = [
     m: [["pishing", "Birdwatching"], ["touch", "Bell ringing"], ["downward dog", "Yoga"], ["respawn", "Video games"]]
   }
 ];
+
+// ---- Second time round (from 20 Dec 2026) ----
+// EXTRA[slot] adds a new version of a round for the next time that data day comes round (lists work as described above).
+// The match round can be a list too: a list of match sets.
+const EXTRA = {
+ 13: {p:{t:"AFOL",h:"A grown-up who never stopped building.",c:"Lego building",o:["Model railways","Board games","Cosplay"],n:"Adult Fan of Lego. Some of them build cities on their dining tables."},
+      s:{t:"pull out all the stops",c:"Organ playing",o:["Bell ringing","Steam railways","Sailing"],n:"An organ's stops control which sets of pipes sound. Pull them all out and you get the loudest, fullest sound."},
+      x:{f:"Photography",w:["aperture","golden hour","rule of thirds"],odd:"gambit",n:"A gambit is a chess opening where you give up a piece for an advantage."},
+      q:{ask:"Hardest to softest pencil",i:[["2H","hard"],["HB","middle"],["2B","soft"],["6B","very soft"]],n:"H is for hard, B for black. Artists love the soft B pencils."},
+      m:[["selvedge","Sewing"],["f-stop","Photography"],["topiary","Gardening"],["cast off","Knitting"]]},
+ 14: {s:{t:"a game of two halves",c:"Football",o:["Rugby union","Cricket","Ice hockey"],n:"A favourite football cliché: whatever happened in the first half, the second can turn it all round."},
+      x:{f:"Boxing",w:["jab","haymaker","glass jaw"],odd:"flick-flack",n:"A flick-flack is a gymnastics move: a back handspring."},
+      q:{ask:"Shortest to longest Olympic swimming race",i:[["50m freestyle","50 m"],["200m individual medley","200 m"],["800m freestyle","800 m"],["1500m freestyle","1,500 m"]],n:"The 1500m is the longest race in the pool. Open-water swimmers go 10 km."},
+      m:[["dink","Pickleball"],["bump","Volleyball"],["double axel","Figure skating"],["try","Rugby union"]]},
+ 15: {s:{t:"across the board",c:"Horse racing",o:["Chess","Darts","Snooker"],n:"In American racing, a bet across the board backs a horse to win, place and show, covering every outcome."},
+      x:{f:"Horse racing",w:["each way","stewards' enquiry","odds-on"],odd:"bogey",n:"A bogey is golf: one over par on a hole."},
+      q:{ask:"Fewest to most players a side on the field",i:[["basketball","5"],["ice hockey","6"],["netball","7"],["rugby union","15"]],n:"The goalkeeper counts in ice hockey's six."},
+      m:[["eagle","Golf"],["power play","Ice hockey"],["drag flick","Hockey"],["bullseye","Darts"]]},
+ 16: {p:{t:"bunny hop",h:"Jumping the whole bike off the ground.",c:"Cycling",o:["Skateboarding","Snowboarding","Horse riding"],n:"Both wheels leave the ground at once. Handy for kerbs and potholes."},
+      s:{t:"out of left field",c:"Baseball",o:["Cricket","American football","Rounders"],n:"Something unexpected. Exactly why left field is debated, but it's a baseball phrase."},
+      x:{f:"Sailing",w:["jib","port","heel"],odd:"drop goal",n:"A drop goal is rugby: kicked over the bar after the ball bounces."},
+      q:{ask:"Shortest to longest race",i:[["100 metres","100 m"],["mile","1,609 m"],["10,000 metres","10 km"],["marathon","42.195 km"]],n:"The mile is no longer an Olympic event, but it still has its own world record."},
+      m:[["ace","Tennis"],["clean and jerk","Weightlifting"],["half-pipe","Snowboarding"],["coxless four","Rowing"]]},
+ 17: {p:{t:"brace",h:"Two goals in one game by the same player.",c:"Football",o:["Ice hockey","Cricket","Rugby union"],n:"A brace is a pair, as in a brace of pheasants. Three goals makes a hat-trick."},
+      s:{t:"behind the eight ball",c:"Pool",o:["Snooker","Bowls","Bar billiards"],n:"In some pool games, your ball sitting behind the black eight ball leaves you badly stuck."},
+      x:{f:"Table tennis",w:["chop","loop","shakehand grip"],odd:"double top",n:"Double top is darts: the double 20 at the top of the board."},
+      q:{ask:"Smallest to largest ball",i:[["table tennis ball","40 mm"],["golf ball","43 mm"],["tennis ball","6.7 cm"],["football","22 cm"]],n:"A golf ball is only a whisker bigger than a table tennis ball, but nearly 20 times heavier."},
+      m:[["parallel bars","Gymnastics"],["home run","Baseball"],["bunker","Golf"],["penalty corner","Hockey"]]},
+ 18: {s:{t:"the gloves are off",c:"Boxing",o:["Cricket","Fencing","Ice hockey"],n:"Boxers who fought bare-knuckle meant real business. Now it means no more holding back."},
+      x:{f:"Fencing",w:["parry","lunge","foil"],odd:"maiden over",n:"A maiden over is cricket: six balls with no runs scored off them."},
+      q:{ask:"Earliest to latest invented",i:[["rugby (according to legend)","1823"],["basketball","1891"],["volleyball","1895"],["snowboarding","1965"]],n:"Rugby's legend says William Webb Ellis picked up the ball and ran with it at Rugby School in 1823. Historians doubt it."},
+      m:[["double Dutch","Skipping"],["spare","Ten-pin bowling"],["mark","Aussie rules"],["checkmate","Chess"]]},
+ 19: {s:{t:"bowled over",c:"Cricket",o:["Bowls","Ten-pin bowling","Croquet"],n:"A batter is bowled when the ball hits the stumps. To be bowled over is to be knocked out by surprise."},
+      x:{f:"Swimming",w:["butterfly","backstroke","tumble turn"],odd:"Fosbury flop",n:"The Fosbury flop is a high jump technique, named after Dick Fosbury, who won gold with it in 1968."},
+      q:{ask:"Fewest to most players a side",i:[["beach volleyball","2"],["polo","4"],["water polo","7"],["Gaelic football","15"]],n:"Water polo's seven includes the goalkeeper."},
+      m:[["lob","Tennis"],["triple jump","Athletics"],["puck","Ice hockey"],["green jacket","Golf"]]},
+ 20: {s:{t:"on the same wavelength",c:"Radio",o:["Surfing","Sailing","Birdwatching"],n:"Two radios tuned to the same wavelength can hear each other. Radio hams still chat this way."},
+      x:{f:"Gardening",w:["deadheading","pricking out","mulch"],odd:"basting",n:"Basting is sewing (loose temporary stitches) or cooking (spooning juices over meat)."},
+      q:{ask:"Lowest to highest chess title",i:[["Candidate Master","CM"],["FIDE Master","FM"],["International Master","IM"],["Grandmaster","GM"]],n:"FIDE, the world chess body, awards all four."},
+      m:[["kiln","Pottery"],["anagram","Crosswords"],["sourdough starter","Baking"],["tremolo","Guitar playing"]]},
+ 21: {s:{t:"game, set and match",c:"Tennis",o:["Badminton","Squash","Table tennis"],n:"The umpire's call when the final point is won. Off court it means a decisive win."},
+      x:{f:"Athletics",w:["false start","hurdles","steeplechase"],odd:"scrum half",n:"The scrum half is a rugby position."},
+      q:{ask:"Shortest to longest court or pitch",i:[["badminton court","13.4 m"],["tennis court","23.8 m"],["basketball court","28 m"],["football pitch","about 100 m"]],n:"Football pitches vary: anywhere from about 90 to 120 metres long."},
+      m:[["wicketkeeper","Cricket"],["conversion","Rugby union"],["face-off","Ice hockey"],["vault","Gymnastics"]]},
+ 22: {s:{t:"tee something up",c:"Golf",o:["Snooker","Croquet","Darts"],n:"Golfers set the ball on a tee to drive it. Now we tee up meetings, deals and surprises."},
+      x:{f:"Rowing",w:["stroke","bow","sculls"],odd:"birdie",n:"A birdie is golf: one under par on a hole."},
+      q:{ask:"Lowest to highest score with one dart",i:[["single 20","20"],["outer bull","25"],["bullseye","50"],["treble 20","60"]],n:"The treble 20 beats the bullseye, which is why the pros aim for it."},
+      m:[["lane rope","Swimming"],["piste","Skiing"],["free throw","Basketball"],["third man","Cricket"]]},
+ 23: {s:{t:"a full-court press",c:"Basketball",o:["Tennis","Netball","Volleyball"],n:"Defending all over the court rather than waiting near your own basket. Now any all-out effort."},
+      x:{f:"Horse riding",w:["dressage","canter","fetlock"],odd:"half volley",n:"A half volley is a tennis or football shot, hit just after the ball bounces."},
+      q:{ask:"Earliest to latest in a day of Test cricket",i:[["the toss","before play"],["lunch","about 1pm"],["tea","about 3.40pm"],["stumps","end of play"]],n:"Yes, there really is a tea break."},
+      m:[["penalty shootout","Football"],["triple axel","Figure skating"],["leg slip","Cricket"],["stone","Curling"]]},
+ 24: {s:{t:"the home straight",c:"Horse racing",o:["Rowing","Cycling","Motor racing"],n:"The last straight stretch before the finishing post. Fitting for the last day of the year."},
+      x:{f:"Cribbage",w:["his nobs","fifteen two","crib"],odd:"kong",n:"A kong is a set of four identical tiles in mahjong."},
+      q:{ask:"Shortest to longest period of play",i:[["boxing round","3 minutes"],["ice hockey period","20 minutes"],["rugby union half","40 minutes"],["football half","45 minutes"]],n:"Women's professional boxing rounds are two minutes."},
+      m:[["royal flush","Poker"],["chequered flag","Motor racing"],["albatross","Golf"],["tiki-taka","Football"]]},
+ 25: {s:{t:"a clean sheet",c:"Football",o:["Cricket","Snooker","Hockey"],n:"A keeper who lets in no goals keeps a clean sheet. Handy for a fresh start on 1 January."},
+      x:{f:"Hockey",w:["short corner","bully off","reverse stick"],odd:"silly point",n:"Silly point is a cricket fielding position, dangerously close to the batter."},
+      q:{ask:"Fewest to most squares or points on the board",i:[["noughts and crosses","9"],["Connect Four","42"],["chess","64"],["Go","361"]],n:"Go is played on the 361 points where the lines of a 19 by 19 grid cross."},
+      m:[["dunk","Basketball"],["drop goal","Rugby union"],["handstand","Gymnastics"],["stroke play","Golf"]]},
+ 26: {s:{t:"throw someone a curveball",c:"Baseball",o:["Cricket","Tennis","Bowls"],n:"A pitch that swerves, catching the batter out. Now any nasty surprise."},
+      x:{f:"Archery",w:["nock","quiver","fletching"],odd:"flight",n:"A dart's flight is the little fin at the back. Arrows have fletching."},
+      q:{ask:"Fewest to most pieces at the start",i:[["draughts","24"],["backgammon","30"],["chess","32"],["Go (stones in the bowls)","361"]],n:"In Go the board starts empty, and the stones go on one at a time."},
+      m:[["bagel","Tennis"],["one hundred and eighty","Darts"],["tuck","Diving"],["pit lane","Motor racing"]]},
+ 27: {s:{t:"come up trumps",c:"Card games",o:["Brass bands","Horse racing","Snooker"],n:"Trumps are the suit that beats all others. Turn one up and you save the day."},
+      x:{f:"Sewing",w:["selvedge","tacking","bias binding"],odd:"dovetail",n:"A dovetail is a woodworking joint."},
+      q:{ask:"Earliest to latest in the gardening year",i:[["chit seed potatoes","February"],["sow runner beans outside","May"],["lift early potatoes","July"],["plant tulip bulbs","November"]],n:"Tulips go in late, once it's cold, which helps keep a disease called tulip fire away."},
+      m:[["fretwork","Woodwork"],["stamp hinge","Stamp collecting"],["drop spindle","Spinning"],["first edition","Book collecting"]]}
+};
+for(const [i,o] of Object.entries(EXTRA)){const d=DAYS[i];for(const k in o){
+  if(k==='m')d.m=Array.isArray(d.m[0][0])?[...d.m,o.m]:[d.m,o.m];
+  else d[k]=Array.isArray(d[k])?(d[k].length<2?[...d[k],o[k]]:d[k]):[d[k],o[k]];
+}}
