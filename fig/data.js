@@ -82,5 +82,48 @@ const DAYS = [
     {k:"Sunday boss", q:"In Nineteen Eighty-Four, which ministry runs the war?", o:["the Ministry of Peace","the Ministry of Love","the Ministry of Truth","the Ministry of Plenty"], why:"Minipax. Love runs the torture, Truth the propaganda, Plenty the rationing."},
     {k:"Sunday boss", q:"To bowdlerise, cutting the rude bits from a book, comes from…", o:["Thomas Bowdler, who cleaned up Shakespeare","Bowdler's Bible, a Victorian children's Bible","an old printers' word for blotting out","a Victorian censor's office in Bow"], why:"Thomas Bowdler's Family Shakespeare cut anything unfit to read aloud to the family."},
     {k:"Sunday boss", q:"\"Extraordinary rendition\"", ask:MEAN, o:["secretly moving a prisoner to another country for questioning","a special performance","an unusually fast extradition","a royal pardon"], why:"A 2000s term for transferring suspects abroad, outside normal legal process."},
-    {k:"Sunday boss", q:"Which of these is NOT a euphemism for the toilet?", o:["the scullery","the smallest room","the necessary","the jakes"], why:"A scullery was a back kitchen for washing up. The necessary and the jakes are old names for the loo."} ]
+    {k:"Sunday boss", q:"Which of these is NOT a euphemism for the toilet?", o:["the scullery","the smallest room","the necessary","the jakes"], why:"A scullery was a back kitchen for washing up. The necessary and the jakes are old names for the loo."} ],
+  // ===== Week 3 (first plays 21 Dec 2026) =====
+  // Mon
+  [ {k:"Decode", q:"\"He's between jobs.\"", ask:MEAN, o:["He's out of work","He's changing careers","He does two jobs","He's on holiday"], why:"Unemployed, with a hopeful spin on it."},
+    {k:"British politeness", q:"A Brit tastes your cooking: \"Not bad at all.\"", ask:MEAN, o:["It's really very good","It's just about edible","It needs salt","I've had better"], why:"British understatement runs backwards: not bad at all is high praise."},
+    {k:"Estate agents", q:"\"Cosy\"", ask:MEAN, o:["It's very small","It has good heating","It's well furnished","It's in a quiet street"], why:"Cosy, compact, bijou: the smaller the flat, the warmer the word."},
+    {k:"Office-speak", q:"\"Let's touch base next week.\"", ask:MEAN, o:["Let's have a quick catch-up","Let's go back to basics","Let's meet at head office","Let's agree the budget"], why:"Borrowed from baseball, where a runner touches the base to be safe."},
+    {k:"School reports", q:"\"A very sociable member of the class.\"", ask:HINT, o:["Talks too much","Has lots of friends","Helps the others","Works well in groups"], why:"Report code for chatty. The teacher has noticed, believe us."} ],
+  // Tue
+  [ {k:"Decode", q:"\"Vertically challenged\"", ask:MEAN, o:["short","afraid of heights","bad at climbing","lazy"], why:"A jokey 1990s phrase that mocks over-careful language as much as it spares anyone's feelings."},
+    {k:"Office-speak", q:"\"Going forward…\"", ask:MEAN, o:["From now on","After a promotion","When we move office","Faster than before"], why:"Business-speak for from now on, often meaning let's not talk about what went wrong."},
+    {k:"Estate agents", q:"\"Bijou\"", ask:MEAN, o:["Tiny","Jewel-like and expensive","French-style","Newly decorated"], why:"French for a jewel. In an estate agent's hands, it means you won't fit a sofa in."},
+    {k:"Football-speak", q:"A pundit: \"He's not the quickest.\"", ask:MEAN, o:["He's slow","He thinks before he acts","He's careful in the tackle","He's carrying an injury"], why:"The politest way to say a player has no pace at all."},
+    {k:"Around the world", q:"In German, das stille Örtchen, the quiet little place, is…", o:["the toilet","the cemetery","the library","the spare bedroom"], why:"The loo again. Every language seems to need a quiet, cosy name for it."} ],
+  // Wed
+  [ {k:"Decode", q:"\"A bit under the weather\"", ask:MEAN, o:["Unwell","Caught in the rain","Fed up","Worn out"], why:"Probably from sailors, sent below deck out of the bad weather when they felt seasick."},
+    {k:"Money-speak", q:"\"Negative growth\"", ask:MEAN, o:["shrinking","slow growth","no change at all","growth abroad"], why:"An economy that's getting smaller, described as if it were still growing."},
+    {k:"Estate agents", q:"\"An up-and-coming area\"", ask:MEAN, o:["It isn't nice yet","It's newly built","It's on a hill","It's popular with families"], why:"It might be lovely one day. Today, possibly not."},
+    {k:"Shops", q:"\"Pre-loved\"", ask:MEAN, o:["second-hand","antique","staff favourite","ex-display"], why:"Second-hand, with a warm glow."},
+    {k:"War words", q:"\"Friendly fire\"", ask:MEAN, o:["being hit by your own side","a warning shot","a ceasefire","covering fire"], why:"There is nothing friendly about it: the phrase softens a terrible mistake."} ],
+  // Thu
+  [ {k:"Decode", q:"\"Let's have a comfort break.\"", ask:MEAN, o:["Let's stop for the toilet","Let's have a coffee","Let's have a nap","Let's stretch our legs"], why:"Meeting-speak for a loo break."},
+    {k:"British politeness", q:"\"I'm sure it's my fault, but…\"", ask:MEAN, o:["It's your fault","It really is my fault","It's nobody's fault","Let's forget about it"], why:"The apology that isn't one. Whatever follows the but is the real message."},
+    {k:"Obituary code", q:"Newspaper obituary: \"She was a free spirit.\"", ask:HINT, o:["She did things her own way, whatever anyone thought","She was very generous","She travelled widely","She was poor"], why:"Obituary code for unconventional, possibly wild."},
+    {k:"Rhyming slang", q:"\"Use your loaf!\" Loaf of bread means…", o:["head","money","eyes","feet"], why:"Loaf of bread: head. So use your loaf means think."},
+    {k:"School reports", q:"\"Tries hard.\"", ask:HINT, o:["Struggles, despite the effort","Top of the class","Very competitive","Hard to teach"], why:"Kind, true, and a little worrying."} ],
+  // Fri
+  [ {k:"Decode", q:"After Christmas dinner, Grandad is \"a little merry\".", ask:MEAN, o:["tipsy","happy","asleep","full"], why:"Merry once meant pleasantly drunk, which may explain a lot about Christmas."},
+    {k:"British politeness", q:"Unwrapping a present: \"Oh, you shouldn't have!\"", ask:MEAN, o:["Thank you, whatever I think of it","Please take it back","It cost too much","I already have one"], why:"It means thank you. Sometimes it also means you really shouldn't have."},
+    {k:"Decode", q:"\"Festive spirit\"", ask:HINT, o:["alcohol","Christmas cheer","the Holy Ghost","carol singers"], why:"A pun as much as a euphemism: spirits are drinks."},
+    {k:"Office-speak", q:"Auto-reply: \"Out of office until the new year.\"", ask:MEAN, o:["I'm not reading your email","I'm working from home","I'm on a business trip","I'm ill"], why:"The most honest message of the year."},
+    {k:"Around the world", q:"In Spanish, irse al otro barrio, to go off to the other neighbourhood, means…", o:["to die","to move house","to get married","to emigrate"], why:"A gentle way of saying someone has died."} ],
+  // Sat
+  [ {k:"Decode", q:"\"Economically inactive\"", ask:MEAN, o:["not working or looking for work","on a low income","retired early","bankrupt"], why:"The statistics term covers students, carers and the retired as well as those who've given up looking."},
+    {k:"Estate agents", q:"\"Viewing essential\"", ask:MEAN, o:["The photos don't do it any favours","It's very popular","Viewings by appointment only","The view is stunning"], why:"Code for: you have to see it to believe it, and you may not."},
+    {k:"Football-speak", q:"\"He's taken a knock.\"", ask:MEAN, o:["He's injured","He's been dropped","He's lost confidence","He's been fined"], why:"A knock can be anything from a bruise to a broken bone."},
+    {k:"Politics", q:"\"Lessons will be learned.\"", ask:MEAN, o:["Something went badly wrong","There will be staff training","The school will reopen","Nothing went wrong"], why:"Said after a disaster, usually instead of saying who was to blame."},
+    {k:"Blunt words", q:"Calling a car a banger is a…", o:["dysphemism","euphemism","simile","pun"], why:"Picking the rude word on purpose: banger, jalopy, rust bucket."} ],
+  // Sun
+  [ {k:"Sunday boss", q:"\"Enhanced interrogation\"", ask:MEAN, o:["torture","long questioning","lie detector tests","good cop, bad cop"], why:"A phrase from the 2000s that critics said existed to avoid saying torture."},
+    {k:"Sunday boss", q:"Which of these is NOT a way of saying someone is drunk?", o:["peckish","merry","tipsy","well-oiled"], why:"Peckish means hungry."},
+    {k:"Sunday boss", q:"The word euphemism first turns up in English in…", o:["the 1600s","the 1400s","the 1800s","the 1900s"], why:"In Thomas Blount's dictionary of hard words, Glossographia (1656)."},
+    {k:"Sunday boss", q:"A company is \"downsizing\".", ask:MEAN, o:["cutting jobs","moving to a smaller office","cutting prices","merging with a rival"], why:"Smaller means fewer people."},
+    {k:"Sunday boss", q:"Which of these does NOT mean pregnant?", o:["in the pink","expecting","in the family way","with child"], why:"In the pink means in good health."} ]
 ];
