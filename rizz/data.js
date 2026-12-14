@@ -37,7 +37,16 @@ const MEAN = [
  {w:"girl dinner",a:"A meal of snacks put together on a plate instead of cooking",f:["A dinner party for friends","A meal cooked by children","A very healthy salad"],o:"Bits of cheese, crackers and grapes: that's girl dinner."},
  {w:"romantasy",a:"Books that mix romance with fantasy",f:["Daydreaming about a holiday","A romantic film set in Rome","A love letter written as a poem"],o:"A blend of <i>romance</i> and <i>fantasy</i>, and a bestselling shelf of its own."},
  {w:"demure",a:"Modest and understated, said with a wink",f:["Grumpy before breakfast","Very loud and confident","Slightly dizzy"],o:"An old word made fashionable again by a 2024 TikTok trend: ‘very demure, very mindful’. Dictionary.com's Word of the Year for 2024."},
- {w:"lore",a:"The backstory behind a person, thing or event",f:["Gossip you shouldn't share","A list of rules","A very long speech"],o:"Borrowed from fan talk about films and games. ‘What's the lore behind that hat?’"}
+ {w:"lore",a:"The backstory behind a person, thing or event",f:["Gossip you shouldn't share","A list of rules","A very long speech"],o:"Borrowed from fan talk about films and games. ‘What's the lore behind that hat?’"},
+ // ---- New from 15 Dec 2026 ----
+ {"w": "cuffing season", "a": "Autumn and winter, when single people look for someone to settle down with", "f": ["The January sales, when shops cut prices", "The weeks when police do extra road checks", "Shirt-shopping before the office party"], "o": "As if people want to be ‘cuffed’ together for the cold months. Added to Merriam-Webster in 2026."},
+ {"w": "petrichor", "a": "The earthy smell when rain falls after a dry spell", "f": ["The shine on a wet pavement", "A rainbow you can only see from a plane", "The sound of rain on a tent"], "o": "Coined by two Australian scientists in 1964, from Greek <i>petra</i> (stone) and <i>ichor</i> (the fluid in the veins of the gods)."},
+ {"w": "uncanny valley", "a": "The eerie feeling you get from a robot or animation that's almost, but not quite, human", "f": ["A wide valley where echoes sound strange", "A dip in sales after a big launch", "The sleepy feeling after a heavy lunch"], "o": "From a 1970 essay by the Japanese robotics professor Masahiro Mori. Added to Merriam-Webster in 2026."},
+ {"w": "whack-a-mole", "a": "A problem that pops up somewhere else as soon as you deal with it", "f": ["A garden pest that keeps coming back", "A cheap fairground prize", "A hurried attempt to tidy up"], "o": "From the arcade game. Merriam-Webster added this sense in 2026."},
+ {"w": "beach read", "a": "A light, easy book for a holiday", "f": ["A message written in the sand", "A local guidebook to the coast", "A book that's been dropped in the sea"], "o": "Added to Merriam-Webster in 2024."},
+ {"w": "heat index", "a": "How hot it feels, combining temperature and humidity", "f": ["A list of the year's hottest days", "A rating for how spicy a chilli is", "The temperature inside a car in summer"], "o": "Added to Merriam-Webster in 2024. In Britain we'd say ‘it's close’."},
+ {"w": "dungeon crawler", "a": "A video game about exploring a maze full of monsters and treasure", "f": ["Someone who loves visiting castles", "A very slow internet connection", "A spider found in cellars"], "o": "Added to Merriam-Webster in 2024."},
+ {"w": "For You page", "a": "The personalised feed of videos on a social media app", "f": ["A page of a magazine for readers' letters", "A gift voucher you print at home", "A section of a will for the family"], "o": "Often shortened to FYP. Added to Merriam-Webster in 2024."}
 ];
 
 // Round 2 · When did it land? w = word, by = who named it, a = the year, f = three wrong years, o = the story.
@@ -108,7 +117,15 @@ const FAKE = [
  {r:[["splooting","Lying flat with legs stretched out behind, as dogs and squirrels do","Collins Word of the Year shortlist, 2022"],["Carolean","Of the reign of King Charles III","Collins Word of the Year shortlist, 2022"],["vibe shift","A big change in the mood or fashion","Collins Word of the Year shortlist, 2022"]],k:["pawcrastinate","Stroking the cat instead of getting on with work"]},
  {r:[["goblin mode","Being unapologetically lazy and scruffy","Oxford Word of the Year, 2022"],["metaverse","A virtual world where people meet as avatars","Oxford Word of the Year shortlist, 2022"],["permacrisis","A long spell of one crisis after another","Collins Word of the Year, 2022"]],k:["gremlin hours","The late-night hours when you make bad decisions"]},
  {r:[["brat","Confident, independent and a bit hedonistic","Collins Word of the Year, 2024"],["manifest","To picture something you want, hoping it comes true","Cambridge Word of the Year, 2024"],["brain rot","The dulling effect of too much trivial online content","Oxford Word of the Year, 2024"]],k:["glumbling","Mumbling crossly to yourself while you tidy up"]},
- {r:[["parasocial","Feeling close to a famous person you've never met","Cambridge Word of the Year, 2025"],["rage bait","Posts made to annoy people into clicking","Oxford Word of the Year, 2025"],["vibe coding","Making software by describing it to an AI","Collins Word of the Year, 2025"]],k:["bingeblur","Forgetting which episode of a series you're on"]}
+ {r:[["parasocial","Feeling close to a famous person you've never met","Cambridge Word of the Year, 2025"],["rage bait","Posts made to annoy people into clicking","Oxford Word of the Year, 2025"],["vibe coding","Making software by describing it to an AI","Collins Word of the Year, 2025"]],k:["bingeblur","Forgetting which episode of a series you're on"]},
+ // ---- New from 15 Dec 2026 ----
+ {"r": [["street corn", "Grilled corn on the cob coated in a creamy spread", "Merriam-Webster, 2024"], ["burrata", "Soft mozzarella with a creamy centre", "Merriam-Webster, 2024"], ["okonomiyaki", "A savoury Japanese pancake", "Dictionary.com, 2025"]], "k": ["saucewalk", "Carrying a takeaway home very carefully so nothing spills"]},
+ {"r": [["dad joke", "A corny joke of the kind dads love to tell", "Merriam-Webster, 2026"], ["trash panda", "A raccoon", "Merriam-Webster, 2026"], ["cuffing season", "Autumn and winter, when single people look for a partner", "Merriam-Webster, 2026"]], "k": ["pundemic", "A sudden outbreak of puns in a group chat"]},
+ {"r": [["teraflop", "A measure of computer speed: a trillion calculations a second", "Merriam-Webster, 2025"], ["dumbphone", "A basic mobile phone without apps", "Merriam-Webster, 2025"], ["For You page", "The personalised feed on a social media app", "Merriam-Webster, 2024"]], "k": ["tabnesia", "Forgetting why you opened a browser tab"]},
+ {"r": [["petrichor", "The pleasant smell when rain falls after a dry spell", "Merriam-Webster, 2025"], ["heat index", "How hot it feels, combining temperature and humidity", "Merriam-Webster, 2024"], ["spotted lanternfly", "An insect pest from Asia now spreading in the US", "Merriam-Webster, 2024"]], "k": ["drizzlecast", "A weather forecast that hedges every bet"]},
+ {"r": [["snog", "British slang for a long kiss", "Merriam-Webster, 2024"], ["beach read", "A light, easy book for a holiday", "Merriam-Webster, 2024"], ["maneki-neko", "A Japanese figure of a beckoning cat, for good luck", "Dictionary.com, 2025"]], "k": ["poolscroll", "Reading your phone instead of your book on holiday"]},
+ {"r": [["dungeon crawler", "A video game about exploring a maze of monsters and treasure", "Merriam-Webster, 2024"], ["whack-a-mole", "A problem that keeps popping up somewhere else", "Merriam-Webster, 2026"], ["uncanny valley", "The eerie feeling from something almost, but not quite, human", "Merriam-Webster, 2026"]], "k": ["lagstalgia", "Missing the slow internet of your childhood"]},
+ {"r": [["farm-to-table", "Food that comes straight from local farms", "Merriam-Webster, 2025"], ["ghost kitchen", "A kitchen that only cooks for delivery", "Merriam-Webster, 2025"], ["capicola", "An Italian cold cut of cured pork", "Merriam-Webster, 2024"]], "k": ["menuflage", "Fancy menu wording that hides a very plain dish"]}
 ];
 
 // ---------- Rounds added on 28 Oct 2026 ----------
@@ -146,7 +163,18 @@ const BLEND = [
  {w:"edutainment",a:"education + entertainment",f:["edit + entertainment","educate + attainment","Eden + containment"],o:"Learning dressed up as fun."},
  {w:"Bollywood",a:"Bombay + Hollywood",f:["Bolton + Hollywood","bold + wood","bowl + Hollywood"],o:"India's Hindi film industry, from the old name of Mumbai."},
  {w:"Chunnel",a:"Channel + tunnel",f:["chunk + funnel","chain + tunnel","church + funnel"],o:"A nickname for the Channel Tunnel, which opened in 1994."},
- {w:"mockumentary",a:"mock + documentary",f:["mocking + commentary","mock + momentary","mockery + rotary"],o:"A spoof made to look like a real documentary."}
+ {w:"mockumentary",a:"mock + documentary",f:["mocking + commentary","mock + momentary","mockery + rotary"],o:"A spoof made to look like a real documentary."},
+ // ---- New from 15 Dec 2026 ----
+ {"w": "sitcom", "a": "situation + comedy", "f": ["sitting + common", "site + communication", "sitter + comic"], "o": "A comedy built around the same characters and setting each week. In use since the 1960s."},
+ {"w": "moped", "a": "motor + pedal", "f": ["mop + speed", "motion + peddle", "more + pedestrian"], "o": "From Swedish, where it was made from <i>motor</i> and <i>pedaler</i>, because early ones had pedals too."},
+ {"w": "skort", "a": "skirt + shorts", "f": ["ski + sport", "skate + court", "sky + resort"], "o": "Shorts with a flap that looks like a skirt."},
+ {"w": "cronut", "a": "croissant + doughnut", "f": ["crown + nut", "crouton + peanut", "crumb + coconut"], "o": "Created by the New York pastry chef Dominique Ansel in 2013. The name is a trademark."},
+ {"w": "Tanzania", "a": "Tanganyika + Zanzibar", "f": ["tan + Zambia", "Tanzanite + Kenya", "Tana + Nigeria"], "o": "The two countries united in 1964 and blended their names too."},
+ {"w": "carjack", "a": "car + hijack", "f": ["car + jack (the tool)", "carry + jacket", "cart + jackpot"], "o": "To steal a car by force, usually with the driver still in it."},
+ {"w": "gerrymander", "a": "Gerry + salamander", "f": ["German + gander", "germ + meander", "Jerry + commander"], "o": "In 1812 a Massachusetts voting district redrawn under Governor Elbridge Gerry was said to look like a salamander."},
+ {"w": "breathalyser", "a": "breath + analyser", "f": ["breather + lyser", "breath + analysis", "breadth + aligner"], "o": "The roadside test for alcohol on your breath, from the 1960s."},
+ {"w": "workaholic", "a": "work + alcoholic", "f": ["work + holiday", "worker + frolic", "workout + aholic"], "o": "From the late 1960s. It started a family: chocoholic, shopaholic."},
+ {"w": "Velcro", "a": "velours + crochet", "f": ["velvet + crow", "velocity + crock", "Velma + Crocs"], "o": "French for velvet and hook. The Swiss inventor George de Mestral got the idea from burrs stuck to his dog."}
 ];
 
 // Old word, new trick · old = what it used to mean; a = the new meaning.
@@ -178,7 +206,18 @@ const TRICK = [
  {w:"feed",old:"food for animals",a:"The stream of posts you scroll through on an app",f:["A phone's charging cable","A list of your passwords","A notification sound"],o:"Like the feed given to animals, it never stops coming."},
  {w:"tag",old:"a label",a:"To link someone's name to a photo or post",f:["To chase someone in the playground","To block someone","To copy a post"],o:"So they get notified, whether they like the photo or not."},
  {w:"handle",old:"the part of something you hold",a:"Your username online",f:["Your password","Your profile photo","Your phone number"],o:"Borrowed from CB radio slang, where it meant your nickname."},
- {w:"follow",old:"to walk behind someone",a:"To subscribe to someone's posts",f:["To copy someone's style","To track someone's location","To reply to every post"],o:"Twitter made it everyday language."}
+ {w:"follow",old:"to walk behind someone",a:"To subscribe to someone's posts",f:["To copy someone's style","To track someone's location","To reply to every post"],o:"Twitter made it everyday language."},
+ // ---- New from 15 Dec 2026 ----
+ {"w": "cooked", "old": "heated until ready to eat", "a": "Doomed, done for or worn out", "f": ["Very well prepared", "Calm and relaxed", "Good at cooking"], "o": "‘I'm cooked’ means it's all over. Teen slang from the 2020s."},
+ {"w": "ate", "old": "had a meal", "a": "Did something brilliantly", "f": ["Ran out of time", "Gave up halfway", "Got very full"], "o": "‘She ate (and left no crumbs).’ From the slang of Black and LGBTQ+ ballroom culture."},
+ {"w": "shade", "old": "shelter from the sun", "a": "A quiet, sly insult", "f": ["A secret plan", "A loyal friend", "A long, sulky silence"], "o": "From the drag ball scene, and spread by the 1990 documentary Paris Is Burning: ‘throwing shade’."},
+ {"w": "receipts", "old": "proof that you paid", "a": "Evidence, often screenshots, that proves what someone said or did", "f": ["Money you've saved", "A list of things to do", "Old messages you've deleted"], "o": "‘I've got the receipts’ means you can prove it."},
+ {"w": "drip", "old": "a drop of falling water", "a": "Stylish clothes and accessories", "f": ["A boring person", "A slow internet connection", "A small mistake"], "o": "From hip-hop slang in the 2010s. Someone with drip looks expensively cool."},
+ {"w": "fire", "old": "flames", "a": "Excellent", "f": ["Angry", "Out of date", "Too expensive"], "o": "‘This track is fire.’ Even hotter than <i>hot</i>."},
+ {"w": "mood", "old": "how you're feeling", "a": "Something that sums up exactly how you feel", "f": ["A bad temper", "A secret crush", "A plan for the weekend"], "o": "A picture of a cat hiding under a duvet on a Monday morning: mood."},
+ {"w": "cringe", "old": "to shrink back in fear", "a": "Embarrassing and awkward", "f": ["Very brave", "Extremely cold", "Out of breath"], "o": "Once only a verb. Now ‘that's so cringe’ makes it an adjective."},
+ {"w": "bet", "old": "a wager", "a": "OK, deal, for sure", "f": ["No way", "Maybe later", "I'm not sure"], "o": "‘Coffee at ten?’ ‘Bet.’ Short for ‘you bet’."},
+ {"w": "slaps", "old": "hits with an open hand", "a": "Is excellent, especially music", "f": ["Is too loud", "Is badly made", "Is out of fashion"], "o": "A tune that slaps is one you turn right up."}
 ];
 
 // Where did it come from? · a = what the word was born in.
@@ -211,7 +250,18 @@ const SOURCE = [
  {w:"cyborg",a:"Science paper",f:["Novel","Film","Comic"],o:"Coined by two scientists, Manfred Clynes and Nathan Kline, in a 1960 paper about humans in space."},
  {w:"bedazzle",a:"Play",f:["Song","Novel","Advert"],o:"First recorded in Shakespeare's <i>The Taming of the Shrew</i>."},
  {w:"bling",a:"Song",f:["Film","Novel","Video game"],o:"Flashy jewellery. Made famous by the 1999 rap song ‘Bling Bling’ by B.G."},
- {w:"cyberpunk",a:"Sci-fi story",f:["Song","Film","Video game"],o:"The title of a short story by Bruce Bethke, published in 1983."}
+ {w:"cyberpunk",a:"Sci-fi story",f:["Song","Film","Video game"],o:"The title of a short story by Bruce Bethke, published in 1983."},
+ // ---- New from 15 Dec 2026 ----
+ {"w": "galumph", "a": "Poem", "f": ["Film", "Comic", "TV cartoon"], "o": "Lewis Carroll made it up for Jabberwocky in Through the Looking-Glass (1871), probably from <i>gallop</i> and <i>triumph</i>."},
+ {"w": "Lilliputian", "a": "Novel", "f": ["Play", "Song", "Science paper"], "o": "From Lilliput, the island of tiny people in Jonathan Swift's Gulliver's Travels (1726)."},
+ {"w": "quixotic", "a": "Novel", "f": ["Poem", "Letter", "Radio show"], "o": "Hopelessly idealistic, like Don Quixote tilting at windmills in Cervantes's novel (1605)."},
+ {"w": "warp speed", "a": "Sci-fi TV show", "f": ["Video game", "Advert", "Song"], "o": "Popularised by Star Trek (from 1966), where ships go faster than light on their warp drive."},
+ {"w": "jump the shark", "a": "TV show", "f": ["Film", "Comic", "Novel"], "o": "When a long-running thing passes its best. From a 1977 Happy Days episode where the Fonz water-skis over a shark."},
+ {"w": "embiggen", "a": "TV cartoon", "f": ["Children's book", "Song", "Science paper"], "o": "From a 1996 Simpsons episode: ‘a noble spirit embiggens the smallest man’."},
+ {"w": "Svengali", "a": "Novel", "f": ["Play", "Film", "Song"], "o": "A man who controls someone completely, from the sinister hypnotist in George du Maurier's novel Trilby (1894)."},
+ {"w": "goody two-shoes", "a": "Children's book", "f": ["Song", "Play", "TV advert"], "o": "From The History of Little Goody Two-Shoes (1765), about a poor girl so thrilled to get a pair of shoes that she tells everyone."},
+ {"w": "Walter Mitty", "a": "Short story", "f": ["Song", "TV advert", "Video game"], "o": "A daydreamer who imagines a heroic life, from James Thurber's short story The Secret Life of Walter Mitty (1939)."},
+ {"w": "metaverse", "a": "Novel", "f": ["Film", "Video game", "Advert"], "o": "Coined by Neal Stephenson in his science-fiction novel Snow Crash (1992), long before tech firms took it up."}
 ];
 
 // Older than you think · a = when it was first written down.
@@ -240,7 +290,21 @@ const OLDER = [
  {w:"lockdown",a:"1970s",f:["2020s","2000s","1990s"],o:"It first meant confining prisoners to their cells."},
  {w:"social distancing",a:"1950s",f:["2020s","1990s","2000s"],o:"Sociologists used it in the 1950s for keeping yourself apart from other groups."},
  {w:"vibes",a:"1960s",f:["1990s","2000s","2010s"],o:"Short for vibrations. Hippie slang in the 1960s."},
- {w:"copycat",a:"1880s",f:["1950s","1970s","1990s"],o:"Recorded in America in the 1880s."}
+ {w:"copycat",a:"1880s",f:["1950s","1970s","1990s"],o:"Recorded in America in the 1880s."},
+ // ---- New from 15 Dec 2026 ----
+ {"w": "scientist", "a": "1830s", "f": ["1660s", "1750s", "1900s"], "o": "Coined by William Whewell in 1834, in a review of a book by Mary Somerville. Before that, people said <i>natural philosopher</i>."},
+ {"w": "bug", "a": "1870s", "f": ["1940s", "1960s", "1980s"], "o": "A glitch or fault. Thomas Edison wrote about ‘bugs’ in his inventions in 1878, long before the famous moth found in a computer in 1947."},
+ {"w": "tween", "a": "1950s", "f": ["1890s", "1980s", "2000s"], "o": "Tolkien used it in The Fellowship of the Ring (1954): hobbits called their irresponsible twenties, before coming of age at 33, the ‘tweens’."},
+ {"w": "cocktail", "a": "1800s", "f": ["1660s", "1880s", "1920s"], "o": "In print by 1803, and defined in a New York paper in 1806 as spirits mixed with sugar, water and bitters."},
+ {"w": "sandwich", "a": "1760s", "f": ["1600s", "1820s", "1880s"], "o": "Named after the 4th Earl of Sandwich. The historian Edward Gibbon wrote about men eating ‘a bit of cold meat, or a Sandwich’ in 1762."},
+ {"w": "crush", "a": "1880s", "f": ["1950s", "1960s", "1990s"], "o": "A sudden fancy for someone. It turns up in an American diary in the 1880s."},
+ {"w": "hater", "a": "1300s", "f": ["1900s", "1970s", "2000s"], "o": "Someone who hates has been a <i>hater</i> since Middle English. Haters have been gonna hate for about 600 years."},
+ {"w": "awesome", "a": "1590s", "f": ["1830s", "1940s", "1980s"], "o": "It first meant ‘full of awe’ or ‘inspiring awe’. The surfer-dude sense of ‘great’ is from the 1980s."},
+ {"w": "skedaddle", "a": "1860s", "f": ["1730s", "1920s", "1950s"], "o": "Soldiers' slang from the American Civil War (1861 to 1865), for running away fast."},
+ {"w": "blockbuster", "a": "1940s", "f": ["1890s", "1970s", "1990s"], "o": "First a huge RAF bomb that could flatten a city block. Hit films borrowed the name in the 1950s."},
+ {"w": "cliffhanger", "a": "1930s", "f": ["1880s", "1960s", "1990s"], "o": "From film serials that ended with the hero hanging off a cliff, so you had to come back next week."},
+ {"w": "unputdownable", "a": "1940s", "f": ["1890s", "1980s", "2000s"], "o": "Book reviewers were calling page-turners unputdownable by the late 1940s."},
+ {"w": "babysitter", "a": "1930s", "f": ["1880s", "1960s", "1980s"], "o": "American, from the 1930s. The verb <i>babysit</i> came later, made from the noun."}
 ];
 
 // Use it right · a = the one sentence that uses the word properly.
@@ -270,7 +334,22 @@ const USE = [
  {w:"GOAT",a:"Sorry, but your nan's roast potatoes are the GOAT.",f:["Don't be such a GOAT, it's only a game.","He came last, the total GOAT of the race.","My phone's a GOAT. It keeps freezing."],o:"<i>GOAT</i> is the greatest of all time."},
  {w:"beige flag",a:"He alphabetises his spice rack. Not a red flag, just a beige flag.",f:["Wave the beige flag when the race is over.","She painted the kitchen beige flag.","I'm feeling a bit beige flag, so I'll have a nap."],o:"A <i>beige flag</i> is a harmless but slightly odd habit."},
  {w:"main character energy",a:"Strutting down the high street in sunglasses in November? Main character energy.",f:["I've got no main character energy, so I'll stay in bed.","The main character energy went off in the storm.","Plug in the main character energy before the film starts."],o:"Acting as if you're the star of your own film."},
- {w:"lore",a:"Every family has lore: ours is the year Grandad set fire to the Christmas pudding.",f:["Turn the lore down, it's too loud.","She's lore at running, always first over the line.","Pass me the lore, I need to fix the shelf."],o:"<i>Lore</i> is the backstory behind someone or something."}
+ {w:"lore",a:"Every family has lore: ours is the year Grandad set fire to the Christmas pudding.",f:["Turn the lore down, it's too loud.","She's lore at running, always first over the line.","Pass me the lore, I need to fix the shelf."],o:"<i>Lore</i> is the backstory behind someone or something."},
+ // ---- New from 15 Dec 2026 ----
+ {"w": "no cap", "a": "That was the best pizza I've ever had, no cap.", "f": ["It's freezing out, so wear no cap.", "No cap on the bottle, so it went flat.", "He played no cap for England this year."], "o": "<i>No cap</i> means no lie, for real."},
+ {"w": "slaps", "a": "This song slaps. Turn it up!", "f": ["Careful, that dog slaps if you get too close.", "The sea slaps today, so no swimming.", "He slaps when he's tired, so let him sleep."], "o": "If something <i>slaps</i>, it's excellent, especially music."},
+ {"w": "bet", "a": "‘Pizza at seven?’ ‘Bet.’", "f": ["I'm bet tired after that walk.", "She's the bet in the class at maths.", "Don't bet the cake till it's cooled."], "o": "<i>Bet</i> means OK, deal, sounds good."},
+ {"w": "it's giving", "a": "Fairy lights, hot chocolate, blankets: it's giving cosy.", "f": ["It's giving, so we'll need an umbrella.", "The shop's giving, but only on Tuesdays.", "It's giving at the knees, so I'll sit down."], "o": "<i>It's giving</i> means it has the vibe of, it reminds you of."},
+ {"w": "understood the assignment", "a": "She wore a sparkly jumper to the Christmas quiz. Understood the assignment.", "f": ["He failed the test because he understood the assignment.", "I understood the assignment, so I handed it in late.", "The teacher understood the assignment and marked it wrong."], "o": "Said when someone gets it exactly right, especially an outfit or theme."},
+ {"w": "gatekeep", "a": "Tell me where you got that coat! Don't gatekeep.", "f": ["We gatekeep on Saturdays at the football ground.", "Gatekeep the sheep in before it rains.", "He gatekeeps every morning before work, it's his job."], "o": "To <i>gatekeep</i> is to keep a good find (a shop, a band, a recipe) to yourself."},
+ {"w": "situationship", "a": "They've been seeing each other for months, but it's still a situationship.", "f": ["The new office has a great situationship near the station.", "My situationship is fine, thanks: two bedrooms and a garden.", "The ship was in a tricky situationship off the coast."], "o": "A romantic relationship that's never been given a label."},
+ {"w": "NPC", "a": "Everyone at the bus stop just stared at their phones like NPCs.", "f": ["Can you NPC me the address later?", "She's NPC, so she can't drive yet.", "The NPC was delayed again by the snow."], "o": "From video games: a <i>non-player character</i>, so someone acting on autopilot."},
+ {"w": "cooked", "a": "Three exams tomorrow and I haven't revised. I'm cooked.", "f": ["I'm cooked, so I'll make us all dinner.", "This jumper's cooked, it's so fashionable.", "He's cooked a brilliant idea for the party."], "o": "<i>Cooked</i> means doomed, done for, or completely worn out."},
+ {"w": "ate", "a": "Did you see her dance at the wedding? She ate.", "f": ["He ate the dance floor and fell over.", "I ate the bus, so I was late.", "The film ate, so we left early."], "o": "If someone <i>ate</i> (and left no crumbs), they did it brilliantly."},
+ {"w": "vibe check", "a": "New café, comfy sofas, nice music. It passed the vibe check.", "f": ["The doctor did a vibe check on my heart.", "Bring your vibe check to the bank.", "The bus needs a vibe check before it can run."], "o": "A quick judgement of whether a person, place or thing feels right."},
+ {"w": "aura", "a": "Walking in late but totally calm? Major aura.", "f": ["Turn on the aura, it's getting dark.", "I've got an aura appointment on Monday.", "She aura'd the plants while we were away."], "o": "<i>Aura</i> is a cool, confident presence. Lose your cool and you lose aura."},
+ {"w": "sending me", "a": "That video of the cat falling off the sofa is sending me.", "f": ["Can you keep sending me? I'm nearly there.", "The post office is sending me on Monday.", "It's sending me to Leeds for a meeting."], "o": "If something is <i>sending you</i>, it's making you laugh a lot."},
+ {"w": "side-eye", "a": "When he took the last mince pie, Gran gave him serious side-eye.", "f": ["He lost his glasses, so he's side-eye till Tuesday.", "I'll side-eye the cake when it comes out.", "She side-eyed the bus and got there early."], "o": "A sideways look that says you disapprove. Added to Merriam-Webster's Collegiate Dictionary in 2025."}
 ];
 
 // Spell it out · a = what the letters stand for.
@@ -305,7 +384,20 @@ const SPELL = [
  {w:"HMU",a:"hit me up",f:["help me up","have more umbrellas","hold my umbrella"],o:"Get in touch."},
  {w:"JK",a:"just kidding",f:["just keep going","jam and ketchup","July kick-off"],o:"Added after something that might sound harsh."},
  {w:"GG",a:"good game",f:["go, go!","great gift","got groceries"],o:"Said by gamers at the end of a match, win or lose."},
- {w:"NVM",a:"never mind",f:["new video message","not very mature","no voicemail"],o:"Usually after you've just worked it out yourself."}
+ {w:"NVM",a:"never mind",f:["new video message","not very mature","no voicemail"],o:"Usually after you've just worked it out yourself."},
+ // ---- New from 15 Dec 2026 ----
+ {"w": "ASAP", "a": "as soon as possible", "f": ["after school and play", "all sorted and paid", "as simple as pie"], "o": "Usually said ‘ay-sap’ or letter by letter."},
+ {"w": "FYI", "a": "for your information", "f": ["find your interest", "from your inbox", "fix your issue"], "o": "Office-speak long before it was text-speak."},
+ {"w": "TMI", "a": "too much information", "f": ["text me immediately", "the main idea", "try more ideas"], "o": "Said when someone shares more than you wanted to know."},
+ {"w": "BTW", "a": "by the way", "f": ["back to work", "before the weekend", "better than worse"], "o": "Usually tucked in front of the thing you really wanted to say."},
+ {"w": "OMW", "a": "on my way", "f": ["oh my word", "one more week", "out mid-week"], "o": "Often sent before you've actually left."},
+ {"w": "RSVP", "a": "répondez s'il vous plaît (please reply)", "f": ["reply soon, very pleased", "return slip via post", "ready, set, visit please"], "o": "French, but it's mostly English speakers who put it on invitations."},
+ {"w": "IKR", "a": "I know, right?", "f": ["I'm keeping relaxed", "it's kind of rubbish", "in kitchen, return later"], "o": "Total agreement, in three letters."},
+ {"w": "LMK", "a": "let me know", "f": ["like my kitten", "late mid-Knight", "love my kids"], "o": "A polite nudge for a reply."},
+ {"w": "WYD", "a": "what (are) you doing?", "f": ["where you dwell", "why you did", "wish you dear"], "o": "Usually a late-evening text."},
+ {"w": "AMA", "a": "ask me anything", "f": ["all my apologies", "at my address", "another minute, Ann"], "o": "An online Q&A, made popular on Reddit."},
+ {"w": "FTW", "a": "for the win", "f": ["fix the website", "from the window", "free till Wednesday"], "o": "Cheering something on: ‘mince pies FTW’."},
+ {"w": "TTFN", "a": "ta-ta for now", "f": ["talk to friends now", "thanks, that's fine now", "time to fly north"], "o": "A catchphrase from the 1940s BBC radio comedy ITMA, later Tigger's goodbye in Winnie-the-Pooh films."}
 ];
 
 // Translate it · Sundays only, as the last round. w = a sentence full of new words; a = the right plain-English version.
