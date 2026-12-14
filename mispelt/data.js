@@ -161,6 +161,56 @@ const DAYS = [
     became: {q: "We picked wild <i>moussérons</i> in the woods for supper.", c: "mushroom", x: ["mustard", "marrow"], n: "From French <i>mousseron</i>. English speakers reshaped it with <i>room</i> on the end, which it has nothing to do with."},
     sound: {s: "Close the window, there's a terrible ___.", c: "draught", x: ["draft"], n: "Same word, two spellings. In Britain a <b>draught</b> is a breeze (or a beer from the tap); a <i>draft</i> is a first version."},
     uk: {b: "aeroplane", a: "airplane", n: "<b>Aeroplane</b> is from French <i>aéroplane</i>, from Greek <i>aēr</i>. America respelt it as <i>airplane</i>."}
+  },
+  /* ===== Week 4 (from 28 Dec 2026) ===== */
+  /* Mon */ {
+    std: {c: "Caribbean", x: ["Carribean", "Caribean"], n: "Named after the Carib people, through Spanish <i>Caribe</i>. One r, two b's."},
+    blame: {w: "sovereign", i: 7, n: "Middle English had <i>soverain</i>, from French. In the 1500s a <b>g</b> crept in through a mistaken link with <i>reign</i>. The two words aren't related."},
+    became: {q: "A big tent was a <i>marquise</i>. People heard the s as a plural and trimmed it off.", c: "marquee", x: ["market", "marquis"], n: "From French <i>marquise</i>, a canopy over an officer's tent. English decided one tent couldn't end in s."},
+    sound: {s: "Portsmouth has a long ___ history.", c: "naval", x: ["navel"], n: "<b>Naval</b> is from Latin <i>navis</i>, a ship. A <b>navel</b> is your bellybutton, from Old English <i>nafela</i>."},
+    uk: {b: "cosy", a: "cozy", n: "Nobody is sure where the word came from, perhaps Scots. Americans spell it with a z, Britain with an s."}
+  },
+  /* Tue */ {
+    std: {c: "acquaintance", x: ["aquaintance", "acquaintence"], n: "From Old French <i>acointance</i>. The c before the q crept in later, to look like <i>acquire</i>."},
+    blame: {w: "people", i: 2, n: "Middle English had <i>peple</i>, from French <i>peuple</i>. An <b>o</b> was slipped in to echo Latin <i>populus</i>. Nobody says it."},
+    became: {q: "Chaucer's pilgrims did things <i>for the nones</i>, from <i>for then anes</i>, ‘for the once’.", c: "nonce", x: ["once", "nuance"], n: "The n of <i>then</i> slid onto <i>anes</i>, the way <i>a napron</i> became <i>an apron</i>, but in the opposite direction."},
+    sound: {s: "The ___ lit up the whole valley.", c: "lightning", x: ["lightening"], n: "<b>Lightning</b> is the flash. <b>Lightening</b> is making something lighter, or brighter."},
+    uk: {b: "travelled", a: "traveled", n: "Britain doubles the l before -ed. Noah Webster dropped the second l when the stress isn't on the end of the word."}
+  },
+  /* Wed */ {
+    std: {c: "supersede", x: ["supercede", "superseed"], n: "Latin <i>super</i> ‘above’ + <i>sedere</i> ‘to sit’. The only common English word ending in -sede."},
+    blame: {w: "limb", i: 3, n: "Old English <i>lim</i> had no b. One was added in the 1500s, perhaps to match <i>climb</i> and <i>thumb</i>."},
+    became: {q: "The little bird was once a <i>titmose</i>. <i>Mose</i> meant a small bird, but by Tudor times nobody knew that.", c: "titmouse", x: ["dormouse", "titbit"], n: "People swapped the strange <i>mose</i> for a familiar word. So now the plural is titmice."},
+    sound: {s: "You need to ___ the piano every day.", c: "practise", x: ["practice"], n: "In British spelling, <b>practise</b> is the verb and <b>practice</b> the noun, like advise and advice. Americans use practice for both."},
+    uk: {b: "analyse", a: "analyze", n: "British -yse keeps the Greek <i>lysis</i>, loosening. American -yze followed the -ize pattern."}
+  },
+  /* Thu */ {
+    std: {c: "harass", x: ["harrass", "harras"], n: "From French <i>harasser</i>. One r, two s's: harass, harassment."},
+    blame: {w: "scythe", i: 1, n: "Old English <i>sithe</i>. In the 1600s a <b>c</b> was added, through a mistaken link with Latin <i>scindere</i>, to cut."},
+    became: {q: "The cut of beef was <i>surloine</i>, French for ‘above the loin’.", c: "sirloin", x: ["tenderloin", "silverside"], n: "The story that a king knighted the beef is a myth, but it may have helped the spelling along."},
+    sound: {s: "The builders cleared the ___ for the new school.", c: "site", x: ["sight", "cite"], n: "<b>Site</b> is a place (Latin <i>situs</i>). <b>Sight</b> is seeing. To <b>cite</b> is to quote."},
+    uk: {b: "moustache", a: "mustache", n: "From French <i>moustache</i>, through Italian. America dropped the o."}
+  },
+  /* Fri */ {
+    std: {c: "Fahrenheit", x: ["Farenheit", "Fahrenhiet"], n: "Named after Daniel Gabriel Fahrenheit (1686–1736). The h is part of his surname. Happy New Year."},
+    blame: {w: "anchor", i: 3, n: "Old English <i>ancor</i>, from Latin <i>ancora</i>. The <b>h</b> came in the 1500s, copied from a mistaken Latin spelling, <i>anchora</i>."},
+    became: {q: "Italian growers called the plant <i>girasole</i>, ‘turning to the sun’, like its cousin the sunflower.", c: "Jerusalem artichoke", x: ["globe artichoke", "Jersey Royal"], n: "Nothing to do with Jerusalem. English ears turned <i>girasole</i> into something familiar."},
+    sound: {s: "Don't ___ in other people's business.", c: "meddle", x: ["medal"], n: "<b>Meddle</b> once meant to mix (Old French <i>medler</i>). A <b>medal</b> came through French from Latin <i>metallum</i>, metal."},
+    long: {c: "pneumonoultramicroscopicsilicovolcanoconiosis", x: ["pneumonoultramicroscopicsilicovolcanaconiosis", "pnuemonoultramicroscopicsilicovolcanoconiosis"], n: "A lung disease from breathing in very fine volcanic dust. Invented in 1935 by Everett Smith of the National Puzzlers' League, to be the longest word in English."}
+  },
+  /* Sat */ {
+    std: {c: "inoculate", x: ["innoculate", "inocculate"], n: "Latin <i>in-</i> + <i>oculus</i>, eye, or bud: it first meant grafting a bud onto a plant. One n, one c."},
+    blame: {w: "Thames", i: 1, n: "The Romans wrote <i>Tamesis</i>. The <b>h</b> was a learned flourish added later, and it has never been said."},
+    became: {q: "Salt was kept in a <i>saler</i>, from French <i>salière</i>.", c: "salt cellar", x: ["salt mine", "celery"], n: "Once <i>saler</i> stopped making sense, people added <i>salt</i> and heard <i>cellar</i>. So it's really a salt salt-pot."},
+    sound: {s: "She had to ___ hard to get up the hill.", c: "pedal", x: ["peddle"], n: "<b>Pedal</b> is from Latin <i>pes</i>, foot. To <b>peddle</b> is to sell, from <i>pedlar</i>."},
+    uk: {b: "axe", a: "ax", n: "Ax was common in older English too. Britain kept the e; America went back to the shorter form."}
+  },
+  /* Sun */ {
+    std: {c: "idiosyncrasy", x: ["idiosyncracy", "idiosincrasy"], n: "Greek <i>idios</i> ‘own’ + <i>syn</i> ‘together’ + <i>krasis</i> ‘mixture’. It ends -crasy, not -cracy as in democracy."},
+    blame: {w: "crumb", i: 4, n: "Old English <i>cruma</i> had no b. One was added in the 1500s, as in <i>thumb</i> and <i>limb</i>."},
+    became: {q: "Settlers heard an Algonquian name for the animal and made it sound like English words.", c: "woodchuck", x: ["woodpecker", "chuckwagon"], n: "It has nothing to do with wood or chucking. The tongue-twister came much later."},
+    sound: {s: "Grandad is still ___ and hearty at ninety.", c: "hale", x: ["hail"], n: "<b>Hale</b> is Old English <i>hal</i>, whole, healthy. <b>Hail</b>, the ice, is a different old word."},
+    uk: {b: "doughnut", a: "donut", n: "Donut turned up in the early 1900s and spread with American chains. Doughnut is still standard in both countries."}
   }
 ];
 
