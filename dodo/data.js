@@ -259,5 +259,55 @@ const DAYS = [
     m: [["gaol", "jail"], ["shew", "show"], ["connexion", "connection"], ["to-day", "today"]],
     q: {ask: "First to last to close on the British high street", i: [["Woolworths", "2009"], ["Blockbuster", "2013"], ["Toys R Us", "2018"], ["Debenhams", "2021"]], n: "Woolworths had been on British high streets since 1909."},
     s: {t: "ringing off the hook", c: "Phones that hung on a hook", o: ["Bells on a door", "Coat hooks", "Fishing lines"], n: "Old phones hung on a hook when not in use. Busy ones rang so much they seemed to shake loose."}
+  },
+  /* ---------- Week 6 (first plays 28 Dec 2026) ---------- */
+  /* Mon */ {
+    p: {t: "tippet", h: "“Gran put on her tippet and went out to the carol service.”", c: "A short cape or scarf, often of fur", o: ["A small hat with a veil", "A walking stick", "A lace collar"], n: "Tippets survive in church and academic dress."},
+    x: {f: "old words for a telling-off", w: ["dressing-down", "wigging", "carpeting"], odd: "send-off", n: "A send-off is a farewell. Being carpeted meant being called into the boss's carpeted office."},
+    m: [["hose", "tights"], ["drawers", "knickers"], ["jerkin", "jacket"], ["kerchief", "headscarf"]],
+    q: {ask: "Oldest to newest way across the Channel", i: [["Steam ferry", "1820s"], ["Aeroplane", "1909"], ["Hovercraft", "1968"], ["Channel Tunnel", "1994"]], n: "Louis Blériot flew across in 1909. The last cross-Channel hovercraft ran in 2000."},
+    s: {t: "the penny dropped", c: "A coin falling through a slot machine", o: ["A coin thrown into a wishing well", "A tip left on a café table", "A coin in the church collection"], n: "Old slot machines only worked once your penny dropped, sometimes after a pause."}
+  },
+  /* Tue */ {
+    p: {t: "posset", h: "“Mother made us a hot posset when we couldn't sleep.”", c: "A hot drink of milk curdled with ale or wine", o: ["A small sweet bun", "A woollen bed sock", "A nightcap with a tassel"], n: "Today a posset is usually a cold, set lemon pudding."},
+    x: {f: "old words for a nose", w: ["conk", "hooter", "snitch"], odd: "noggin", n: "Your noggin is your head. Snitch for nose is old slang, long before it meant an informer."},
+    m: [["bath chair", "wheelchair"], ["motor car", "car"], ["aeroplane", "plane"], ["telephone", "phone"]],
+    q: {ask: "Oldest to newest, by first appearance in Britain", i: [["Christmas card", "1843"], ["Christmas cracker", "1847"], ["Electric fairy lights", "1880s"], ["The Queen's Christmas message on TV", "1957"]], n: "Henry Cole sent the first commercial cards. Tom Smith, a London sweet maker, invented the cracker."},
+    s: {t: "in the limelight", c: "A bright stage light made by heating quicklime", o: ["A green spotlight", "A lighthouse lamp", "Lime-coloured paint on a stage"], n: "Limelight lit Victorian theatres before electric light took over."}
+  },
+  /* Wed */ {
+    p: {t: "pettifogger", h: "“Don't take any notice of that pettifogger and his small print.”", c: "A petty, quibbling lawyer", o: ["A fussy tailor", "A small-time thief", "A nosy neighbour"], n: "From petty and an old word fogger, a trickster. Still used of anyone who nitpicks."},
+    x: {f: "old words for a party", w: ["knees-up", "shindig", "beano"], odd: "beanpole", n: "A beanpole is a tall, thin person. Beano is short for beanfeast, a works outing."},
+    m: [["cooper", "barrels"], ["chandler", "candles"], ["cordwainer", "shoes"], ["fletcher", "arrows"]],
+    q: {ask: "Earliest to latest to come to an end", i: [["Concorde flights", "2003"], ["Polaroid film (the first time)", "2008"], ["Woolworths' UK shops", "2009"], ["Ceefax", "2012"]], n: "Polaroid film came back, made by fans who bought the last factory."},
+    s: {t: "pull out all the stops", c: "The knobs on a church organ", o: ["Train brakes", "Bus stops on a route", "Plugs in a bath"], n: "Pull out every stop and the organ plays at full blast."}
+  },
+  /* Thu */ {
+    p: {t: "jollification", h: "“There'll be jollification at the village hall tonight.”", c: "Merrymaking, a party", o: ["A long sermon", "A raffle", "A tidying-up"], n: "Jolly plus the -ification of grander words. Happy New Year's Eve."},
+    x: {f: "old words for gossip", w: ["tittle-tattle", "chit-chat", "scuttlebutt"], odd: "skedaddle", n: "Skedaddle means run away. Scuttlebutt was a ship's water barrel, where sailors swapped rumours."},
+    m: [["slate", "exercise book"], ["satchel", "school bag"], ["copybook", "handwriting book"], ["mistress", "female teacher"]],
+    q: {ask: "Smallest to largest champagne bottle", i: [["Magnum", "2 bottles"], ["Jeroboam", "4 bottles"], ["Methuselah", "8 bottles"], ["Nebuchadnezzar", "20 bottles"]], n: "Most are named after Old Testament kings. Big ones come out at New Year."},
+    s: {t: "hat trick", c: "A new hat given to a cricketer who took three wickets with three balls", o: ["A magician pulling a rabbit from a hat", "Three goals in a hat-shaped net", "A hat passed round for a whip-round"], n: "Cricket clubs in the 1800s rewarded the bowler with a hat. Football borrowed it."}
+  },
+  /* Fri */ {
+    p: {t: "twelvemonth", h: "“We've not seen him this twelvemonth.”", c: "A year", o: ["Twelve weeks", "Christmas Day", "A fortnight"], n: "Like sennight (a week) and fortnight (fourteen nights). Happy New Year."},
+    x: {f: "old ways to say you're cross", w: ["in a paddy", "in a strop", "in high dudgeon"], odd: "in a pickle", n: "In a pickle means in trouble, not in a temper."},
+    m: [["Lady Day", "25 March"], ["Lammas", "1 August"], ["Michaelmas", "29 September"], ["Candlemas", "2 February"]],
+    q: {ask: "Oldest to newest change to how Britain counted", i: [["Julian calendar", "45 BC"], ["Gregorian calendar (in Rome)", "1582"], ["Britain switches calendars", "1752"], ["Decimal money", "1971"]], n: "Britain lost eleven days in September 1752. Decimal Day was 15 February 1971."},
+    s: {t: "a clean slate", c: "A writing slate wiped clean, or a pub's slate of drinks owed cleared", o: ["A newly tiled roof", "A scrubbed doorstep", "A new school blackboard"], n: "Pubs chalked up what you owed on a slate. A fresh start for a new year."}
+  },
+  /* Sat */ {
+    p: {t: "gewgaw", h: "“The mantelpiece was covered in gewgaws from the seaside.”", c: "A showy trinket of little value", o: ["A child's toy horse", "A noisy party", "A kind of shell"], n: "Origin unknown, but in use since the 1200s."},
+    x: {f: "old words for a rascal", w: ["scallywag", "rapscallion", "ragamuffin"], odd: "ragtime", n: "Ragtime is music. A ragamuffin is a scruffy child."},
+    m: [["coal scuttle", "coal"], ["tureen", "soup"], ["cruet", "salt and pepper"], ["toast rack", "toast"]],
+    q: {ask: "Oldest to newest way to keep food cold", i: [["Ice house", "1600s"], ["Ice box", "1800s"], ["Electric fridge", "1920s"], ["Fridge-freezer", "1960s"]], n: "Ice houses were stocked with ice cut from frozen lakes in winter."},
+    s: {t: "spend a penny", c: "Paying a penny to use a public toilet", o: ["A penny for the guy", "Putting a penny in a piggy bank", "Paying a penny for a bus ticket"], n: "Coin-operated toilet locks cost a penny from the 1850s until decimal money in 1971."}
+  },
+  /* Sun */ {
+    p: {t: "bedizened", h: "“She arrived at the ball, bedizened in feathers and sequins.”", c: "Dressed up gaudily", o: ["Exhausted", "Embarrassed", "Out of breath"], n: "From be- and an old word dizen, to dress up a distaff with flax."},
+    x: {f: "old words for worn out", w: ["fagged out", "done in", "jiggered"], odd: "half-cut", n: "Half-cut means tipsy. Jiggered can also mean broken: my knee's jiggered."},
+    m: [["Bradshaw", "railway timetable"], ["A to Z", "street map"], ["Teletext", "news on the TV"], ["phone box", "mobile phone"]],
+    q: {ask: "Oldest to newest children's TV show, by first broadcast", i: [["Watch with Mother", "1952"], ["Blue Peter", "1958"], ["Play School", "1964"], ["Teletubbies", "1997"]], n: "Blue Peter is the longest-running children's TV programme in the world."},
+    s: {t: "on the wagon", c: "The water cart: a promise to drink only water", o: ["A circus wagon", "A hay cart at harvest", "A bandwagon"], n: "From American 'on the water wagon'. Handy for Dry January."}
   }
 ];
