@@ -120,5 +120,48 @@ const DAYS = [
     {k:"Sunday boss", q:"A nadder became an adder, and a napron an apron. Linguists call this…", o:["rebracketing","elision","crasis","syncope"], why:"The gap between words moves: a nadder → an adder."},
     {k:"Sunday boss", q:"Fortnight is a squashed…", o:["fourteen nights","fourth night","forty nights","fort of night"], why:"From Old English fēowertīene niht."},
     {k:"Sunday boss", q:"Sennight, an old word for a week, is a squashed…", o:["seven nights","seven knights","seventh night","sentry night"], why:"Seven nights. Fortnight survived; sennight didn't."},
-    {k:"Sunday boss", q:"To don is a squashed 'do on'. So to doff is…", o:["do off","dust off","dole off","doubt off"], why:"Don your hat when you go out, doff it when you meet a lady."} ]
+    {k:"Sunday boss", q:"To don is a squashed 'do on'. So to doff is…", o:["do off","dust off","dole off","doubt off"], why:"Don your hat when you go out, doff it when you meet a lady."} ],
+  // ===== Week 4 (first plays 28 Dec 2026) =====
+  // Mon
+  [ {k:"Unsquash it", q:"Gotta is a squashed…", o:["got to","go to","got a","good to"], why:"Got to, worn down like gonna and wanna."},
+    {k:"What's missing?", q:"In you're, the apostrophe replaces…", o:["a","i","o","re"], why:"You are. Not to be confused with your, which isn't squashed at all."},
+    {k:"Poets' squashes", q:"In verse, 'gan means…", o:["began","again","against","gone"], why:"Began, with the be- dropped to save a syllable."},
+    {k:"Say the place", q:"Leicester is said…", o:["LESS-ter","LIE-ses-ter","LEE-ses-ter","LESS-is-ter"], why:"The middle syllable has been worn away for centuries, as in Gloucester and Worcester."},
+    {k:"Squashes abroad", q:"Italian sul, as in 'sul tavolo' (on the table), is a squashed…", o:["su il","su lo","sotto il","sul il"], why:"Su + il. Italian squashes its little words into the articles all the time."} ],
+  // Tue
+  [ {k:"Unsquash it", q:"Lemme is a squashed…", o:["let me","lend me","leave me","let him"], why:"Let me, run together."},
+    {k:"What's missing?", q:"'Cello was once written with an apostrophe. What had been cut off?", o:["violon-","vio-","mando-","bass-"], why:"Violoncello: a little violone, a big viol."},
+    {k:"Poets' squashes", q:"Hymn books print ev'ry so that it's sung as…", o:["two syllables","three syllables","one syllable","four syllables"], why:"Ev-ry, two notes, as most people say it anyway."},
+    {k:"Say the place", q:"Marylebone in London is usually said…", o:["MAR-lee-bun","MARRY-le-bone","MAIR-ee-le-bone","MARL-bone"], why:"Named after St Mary's church by the bourne (stream). Locals squash it hard."},
+    {k:"Squashes abroad", q:"Spanish pa, as in '¿Pa' qué?' (What for?), is a squashed…", o:["para","papá","pasa","pues"], why:"Para, worn down in everyday speech across the Spanish-speaking world."} ],
+  // Wed
+  [ {k:"Unsquash it", q:"Dunno is a squashed…", o:["don't know","done now","did not","do no"], why:"I don't know, said quickly enough to lose most of its letters."},
+    {k:"What's missing?", q:"In ha'penny, the apostrophe stands in for…", o:["lf","l","f","al"], why:"Halfpenny, said hay-p'ny. The coin went in 1984, but the word lives on."},
+    {k:"Poets' squashes", q:"In verse, 'twixt means…", o:["between","twisted","twice","next"], why:"Short for betwixt, an old form of between."},
+    {k:"Say the place", q:"Greenwich, home of Greenwich Mean Time, is said…", o:["GREN-itch","GREEN-witch","GREEN-itch","GRIN-wich"], why:"The w went silent long ago, as in Norwich and Woolwich."},
+    {k:"Squashes abroad", q:"French speakers often say 'y'a pas'. It's a squashed…", o:["il n'y a pas","il a pas","y a-t-il pas","il ne va pas"], why:"There isn't. Casual French drops the il and the ne."} ],
+  // Thu
+  [ {k:"Unsquash it", q:"Gotcha is a squashed…", o:["got you","got cha","go catch","got a chair"], why:"Got you. The Sun used it as a famous, and infamous, headline in 1982."},
+    {k:"What's missing?", q:"People write 'til for until. But till is…", o:["older than until","a squashed until","American only","a mistake"], why:"Till goes back to Old English; until came later. No apostrophe needed."},
+    {k:"Poets' squashes", q:"Poets write pow'r so that it…", o:["counts as one syllable","rhymes with flower","looks older","sounds louder"], why:"Squashed to fit the rhythm of the line."},
+    {k:"Say the place", q:"Warwick is said…", o:["WOR-ick","WAR-wick","WOR-wick","WAR-ick"], why:"The w in the middle went silent, as in Greenwich and Chiswick."},
+    {k:"Squashes abroad", q:"Brazilian Portuguese pro, as in 'vou pro Rio', is a squashed…", o:["para o","por o","pra a","per o"], why:"Para + o, to the. Everyday Brazilian speech squashes it again and again."} ],
+  // Fri
+  [ {k:"Unsquash it", q:"Y'know is a squashed…", o:["you know","yes now","your own","yonder"], why:"You know, the filler that keeps a sentence going. Happy New Year."},
+    {k:"What's missing?", q:"In the class of '27, the apostrophe stands for…", o:["20","19","the","2"], why:"2027, squashed to its last two digits."},
+    {k:"Poets' squashes", q:"\"Should auld acquaintance be forgot\". Forgot here is used for…", o:["forgotten","the past tense","a plural","the future"], why:"Older English used forgot where we'd say forgotten. Burns kept it for the rhyme and the beat."},
+    {k:"Say the place", q:"Loughborough is said…", o:["LUFF-bruh","LOFF-bruh","LOCK-bruh","LUFF-burrow"], why:"Lough is said luff and -borough shrinks to bruh."},
+    {k:"Squashes abroad", q:"German ins, as in 'ins Kino' (to the cinema), is a squashed…", o:["in das","in dem","in den","in die"], why:"In + das. German has im, am, zum and beim too."} ],
+  // Sat
+  [ {k:"Unsquash it", q:"Shoulda is a squashed…", o:["should have","should a","shall do","should we"], why:"Should have. That's why people sometimes write should of: it sounds the same."},
+    {k:"What's missing?", q:"In o'er (over), what's been squashed out?", o:["v","e","r","ve"], why:"Over, minus its v, to make one syllable."},
+    {k:"Poets' squashes", q:"In Shakespeare, whate'er means…", o:["whatever","whatsoever","wherever","however"], why:"Whatever, with the v squeezed out."},
+    {k:"Say the place", q:"Edinburgh is said…", o:["ED-in-bruh","ED-in-burg","ED-in-burrow","EE-din-burg"], why:"The -burgh is a soft, squashed bruh, like Loughborough."},
+    {k:"Squashes abroad", q:"Italian all', as in 'all'opera' (to the opera), is a squashed…", o:["alla","al la","a lo","al le"], why:"A + la, then the a drops before another vowel."} ],
+  // Sun
+  [ {k:"Sunday boss", q:"Apostrophes marking squashed words began to be used in English printing in…", o:["the 1500s","the 1300s","the 1700s","the 1900s"], why:"Printers copied the mark from French and Italian."},
+    {k:"Sunday boss", q:"Dropping a sound from the middle of a word, as in Glouc(e)ster, is called…", o:["syncope","apocope","aphaeresis","metathesis"], why:"From Greek, a cutting short."},
+    {k:"Sunday boss", q:"Dropping a sound from the start, as in 'possum from opossum, is called…", o:["aphaeresis","syncope","apocope","epenthesis"], why:"From Greek, a taking away."},
+    {k:"Sunday boss", q:"Dropping a sound from the end, as in singin', is called…", o:["apocope","syncope","aphaeresis","metathesis"], why:"From Greek, a cutting off."},
+    {k:"Sunday boss", q:"Two words melting into one, like French à le becoming au, is called…", o:["crasis","metathesis","epenthesis","reduplication"], why:"From Greek, a mixing. Gonna's whole theme, in one word."} ]
 ];
