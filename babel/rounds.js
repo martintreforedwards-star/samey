@@ -270,7 +270,10 @@ const HOME = [
  {w:"slán",l:"Irish",a:"Goodbye (literally ‘safe’)",f:["Hello","Cheers","Thank you"],o:"<i>Slán abhaile</i>: safe home."},
  {w:"tre",l:"Cornish",a:"A farmstead or settlement",f:["A tree","Three","A hill"],o:"‘By Tre, Pol and Pen shall ye know the Cornishmen.’"},
  {w:"ken",l:"Scots",a:"To know",f:["To see","To like","To laugh"],o:"<i>D'ye ken?</i> Do you know? English kept it in ‘beyond my ken’."},
- {w:"braw",l:"Scots",a:"Fine, excellent",f:["Brave","Brown","Broad"],o:"<i>A braw bricht nicht</i>: a fine bright night."}
+ {w:"braw",l:"Scots",a:"Fine, excellent",f:["Brave","Brown","Broad"],o:"<i>A braw bricht nicht</i>: a fine bright night."},
+ {w:"curran geal",l:"Scottish Gaelic",a:"A parsnip (literally ‘white carrot’)",f:["A turnip","A white onion","A potato"],o:"<i>Curran</i> is a carrot and <i>geal</i> is white, so a parsnip is just a pale carrot."},
+ {w:"cofaidh geal",l:"Scottish Gaelic",a:"White coffee, with milk or cream",f:["Black coffee","Iced coffee","Weak tea"],o:"<i>Geal</i>, ‘white’, again. Gaelic borrowed <i>cofaidh</i> from English coffee."},
+ {w:"preas",l:"Scottish Gaelic",a:"A cupboard",f:["A printing press","An iron","A drawer"],o:"Scots and Irish English say ‘the press’ for a cupboard too. Gaelic <i>anns a' phreasa</i>: in the cupboard."}
 ];
 
 // On the menu · a = what the dish's name literally means

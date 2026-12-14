@@ -219,6 +219,16 @@ const THEMES = {
       {big: "hoke", q: "Ulster Scots. If you hoke in your bag, you…", c: "rummage", x: ["sneeze", "hum", "pay"], n: "To <i>hoke</i> is to root around or dig. “Hoke in the drawer for the scissors.”"}
     ]
   },
+  lallans5: {
+    name: "Lallans", sub: "Scots and Ulster Scots. What does it mean?",
+    qs: [
+      {big: "stoor", q: "If there's stoor on the shelf, there's…", c: "dust", x: ["mould", "frost", "grease"], n: "Scots <i>stoor</i> (or <i>stour</i>) is dust, especially dust flying about. A <i>stoorie</i> room needs a stooryduster."},
+      {big: "manky", q: "If your trainers are manky, they're…", c: "filthy", x: ["brand new", "too small", "soaking"], n: "Heard all over Glasgow, and much of Britain now. Possibly from French <i>manqué</i>, “lacking”, by way of Polari."},
+      {big: "press", q: "If granny keeps the biscuits in the press, where are they?", c: "in the cupboard", x: ["in the oven", "under the bed", "in the car"], n: "In Scots and Irish English a <i>press</i> is a cupboard. Gaelic has it too: <i>preas</i>."},
+      {big: "purlicue", q: "Where's your purlicue?", c: "the space between thumb and forefinger", x: ["the back of your knee", "the dip above your top lip", "the crown of your head"], n: "A Scots word that first meant a flourish at the end of a signature, then the curve of an outstretched thumb and finger."},
+      {big: "agley", q: "Burns: “The best-laid schemes o' mice an' men gang aft agley.” Agley means…", c: "wrong, askew", x: ["to sleep", "far away", "together"], n: "From <i>To a Mouse</i> (1785). Plans that <i>gang aft agley</i> often go awry. The quote is often anglicised as “the best laid plans”."}
+    ]
+  },
   hidden2: {
     name: "Hidden tongues", sub: "The quieter languages of these islands: Romani, Shelta and the cants.",
     qs: [
@@ -300,7 +310,7 @@ const SLOTS = [
   ["tongue", "tongue2", "tongue3", "tongue4"],
   ["cousin", "cousin2", "cousin3", "cousin4"],
   ["map", "map2", "map3", "map4"],
-  ["lallans", "lallans2", "lallans3", "lallans4"],
+  ["lallans", "lallans2", "lallans3", "lallans4", "lallans5"],
   ["newt", "hidden", "newt2", "hidden2"],
   ["ghost", "story", "ghost2", "story2"],
   ["polari", "polari2", "polari3", "polari4"]
