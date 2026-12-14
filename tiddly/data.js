@@ -208,5 +208,48 @@ const DAYS = [
     {k:"Sunday boss", q:"Which came first, a or an?", o:["an","a","both at once","neither"], why:"An comes from Old English ān, one. The n dropped off before consonants, leaving a."},
     {k:"Sunday boss", q:"\"___ eyes have seen the glory.\" Which form went before vowels?", o:["mine","my"], why:"Mine before vowels and my before consonants, just like an and a. Thine and thy too."},
     {k:"Sunday boss", q:"French les amis is said 'lay-zami'. The z sound is…", o:["the s of les, heard before a vowel","an added sound","a plural on amis","a mistake"], why:"Les has two shapes: 'lay' before consonants, 'layz' before vowels. It's called liaison."},
-    {k:"Sunday boss", q:"Which of these is right in standard British English?", o:["an MP","an UFO","an European","an one-way street"], why:"MP is said em-pee, starting with a vowel sound. UFO and European start with a y sound, and one with a w."} ]
+    {k:"Sunday boss", q:"Which of these is right in standard British English?", o:["an MP","an UFO","an European","an one-way street"], why:"MP is said em-pee, starting with a vowel sound. UFO and European start with a y sound, and one with a w."} ],
+  // ===== Week 6 =====
+  // Mon
+  [ {k:"Articles", q:"She's ___ only person I trust.", o:["the","a","an","(nothing)"], why:"Only picks out one, so it takes the."},
+    {k:"Phrasal verbs", q:"Wrap ___ warm, it's freezing.", o:["up","in","on","down"], why:"Wrap up: put on plenty of layers."},
+    {k:"Quantifiers", q:"There isn't ___ snow left on the lawn.", o:["much","many","few","several"], why:"Snow can't be counted, so much. Many goes with countables: many snowmen."},
+    {k:"Little words, big jobs", q:"\"So, what did you do at the weekend?\"", ask:"What's so doing?", o:["starting a new topic","meaning therefore","meaning very","asking for a reason"], why:"So at the start of a turn often just opens the conversation."},
+    {k:"Other languages", q:"Japanese yo at the end of a sentence (Oishii yo!) adds…", o:["'I'm telling you': new information","a question","politeness","the past"], why:"Ne asks for agreement; yo tells the listener something new."} ],
+  // Tue
+  [ {k:"a or an", q:"He's ___ RAF pilot.", o:["an","a","some","much"], why:"RAF is said as letters, starting with a vowel sound: ar."},
+    {k:"Phrasal verbs", q:"Stock ___ on candles before the storm.", o:["up","in","out","off"], why:"Stock up: buy plenty in."},
+    {k:"Quantifiers", q:"___ of my friends came, so I was on my own.", o:["None","No","Neither","Each"], why:"None of, for a group of three or more. Neither is for two."},
+    {k:"Spot the particle", q:"Give it back!", ask:"Which word is the particle?", spot:true, o:["back","Give","it"], why:"Give back: the particle back completes the verb."},
+    {k:"Other languages", q:"Dutch: Kom maar binnen! Maar here softens it, like English…", o:["just: just come in","but","more","never"], why:"Maar usually means but. As a particle it makes an order friendlier."} ],
+  // Wed
+  [ {k:"Articles", q:"He wants to be ___ engineer.", o:["an","a","the","(nothing)"], why:"Jobs take a or an in English. French and Spanish leave it out: il est ingénieur."},
+    {k:"Phrasal verbs", q:"Can you hand ___ the worksheets?", o:["out","up","off","over"], also:["round"], why:"Hand out: give one to everyone."},
+    {k:"Quantifiers", q:"We've got ___ biscuits than we thought.", o:["fewer","less","little","much"], also:["less"], why:"Fewer for countables is the strict rule; less is common. Both score."},
+    {k:"Little words, big jobs", q:"\"It was, like, really cold.\" Like here is…", o:["a filler and focus marker","a verb","a preposition of comparison","a noun"], why:"It flags what's coming as important, or buys a moment to think."},
+    {k:"Other languages", q:"Irish: An bhfuil tú go maith? (Are you well?) An here is…", o:["a question marker","the","a or an","not"], why:"An at the start turns a statement into a yes/no question."} ],
+  // Thu
+  [ {k:"Articles", q:"We went to ___ Cairngorms at New Year.", o:["the","(nothing)","a","an"], why:"Mountain ranges take the: the Alps, the Pennines. Single peaks don't: Ben Nevis."},
+    {k:"Phrasal verbs", q:"The snow is starting to let ___.", o:["up","off","down","out"], why:"Let up: ease off. Let down is disappoint; let off is excuse or explode."},
+    {k:"Quantifiers", q:"___ tourists visit in January.", o:["Few","Little","Less","Much"], why:"Few with countable plurals: few tourists, little snow."},
+    {k:"Spot the particle", q:"She called the party off.", ask:"Which word is the particle?", spot:true, o:["off","called","party","the"], why:"Call off: cancel. The particle can sit after the object."},
+    {k:"Other languages", q:"Arabic yalla means…", o:["come on, let's go","hello","goodbye","maybe"], why:"From ya Allah, oh God. Heard from Morocco to Iraq, and in Hebrew too."} ],
+  // Fri
+  [ {k:"a or an", q:"He did ___ U-turn.", o:["a","an","some","much"], why:"U is said you, starting with a y sound: a U-turn, a unicorn."},
+    {k:"Phrasal verbs", q:"The plan fell ___ at the last minute.", o:["through","out","off","over"], why:"Fall through: fail to happen. Fall out is argue; fall over is trip."},
+    {k:"Quantifiers", q:"I've got ___ money left after Christmas.", o:["little","few","fewer","many"], why:"Money isn't counted one by one, so little."},
+    {k:"Little words, big jobs", q:"\"Right, let's get started.\" Right here is…", o:["a signal that something new is starting","a direction","agreement that something's correct","a legal right"], why:"Right, OK, so and now all mark a new stage."},
+    {k:"Other languages", q:"French: Ben oui! Ben, from bien, works like English…", o:["well: well, yes!","bad","good","but"], why:"Ben is chatty French; bien in full sounds more formal."} ],
+  // Sat
+  [ {k:"Articles", q:"Gran's in ___ hospital, but she's fine.", o:["(nothing)","the","a","an"], also:["the"], why:"British English: in hospital, at school, in bed. American: in the hospital. Both score."},
+    {k:"Phrasal verbs", q:"I'll sleep ___ it and tell you tomorrow.", o:["on","in","off","over"], why:"Sleep on it: wait a night before deciding."},
+    {k:"Quantifiers", q:"___ of the two roads leads to the village.", o:["Either","Both","All","Every"], why:"Either, with a singular verb. Both would need lead."},
+    {k:"Spot the particle", q:"The fire burnt itself out.", ask:"Which word is the particle?", spot:true, o:["out","burnt","itself","fire"], why:"Burn out: burn until there's nothing left."},
+    {k:"Other languages", q:"Russian: Nu, davai! Nu here means roughly…", o:["well, come on","no","now","new"], why:"Nu is one of Russian's busiest particles: well, so, come on."} ],
+  // Sun
+  [ {k:"Sunday boss", q:"In 'Both dogs barked', which word is a determiner?", o:["Both","dogs","barked","none of them"], why:"Both comes before the noun to say how many."},
+    {k:"Sunday boss", q:"The first the in 'the more, the merrier' comes from…", o:["Old English þy, 'by that much', not the article","the article","Latin","French"], why:"It only looks like the article. It's an old case form."},
+    {k:"Sunday boss", q:"In 'give up' (stop), why is up hard to explain on its own?", o:["the meaning belongs to the whole phrase","it's a preposition of place","it's an adverb of time","it's a noun"], why:"Give up doesn't mean give upwards. Phrasal verbs are idioms."},
+    {k:"Sunday boss", q:"Which of these languages has no articles?", o:["Russian","French","German","Arabic"], why:"Russian manages without a, an or the. So do Polish, Japanese and Mandarin."},
+    {k:"Sunday boss", q:"Every began as Old English æfre ælc, meaning…", o:["ever each","all people","very much","each one only"], why:"Ever each, worn down to every."} ]
 ];
