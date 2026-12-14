@@ -257,5 +257,55 @@ const DAYS = [
     p: {t: "sikerly", h: "From the General Prologue, of the Prioress: “And sikerly she was of greet desport”", c: "Certainly, truly", o: ["Sickly", "Secretly", "Seriously"], n: "From <i>siker</i>, sure, a cousin of secure."},
     m: [["Stone walls do not a prison make", "To Althea, from Prison"], ["Had we but world enough and time", "To His Coy Mistress"], ["Love bade me welcome", "Love (III)"], ["Whenas in silks my Julia goes", "Upon Julia's Clothes"]],
     q: {ask: "Earliest to latest published", i: [["Venus and Adonis", "1593"], ["Shakespeare's Sonnets", "1609"], ["Shakespeare's First Folio", "1623"], ["Paradise Lost", "1667"]], n: "Venus and Adonis, a long poem, was the first work printed with Shakespeare's name."}
+  },
+  /* ---------- Week 6 (first plays 28 Dec 2026) ---------- */
+  /* Mon */ {
+    s: {t: "When icicles hang by the wall", c: "William Shakespeare", o: ["Ben Jonson", "Thomas Campion", "Robert Herrick"], n: "Winter's song at the end of Love's Labour's Lost, where 'greasy Joan doth keel the pot'."},
+    x: {f: "lines exactly as Shakespeare wrote them", w: ["Blow, blow, thou winter wind", "What's done cannot be undone", "The devil can cite Scripture for his purpose"], odd: "Vanish into thin air", n: "Prospero's spirits 'are melted into air, into thin air'. Nobody vanishes."},
+    p: {t: "wympul", h: "From the General Prologue, of the Prioress: “Ful semyly hir wympul pynched was”", c: "A cloth headdress framing the face", o: ["A girdle", "A small dog", "A brooch"], n: "Her wimple was neatly pleated. Some nuns still wear one."},
+    m: [["Eye of newt, and toe of frog", "Macbeth"], ["The readiness is all", "Hamlet"], ["I have done the state some service", "Othello"], ["Is this the promised end?", "King Lear"]],
+    q: {ask: "Earliest to latest written", i: [["Titus Andronicus", "c. 1592"], ["Measure for Measure", "c. 1603"], ["Coriolanus", "c. 1608"], ["The Two Noble Kinsmen", "c. 1613"]], n: "Shakespeare wrote The Two Noble Kinsmen with John Fletcher, near the end of his career."}
+  },
+  /* Tue */ {
+    s: {t: "My love is like to ice, and I to fire", c: "Edmund Spenser", o: ["Philip Sidney", "Samuel Daniel", "Michael Drayton"], n: "Amoretti 30 (1595), from the sonnet sequence Spenser wrote while courting his second wife."},
+    x: {f: "lines exactly as Shakespeare wrote them", w: ["Love is a smoke made with the fume of sighs", "Some rise by sin, and some by virtue fall", "Journeys end in lovers meeting"], odd: "Out, out, damn spot!", n: "Lady Macbeth says 'Out, damned spot! out, I say!'"},
+    p: {t: "gypon", h: "From the General Prologue, of the Knight: “Of fustian he wered a gypon”", c: "A tunic worn under armour", o: ["A helmet", "A shield", "A sword belt"], n: "Still rust-stained from his armour: he'd come straight from his travels."},
+    m: [["I am fortune's fool", "Romeo and Juliet"], ["A dish fit for the gods", "Julius Caesar"], ["As merry as the day is long", "Much Ado About Nothing"], ["I'll not budge an inch", "The Taming of the Shrew"]],
+    q: {ask: "Earliest to latest born", i: [["Thomas Campion", "1567"], ["John Donne", "1572"], ["Robert Herrick", "1591"], ["Edmund Waller", "1606"]], n: "Campion was a doctor as well as a poet and composer."}
+  },
+  /* Wed */ {
+    s: {t: "Love is a sickness full of woes", c: "Samuel Daniel", o: ["John Donne", "Ben Jonson", "Thomas Wyatt"], n: "From Daniel's pastoral play Hymen's Triumph. 'All remedies refusing', the next line goes."},
+    x: {f: "lines exactly as Shakespeare wrote them", w: ["Present mirth hath present laughter", "With bated breath and whispering humbleness", "The king's a bawcock, and a heart of gold"], odd: "Screw your courage to the sticking point", n: "Lady Macbeth says 'the sticking-place'."},
+    p: {t: "gat-tothed", h: "From the General Prologue, of the Wife of Bath: “Gat-tothed was she, soothly for to seye”", c: "Gap-toothed", o: ["Goat-toothed (with long teeth)", "Toothless", "Sharp-tongued"], n: "A gap between the front teeth was thought a sign of a bold, amorous nature."},
+    m: [["When to the sessions of sweet silent thought", "Sonnet 30"], ["Like as the waves make towards the pebbled shore", "Sonnet 60"], ["Since brass, nor stone, nor earth, nor boundless sea", "Sonnet 65"], ["That time of year thou mayst in me behold", "Sonnet 73"]],
+    q: {ask: "Earliest to latest died", i: [["Thomas Wyatt", "1542"], ["Christopher Marlowe", "1593"], ["Samuel Daniel", "1619"], ["Robert Herrick", "1674"]], n: "Herrick lived to 83, a country vicar in Devon for much of it."}
+  },
+  /* Thu */ {
+    s: {t: "Come, Sleep! O Sleep, the certain knot of peace", c: "Philip Sidney", o: ["Edmund Spenser", "Samuel Daniel", "Walter Raleigh"], n: "Astrophel and Stella 39. Sidney died of a war wound in 1586, aged 31."},
+    x: {f: "lines exactly as Shakespeare wrote them", w: ["This is the very ecstasy of love", "It is a wise father that knows his own child", "Things without all remedy should be without regard"], odd: "Something is rotten in Denmark", n: "Marcellus says 'in the state of Denmark'."},
+    p: {t: "ferne halwes", h: "From the General Prologue: “To ferne halwes, kowthe in sondry londes”", c: "Far-off shrines", o: ["Distant holidays", "Old friends", "Foreign halls"], n: "A halwe is a saint or a holy place, as in All Hallows."},
+    m: [["For God's sake, let us sit upon the ground", "Richard II"], ["Mislike me not for my complexion", "The Merchant of Venice"], ["There's daggers in men's smiles", "Macbeth"], ["Fortune brings in some boats that are not steered", "Cymbeline"]],
+    q: {ask: "Earliest to latest opened", i: [["The Theatre", "1576"], ["The Rose", "1587"], ["The Globe", "1599"], ["The Fortune", "1600"]], n: "The Globe was built from the timbers of The Theatre, carried across the Thames in the winter of 1598-99."}
+  },
+  /* Fri */ {
+    s: {t: "Now winter nights enlarge / The number of their hours", c: "Thomas Campion", o: ["Robert Herrick", "Ben Jonson", "John Donne"], n: "Campion wrote both the words and the music for his songs. Happy New Year."},
+    x: {f: "lines exactly as Shakespeare wrote them", w: ["Doth not the appetite alter?", "Suit the action to the word, the word to the action", "There is a tide in the affairs of men"], odd: "The world is my oyster", n: "Pistol says 'the world's mine oyster'."},
+    p: {t: "sautrie", h: "From the Miller's Tale, of Nicholas: “And al above ther lay a gay sautrie”", c: "A psaltery, a stringed instrument", o: ["A salt cellar", "A small saucepan", "A prayer book"], n: "Nicholas played it at night, singing Angelus ad virginem."},
+    m: [["Go, lovely rose!", "Edmund Waller"], ["The glories of our blood and state", "James Shirley"], ["Underneath this sable hearse", "William Browne"], ["Fair daffodils, we weep to see", "Robert Herrick"]],
+    q: {ask: "Earliest to latest published", i: [["Spenser's Amoretti", "1595"], ["Shakespeare's Sonnets", "1609"], ["Donne's Poems", "1633"], ["Herrick's Hesperides", "1648"]], n: "Most of Donne's poems were only printed after his death in 1631."}
+  },
+  /* Sat: Chaucer day */ {
+    s: {t: "Wel nyne and twenty in a compaignye", c: "Geoffrey Chaucer", o: ["John Gower", "William Langland", "John Lydgate"], n: "The pilgrims gather at the Tabard in Southwark: 'wel nyne and twenty', though the count has puzzled readers ever since."},
+    x: {f: "lines from The Canterbury Tales", w: ["And bathed every veyne in swich licour", "Of which vertu engendred is the flour", "That slepen al the nyght with open ye"], odd: "The lyf so short, the craft so long to lerne", n: "That's Chaucer too, but from The Parlement of Foules."},
+    p: {t: "amblere", h: "From the General Prologue, of the Wife of Bath: “Upon an amblere esily she sat”", c: "A horse with an easy, ambling pace", o: ["A walking stick", "A lazy servant", "A cushioned saddle"], n: "She was an experienced pilgrim: Jerusalem three times, Rome, Boulogne and more."},
+    m: [["fayn", "gladly"], ["sith", "since"], ["algate", "in any case"], ["eke", "also"]],
+    q: {ask: "In the order they're told in The Canterbury Tales", i: [["The Man of Law's Tale", "1"], ["The Wife of Bath's Tale", "2"], ["The Friar's Tale", "3"], ["The Summoner's Tale", "4"]], n: "In the usual (Ellesmere) order. The Friar and the Summoner trade insults in their tales."}
+  },
+  /* Sun */ {
+    s: {t: "Shall I, wasting in despair, / Die because a woman's fair?", c: "George Wither", o: ["Robert Herrick", "Richard Lovelace", "John Suckling"], n: "Wither's answer: if she isn't fair to me, 'What care I how fair she be?'"},
+    x: {f: "lines exactly as Shakespeare wrote them", w: ["How poor are they that have not patience!", "The web of our life is of a mingled yarn, good and ill together", "Let Rome in Tiber melt"], odd: "Fight fire with fire", n: "King John has 'be fire with fire', but the proverb isn't Shakespeare's."},
+    p: {t: "oystre", h: "From the General Prologue, of the Monk, on a text he scorned: “That text heeld he nat worth an oystre”", c: "An oyster", o: ["An ostrich", "A heron", "An oak tree"], n: "The Monk liked hunting more than rules."},
+    m: [["O, what a noble mind is here o'erthrown!", "Hamlet"], ["Your merry heart goes all the day", "The Winter's Tale"], ["I wasted time, and now doth time waste me", "Richard II"], ["This is the short and the long of it", "The Merry Wives of Windsor"]],
+    q: {ask: "Earliest to latest written", i: [["Love's Labour's Lost", "c. 1595"], ["As You Like It", "c. 1599"], ["All's Well That Ends Well", "c. 1604"], ["The Winter's Tale", "c. 1610"]], n: "Dates for the plays are best guesses: few were printed in Shakespeare's lifetime."}
   }
 ];
