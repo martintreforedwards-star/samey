@@ -41,7 +41,15 @@ const PRE = [
   {s: "lateral", c: "col", o: ["con", "com", "cor"], n: "Con- becomes col- before l: collateral, collaborate, collide."},
   {s: "firm", c: "af", o: ["ad", "ac", "ap"], n: "Latin ad- (to) copies the next consonant: affirm, appoint, accompany. Linguists call these shapes allomorphs."},
   {s: "point", c: "ap", o: ["ad", "ac", "af"], n: "Ad- becomes ap- before p: appoint, approve, append."},
-  {s: "company", c: "ac", o: ["ad", "af", "ap"], n: "Ad- becomes ac- before c: accompany, accuse, accord."}
+  {s: "company", c: "ac", o: ["ad", "af", "ap"], n: "Ad- becomes ac- before c: accompany, accuse, accord."},
+  // ---- New from 15 Dec 2026 ----
+  {"s": "tidy", "c": "un", "o": ["in", "dis", "im"], "n": "Un- is English's own negative prefix, and it loves native words like tidy."},
+  {"s": "obey", "c": "dis", "o": ["un", "in", "mis"], "n": "Dis- often means the opposite of an action: disobey, dislike, disallow."},
+  {"s": "spell", "c": "mis", "o": ["dis", "un", "in"], "n": "Mis- means wrongly. And yes, misspell has two s's: mis + spell."},
+  {"s": "probable", "c": "im", "o": ["un", "in", "dis"], "n": "In- becomes im- before a p."},
+  {"s": "reparable", "c": "ir", "o": ["un", "in", "dis"], "n": "Ir- before an r. Irreparable damage can't be repaired, from Latin reparare."},
+  {"s": "efficient", "c": "in", "o": ["un", "dis", "im"], "n": "Plain in- before an e: it only changes before l, r and the lip sounds."},
+  {"s": "loyal", "c": "dis", "o": ["un", "in", "il"], "n": "Disloyal came from French. Loyal and legal are both from Latin legalis."}
 ];
 
 // Round 2 · What does it mean? a = the prefix or suffix, c = its meaning, o = three wrong meanings, n = note.
@@ -76,7 +84,18 @@ const MEAN = [
   {a: "-meter", c: "measure", o: ["writing", "fear", "sound"], n: "Greek <i>metron</i>: thermometer, speedometer, perimeter."},
   {a: "with-", c: "against, back", o: ["together", "inside", "before"], n: "Not the with of with friends: in withstand, withdraw and withhold it keeps its Old English sense of against or back."},
   {a: "for-", c: "away, wrongly", o: ["in favour of", "before", "four times"], n: "Old English, not the for of for you: forbid, forget, forgo, forsake. Don't mix it up with fore-, before, as in foresee."},
-  {a: "ga- (Georgian)", c: "turns present into future", o: ["makes it plural", "makes it negative", "makes it polite"], n: "A prefix in front of a verb is sometimes called a preverb. In Georgian, <i>ak'etebs</i> is he does it, and adding ga- on its own makes <i>gaak'etebs</i>, he will do it."}
+  {a: "ga- (Georgian)", c: "turns present into future", o: ["makes it plural", "makes it negative", "makes it polite"], n: "A prefix in front of a verb is sometimes called a preverb. In Georgian, <i>ak'etebs</i> is he does it, and adding ga- on its own makes <i>gaak'etebs</i>, he will do it."},
+  // ---- New from 15 Dec 2026 ----
+  {"a": "neo-", "c": "new", "o": ["old", "near", "many"], "n": "From Greek neos. A neon light was named in 1898 as the new gas."},
+  {"a": "hyper-", "c": "over, beyond", "o": ["under", "beside", "after"], "n": "From Greek. Hyperactive is over-active; a hypermarket is bigger than a supermarket."},
+  {"a": "hypo-", "c": "under, below", "o": ["over", "around", "against"], "n": "From Greek. A hypodermic needle goes under the skin; hypothermia means too little heat."},
+  {"a": "-archy", "c": "rule", "o": ["love", "study", "fear"], "n": "From Greek arkhein, to rule: monarchy (rule by one), anarchy (no ruler)."},
+  {"a": "pan-", "c": "all", "o": ["bread", "half", "new"], "n": "From Greek. A panorama is a view of everything; a pandemic affects all the people."},
+  {"a": "-phone", "c": "sound, voice", "o": ["light", "distance", "writing"], "n": "From Greek phōnē: telephone, saxophone, microphone."},
+  {"a": "-scope", "c": "an instrument for looking", "o": ["a kind of hook", "a kind of map", "a kind of cup"], "n": "From Greek skopein, to look: telescope, microscope, periscope."},
+  {"a": "bene-", "c": "well, good", "o": ["bad", "between", "before"], "n": "From Latin bene: a benefit does good; a benefactor does good things."},
+  {"a": "xeno-", "c": "foreign, stranger", "o": ["dry", "wooden", "sharp"], "n": "From Greek xenos. Xenophobia is fear of strangers or foreigners."},
+  {"a": "-gon", "c": "angle, corner", "o": ["side", "line", "circle"], "n": "From Greek gōnia: a pentagon has five angles, a hexagon six."}
 ];
 
 // Round 3 · Fake affix. a = the prefix or suffix (with its hyphen), w = three words where it really is that affix,
@@ -109,7 +128,22 @@ const ODD = [
   {a: "-ist", w: ["artist", "cyclist", "florist"], odd: "wrist", n: "Wrist is Old English: a joint, not a person."},
   {a: "-let", w: ["booklet", "piglet", "droplet"], odd: "scarlet", n: "Scarlet came through Old French from Persian <i>saqirlāt</i>, a rich cloth."},
   {a: "en-", w: ["enrich", "enlarge", "endanger"], odd: "enough", n: "Enough is Old English <i>genōg</i>."},
-  {a: "co-", w: ["co-pilot", "cooperate", "coexist"], odd: "cobra", n: "Cobra is Portuguese, short for <i>cobra de capello</i>, snake with a hood."}
+  {a: "co-", w: ["co-pilot", "cooperate", "coexist"], odd: "cobra", n: "Cobra is Portuguese, short for <i>cobra de capello</i>, snake with a hood."},
+  // ---- New from 15 Dec 2026 ----
+  {"a": "-ess", "w": ["lioness", "actress", "waitress"], "odd": "progress", "n": "Progress is Latin progressus, a going forward. No feminine ending here."},
+  {"a": "-ette", "w": ["kitchenette", "statuette", "cigarette"], "odd": "silhouette", "n": "Silhouette is named after Étienne de Silhouette, a famously stingy French finance minister of the 1750s."},
+  {"a": "-ship", "w": ["friendship", "hardship", "membership"], "odd": "battleship", "n": "In battleship the ship is a real ship. The suffix -ship means a state or condition."},
+  {"a": "anti-", "w": ["antifreeze", "antibiotic", "antisocial"], "odd": "antique", "n": "Antique is from Latin antiquus, old, related to ante, before. Not anti-, against."},
+  {"a": "-able", "w": ["washable", "readable", "breakable"], "odd": "table", "n": "Table is from Latin tabula, a board. Nothing in it is able."},
+  {"a": "be-", "w": ["befriend", "bewitch", "belittle"], "odd": "beacon", "n": "Beacon is Old English bēacen, a sign. It was never be- + con."},
+  {"a": "post-", "w": ["postwar", "postgraduate", "postscript"], "odd": "postman", "n": "Postman's post is the mail, from Italian posta, the relay stations of the old postal routes."},
+  {"a": "-ward", "w": ["homeward", "backward", "upward"], "odd": "steward", "n": "Steward is Old English stigweard: the keeper (ward) of a hall. Nothing to do with direction."},
+  {"a": "semi-", "w": ["semicircle", "semifinal", "semi-detached"], "odd": "seminar", "n": "Seminar comes from Latin seminarium, a seed plot. A place where ideas grow."},
+  {"a": "auto-", "w": ["autograph", "autopilot", "automobile"], "odd": "autumn", "n": "Autumn is from Latin autumnus. Its origin is a mystery, but it isn't auto-, self."},
+  {"a": "-ster", "w": ["gangster", "prankster", "trickster"], "odd": "hamster", "n": "Hamster is borrowed whole from German."},
+  {"a": "-some", "w": ["lonesome", "troublesome", "awesome"], "odd": "chromosome", "n": "Chromosome is Greek: chrōma, colour, + sōma, body. They take up dye easily."},
+  {"a": "-ery", "w": ["bakery", "brewery", "nursery"], "odd": "celery", "n": "Celery came via French céleri from an Italian dialect word, ultimately Greek selinon."},
+  {"a": "-en", "w": ["darken", "soften", "widen"], "odd": "kitchen", "n": "Kitchen is Old English cycene, from Latin coquina, a cooking place."}
 ];
 
 // Round 4 · Build it. r = the root, c = [prefix, suffix] that make a real word, w = that word as spelt,
@@ -142,7 +176,22 @@ const BUILD = [
   {r: "joy", c: ["en", "ment"], w: "enjoyment", o: [["un", "less"], ["dis", "ness"], ["mis", "ful"]], n: "En- makes a verb (to enjoy); -ment turns it back into a noun."},
   {r: "fortune", c: ["un", "ate"], w: "unfortunate", o: [["dis", "ful"], ["in", "ness"], ["re", "ly"]], n: "The e drops before -ate."},
   {r: "cover", c: ["re", "y"], w: "recovery", o: [["un", "ness"], ["dis", "ful"], ["mis", "ly"]], n: "Re- (again) plus -y, which turns the verb into a noun."},
-  {r: "conscious", c: ["sub", "ly"], w: "subconsciously", o: [["un", "ment"], ["dis", "ful"], ["in", "able"]], n: "Sub- means below: below conscious thought."}
+  {r: "conscious", c: ["sub", "ly"], w: "subconsciously", o: [["un", "ment"], ["dis", "ful"], ["in", "able"]], n: "Sub- means below: below conscious thought."},
+  // ---- New from 15 Dec 2026 ----
+  {"r": "happy", "c": ["un", "ness"], "w": "unhappiness", "o": [["dis", "ful"], ["in", "ly"], ["mis", "ment"]], "n": "The y of happy turns into an i before -ness."},
+  {"r": "appear", "c": ["re", "ance"], "w": "reappearance", "o": [["dis", "ment"], ["un", "ness"], ["mis", "ful"]], "n": "Re- means again, -ance makes it a noun."},
+  {"r": "legal", "c": ["il", "ity"], "w": "illegality", "o": [["un", "ness"], ["dis", "ment"], ["mis", "ly"]], "n": "Il- before an l, -ity for the noun."},
+  {"r": "able", "c": ["dis", "ity"], "w": "disability", "o": [["un", "ness"], ["in", "ment"], ["mis", "ful"]], "n": "Able becomes abil- before -ity, as in ability."},
+  {"r": "honour", "c": ["dis", "able"], "w": "dishonourable", "o": [["un", "ful"], ["mis", "ness"], ["in", "ly"]], "n": "Honour keeps its British u all the way through."},
+  {"r": "mortal", "c": ["im", "ity"], "w": "immortality", "o": [["un", "ness"], ["dis", "ment"], ["in", "ly"]], "n": "Im- before an m, hence the double m."},
+  {"r": "patient", "c": ["im", "ly"], "w": "impatiently", "o": [["un", "ness"], ["dis", "ment"], ["in", "ful"]], "n": "Im- before a p."},
+  {"r": "possible", "c": ["im", "ity"], "w": "impossibility", "o": [["un", "ness"], ["dis", "ment"], ["in", "ly"]], "n": "Possible becomes possibil- before -ity."},
+  {"r": "manage", "c": ["mis", "ment"], "w": "mismanagement", "o": [["dis", "ity"], ["un", "ness"], ["in", "ful"]], "n": "Mis- means badly; -ment makes a noun."},
+  {"r": "inform", "c": ["mis", "ation"], "w": "misinformation", "o": [["dis", "ment"], ["un", "able"], ["re", "ness"]], "n": "Its darker cousin, disinformation, is false information spread on purpose."},
+  {"r": "obey", "c": ["dis", "ence"], "w": "disobedience", "o": [["un", "ment"], ["mis", "ness"], ["in", "able"]], "n": "Obey becomes obedi- before -ence, closer to the Latin oboedire."},
+  {"r": "port", "c": ["trans", "ation"], "w": "transportation", "o": [["sub", "ment"], ["inter", "ness"], ["pre", "ful"]], "n": "Latin portare, to carry, plus trans-, across."},
+  {"r": "nation", "c": ["inter", "al"], "w": "international", "o": [["trans", "ism"], ["sub", "ly"], ["pre", "ment"]], "n": "Coined by the philosopher Jeremy Bentham in 1780."},
+  {"r": "danger", "c": ["en", "ed"], "w": "endangered", "o": [["dis", "ness"], ["un", "ful"], ["in", "ment"]], "n": "En- means to put into: endanger, enrich, enlarge."}
 ];
 
 // Round 5a · Lost positives. w = the word, opp = the familiar negative, d = what it would mean, real = true/false, n = note.
@@ -160,7 +209,15 @@ const LOST = [
   {w: "ane", opp: "inane", d: "sensible", real: false, n: "Made up. Inane comes whole from Latin <i>inanis</i>, empty."},
   {w: "wieldy", opp: "unwieldy", d: "easy to handle", real: true, n: "Real, from wield, though rare now."},
   {w: "combobulate", opp: "discombobulate", d: "to calm down or sort out", real: false, n: "Made up, though people use it as a joke. Discombobulate was itself an 1830s American joke word."},
-  {w: "chalant", opp: "nonchalant", d: "worried, concerned", real: false, n: "Made up in English. Nonchalant came whole from French <i>non</i> + <i>chaloir</i>, to be concerned."}
+  {w: "chalant", opp: "nonchalant", d: "worried, concerned", real: false, n: "Made up in English. Nonchalant came whole from French <i>non</i> + <i>chaloir</i>, to be concerned."},
+  // ---- New from 15 Dec 2026 ----
+  {"w": "evitable", "opp": "inevitable", "d": "avoidable", "real": true, "n": "Real, though rare. From Latin evitare, to avoid."},
+  {"w": "peccable", "opp": "impeccable", "d": "likely to make mistakes", "real": true, "n": "Real: liable to sin, from Latin peccare. Impeccable people never put a foot wrong."},
+  {"w": "plussed", "opp": "nonplussed", "d": "calm and sure of yourself", "real": false, "n": "Made up. Nonplussed comes from Latin non plus, no more: stuck, with nothing more to be done."},
+  {"w": "delible", "opp": "indelible", "d": "able to be rubbed out", "real": true, "n": "Real, from Latin delere, to destroy (as in delete). Indelible ink is the one everyone mentions."},
+  {"w": "turbed", "opp": "disturbed", "d": "calm, settled", "real": false, "n": "Made up. Disturbed comes whole from Latin disturbare, to throw into disorder."},
+  {"w": "mayed", "opp": "dismayed", "d": "encouraged", "real": false, "n": "Made up. Dismay came from Old French as one word. There was never a may to undo."},
+  {"w": "ert", "opp": "inert", "d": "lively, active", "real": false, "n": "Made up. Inert is from Latin iners, idle: in- (without) + ars (skill)."}
 ];
 
 // Round 5b · Which came first? a and b = the pair, c = the older one, n = note.
@@ -179,5 +236,13 @@ const FIRST = [
   {a: "teach", b: "teacher", c: "teach", n: "Teach is Old English. Teacher was made from it, the usual way round."},
   {a: "sculpt", b: "sculptor", c: "sculptor", n: "Sculptor came first. Sculpt was back-formed in the 1800s."},
   {a: "swindle", b: "swindler", c: "swindler", n: "Swindler came first, from German <i>Schwindler</i>, in the 1700s. Swindle was made from it."},
-  {a: "peddle", b: "pedlar", c: "pedlar", n: "Pedlar is the older word. Peddle was back-formed from it."}
+  {a: "peddle", b: "pedlar", c: "pedlar", n: "Pedlar is the older word. Peddle was back-formed from it."},
+  // ---- New from 15 Dec 2026 ----
+  {"a": "laze", "b": "lazy", "c": "lazy", "n": "Lazy came first. Laze was formed from it in the 1590s."},
+  {"a": "resurrect", "b": "resurrection", "c": "resurrection", "n": "Resurrection is medieval. Resurrect was back-formed from it in the 1700s."},
+  {"a": "liaise", "b": "liaison", "c": "liaison", "n": "Liaison came from French. Liaise was back-formed from it, first in the army, in the 1920s."},
+  {"a": "orate", "b": "oration", "c": "oration", "n": "Oration is centuries older. Orate began life as a jokey back-formation."},
+  {"a": "surveil", "b": "surveillance", "c": "surveillance", "n": "Surveillance arrived from French around 1800. Surveil is a 20th-century back-formation."},
+  {"a": "emote", "b": "emotion", "c": "emotion", "n": "Emotion came first. Emote was back-formed in America in the early 1900s."},
+  {"a": "hawk", "b": "hawker", "c": "hawker", "n": "A hawker sold goods door to door. Hawk, meaning to sell, was back-formed from it."}
 ];
