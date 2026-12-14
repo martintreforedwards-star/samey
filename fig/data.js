@@ -125,5 +125,48 @@ const DAYS = [
     {k:"Sunday boss", q:"Which of these is NOT a way of saying someone is drunk?", o:["peckish","merry","tipsy","well-oiled"], why:"Peckish means hungry."},
     {k:"Sunday boss", q:"The word euphemism first turns up in English in…", o:["the 1600s","the 1400s","the 1800s","the 1900s"], why:"In Thomas Blount's dictionary of hard words, Glossographia (1656)."},
     {k:"Sunday boss", q:"A company is \"downsizing\".", ask:MEAN, o:["cutting jobs","moving to a smaller office","cutting prices","merging with a rival"], why:"Smaller means fewer people."},
-    {k:"Sunday boss", q:"Which of these does NOT mean pregnant?", o:["in the pink","expecting","in the family way","with child"], why:"In the pink means in good health."} ]
+    {k:"Sunday boss", q:"Which of these does NOT mean pregnant?", o:["in the pink","expecting","in the family way","with child"], why:"In the pink means in good health."} ],
+  // ===== Week 4 (first plays 28 Dec 2026) =====
+  // Mon
+  [ {k:"Decode", q:"\"We're letting you go.\"", ask:MEAN, o:["You're sacked","You can go home early","You can take a holiday","You're being promoted elsewhere"], why:"Let go sounds like a kindness. It isn't."},
+    {k:"British politeness", q:"\"That's an interesting choice.\"", ask:MEAN, o:["I don't like it","I want to know more","I'd never have thought of it","I'll copy it"], why:"Interesting is doing a lot of quiet work there."},
+    {k:"Office-speak", q:"\"I'll ping you later.\"", ask:MEAN, o:["I'll send you a message","I'll phone you","I'll call round","I'll remind your boss"], why:"From the ping of sonar, by way of computer networks."},
+    {k:"Estate agents", q:"\"Sought-after location\"", ask:MEAN, o:["Popular, so expensive","Hard to find","Near a school","Recently built"], why:"Sought after by everyone, so the price is sought after too."},
+    {k:"Obituary code", q:"Newspaper obituary: \"He did not suffer fools gladly.\"", ask:HINT, o:["He could be rude and short-tempered","He was very clever","He liked a joke","He never married"], why:"A loving way of saying people found him difficult."} ],
+  // Tue
+  [ {k:"Decode", q:"\"She's in the family way.\"", ask:MEAN, o:["She's pregnant","She's visiting relatives","She's the eldest child","She's moved back home"], why:"An old euphemism from when pregnancy wasn't mentioned in polite company."},
+    {k:"School reports", q:"\"Is easily distracted.\"", ask:HINT, o:["Doesn't pay attention","Is very curious","Is popular","Is often ill"], why:"The polite version of 'stares out of the window'."},
+    {k:"Football-speak", q:"A manager: \"He's a utility player.\"", ask:HINT, o:["He can play anywhere, but rarely starts","He's the best player","He's injured","He's about to be sold"], why:"Useful in lots of positions, first choice in none."},
+    {k:"Money-speak", q:"\"A correction in the market\"", ask:MEAN, o:["Prices fell","Someone fixed a mistake","Prices rose","The market closed early"], why:"Falls are corrections, as if the old prices were the mistake."},
+    {k:"Around the world", q:"In French, passer l'arme à gauche, to pass the weapon to the left, means…", o:["to die","to retire","to change sides","to give up smoking"], why:"Probably from soldiers resting a rifle on the left side. Its meaning has long been to die."} ],
+  // Wed
+  [ {k:"Decode", q:"\"Sorry, I had a senior moment.\"", ask:MEAN, o:["I forgot something","I made a wise decision","I was late","I was promoted"], why:"A lapse of memory, blamed (jokingly) on age."},
+    {k:"Estate agents", q:"\"Would benefit from some updating\"", ask:MEAN, o:["It's old-fashioned and needs work","It's brand new","It has the latest gadgets","It's being rebuilt"], why:"Updating can mean anything from paint to a new roof."},
+    {k:"Office-speak", q:"\"I don't have the bandwidth for that right now.\"", ask:MEAN, o:["I'm too busy","My internet's slow","I don't understand","I don't have the authority"], why:"Borrowed from computing: capacity, but for people."},
+    {k:"British politeness", q:"\"I might join you later.\"", ask:MEAN, o:["I won't be coming","I'll definitely be there","I'll be a bit late","I'll bring friends"], why:"Might, said like that, means won't."},
+    {k:"Politics", q:"A minister: \"We have made efficiency savings.\"", ask:MEAN, o:["We've made cuts","We've saved energy","We've hired more staff","We've moved offices"], why:"Efficiency sounds better than cuts."} ],
+  // Thu
+  [ {k:"Decode", q:"\"There was a wardrobe malfunction.\"", ask:MEAN, o:["Clothing slipped and revealed too much","The wardrobe door broke","The costume was the wrong size","Someone wore odd socks"], why:"Popularised in 2004, after an incident at the Super Bowl half-time show."},
+    {k:"Obituary code", q:"Newspaper obituary: \"A larger-than-life character.\"", ask:HINT, o:["Loud, colourful and sometimes hard work","Very tall","Very famous","Very generous"], why:"Fondly meant, but it usually means you'd have noticed him in any room."},
+    {k:"War words", q:"\"The target was neutralised.\"", ask:MEAN, o:["The target was killed or destroyed","The target surrendered","The target was missed","The target changed sides"], why:"Neutralise, like take out, keeps killing at arm's length."},
+    {k:"Football-speak", q:"A manager, after a cup defeat: \"We can concentrate on the league now.\"", ask:MEAN, o:["We've been knocked out of the cup","We've won the cup","We've been promoted","We're resting players"], why:"Making the best of a bad night."},
+    {k:"Estate agents", q:"\"Garden flat\"", ask:HINT, o:["It's probably in the basement","It has a large lawn","It's on the top floor","It's a converted shed"], why:"Often at garden level, which can mean below street level."} ],
+  // Fri
+  [ {k:"Decode", q:"\"A drop of Dutch courage\"", ask:MEAN, o:["A drink to calm the nerves","A cup of tea","A brave Dutch friend","A hot meal"], why:"An old English jibe at the Dutch, from the 1600s wars. Happy New Year."},
+    {k:"School reports", q:"\"Has a great deal of energy.\"", ask:HINT, o:["Can't sit still","Is very sporty","Is always early","Works very hard"], why:"Teachers' code for bouncing off the walls."},
+    {k:"Blunt words", q:"Calling a small house \"a rabbit hutch\" is a…", o:["dysphemism","euphemism","malapropism","spoonerism"], why:"A dysphemism: a harsher word than needed. A euphemism would be 'bijou'."},
+    {k:"Office-speak", q:"\"I'm just reaching out to see…\"", ask:MEAN, o:["I'm getting in touch","I'm stretching","I'm asking for help","I'm complaining"], why:"Reach out has mostly replaced contact in work emails."},
+    {k:"Origins", q:"Euphemisms for the toilet keep wearing out. Toilet itself first meant…", o:["a cloth for dressing and grooming","a small room","a chamber pot","a washbasin"], why:"French toilette, a little cloth, then the business of getting dressed, then the room."} ],
+  // Sat
+  [ {k:"Decode", q:"\"He's kicked the bucket.\"", ask:MEAN, o:["He's died","He's lost his temper","He's given up drinking","He's had an accident"], why:"Not a polite euphemism but a jokey one. Nobody is sure where it comes from."},
+    {k:"Politics", q:"\"Rightsizing\" and \"efficiency savings\" are both ways of saying…", o:["cuts","growth","pay rises","new hires"], why:"Two coats of paint on the same word."},
+    {k:"Around the world", q:"In German, ins Gras beißen, to bite the grass, means…", o:["to die","to go on a picnic","to lose a race","to become a vegetarian"], why:"English has bite the dust; German bites the grass."},
+    {k:"Pets", q:"\"Rover's gone to live on a farm.\"", ask:HINT, o:["The dog has died","The dog has been rehomed","The dog is on holiday","The dog ran away"], why:"A story told to many children, and believed by some well into adulthood."},
+    {k:"Shops", q:"\"Limited edition\"", ask:HINT, o:["Buy it now: it won't be made again","It's been damaged","It's a cheaper version","It's for staff only"], why:"Scarcity sells, whether or not the limit is real."} ],
+  // Sun
+  [ {k:"Sunday boss", q:"The euphemism treadmill describes…", o:["polite words becoming awkward in turn, so new ones are needed","words getting longer","office jargon spreading","slang changing faster each decade"], why:"Lavatory, toilet, bathroom, loo: each new polite word picks up the old associations."},
+    {k:"Sunday boss", q:"Who coined the phrase euphemism treadmill?", o:["Steven Pinker","Noam Chomsky","David Crystal","George Orwell"], why:"The psychologist Steven Pinker, in 1994."},
+    {k:"Sunday boss", q:"Doublespeak is often credited to Orwell. What did he actually coin?", o:["doublethink and newspeak","doublespeak and newspeak","doublespeak only","spin and spin doctor"], why:"Doublespeak came later, a blend of his two words."},
+    {k:"Sunday boss", q:"Spin doctor first turned up in…", o:["American politics in the 1980s","Victorian London","wartime Britain","1960s television"], why:"In a 1984 New York Times article about a presidential debate."},
+    {k:"Sunday boss", q:"Which word did some prim Victorians use instead of leg?", o:["limb","pin","peg","stalk"], why:"The story that they covered piano legs too is probably a myth."} ]
 ];
