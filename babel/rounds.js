@@ -138,7 +138,22 @@ const SCRIPT = [
  {w:"მადლობა",r:"madloba",g:"thank you",a:"Georgian",f:["Armenian","Tamil","Thai"]},
  {w:"Շնորհակալություն",r:"shnorhakalutyun",g:"thank you",a:"Armenian",f:["Georgian","Greek","Cyrillic (Russian)"]},
  {w:"ขอบคุณ",r:"khop khun",g:"thank you",a:"Thai",f:["Tamil","Bengali","Korean"]},
- {w:"நன்றி",r:"nandri",g:"thank you",a:"Tamil",f:["Thai","Bengali","Devanagari (Hindi)"]}
+ {w:"நன்றி",r:"nandri",g:"thank you",a:"Tamil",f:["Thai","Bengali","Devanagari (Hindi)"]},
+ // ---- New from 15 Dec 2026 ----
+ {"w": "νερό", "r": "neró", "g": "water", "a": "Greek", "f": ["Cyrillic (Russian)", "Armenian", "Georgian"]},
+ {"w": "вода", "r": "voda", "g": "water", "a": "Cyrillic (Russian)", "f": ["Greek", "Armenian", "Georgian"]},
+ {"w": "מים", "r": "mayim", "g": "water", "a": "Hebrew", "f": ["Arabic", "Amharic", "Armenian"]},
+ {"w": "ماء", "r": "māʼ", "g": "water", "a": "Arabic", "f": ["Hebrew", "Devanagari (Hindi)", "Tamil"]},
+ {"w": "पानी", "r": "pānī", "g": "water", "a": "Devanagari (Hindi)", "f": ["Bengali", "Tamil", "Thai"]},
+ {"w": "물", "r": "mul", "g": "water", "a": "Korean", "f": ["Japanese", "Chinese", "Thai"]},
+ {"w": "みず", "r": "mizu", "g": "water", "a": "Japanese", "f": ["Korean", "Chinese", "Thai"]},
+ {"w": "水", "r": "shuǐ", "g": "water", "a": "Chinese", "f": ["Japanese", "Korean", "Thai"]},
+ {"w": "წყალი", "r": "ts'q'ali", "g": "water", "a": "Georgian", "f": ["Armenian", "Amharic", "Thai"]},
+ {"w": "ջուր", "r": "jur", "g": "water", "a": "Armenian", "f": ["Georgian", "Greek", "Amharic"]},
+ {"w": "น้ำ", "r": "nam", "g": "water", "a": "Thai", "f": ["Tamil", "Bengali", "Korean"]},
+ {"w": "தண்ணீர்", "r": "thaṇṇīr", "g": "water", "a": "Tamil", "f": ["Bengali", "Thai", "Devanagari (Hindi)"]},
+ {"w": "জল", "r": "jol", "g": "water", "a": "Bengali", "f": ["Devanagari (Hindi)", "Tamil", "Amharic"]},
+ {"w": "ውሃ", "r": "wuha", "g": "water", "a": "Amharic", "f": ["Georgian", "Armenian", "Hebrew"]}
 ];
 
 // Animal noises · w = the sound, l = the language, a = the animal
@@ -170,7 +185,20 @@ const NOISE = [
  {w:"kva kva",l:"Russian",a:"Frog",f:["Duck","Crow","Goose"],o:"Ribbit, in Russian: ква-ква."},
  {w:"hav hav",l:"Turkish",a:"Dog",f:["Horse","Cat","Donkey"],o:"Woof woof, in Turkish."},
  {w:"chicchirichì",l:"Italian",a:"Rooster",f:["Chick","Cricket","Sparrow"],o:"Cock-a-doodle-doo, in Italian."},
- {w:"yaong",l:"Korean",a:"Cat",f:["Dog","Baby","Goat"],o:"Miaow, in Korean: 야옹."}
+ {w:"yaong",l:"Korean",a:"Cat",f:["Dog","Baby","Goat"],o:"Miaow, in Korean: 야옹."},
+ // ---- New from 15 Dec 2026 ----
+ {"w": "hi-han", "l": "French", "a": "Donkey", "f": ["Horse", "Goat", "Owl"], "o": "English donkeys say hee-haw; French ones put the h at the front of both halves."},
+ {"w": "bau bau", "l": "Italian", "a": "Dog", "f": ["Cat", "Sheep", "Cow"], "o": "Italian dogs say bau, much like German wau."},
+ {"w": "nyā nyā", "l": "Japanese", "a": "Cat", "f": ["Dog", "Mouse", "Duck"], "o": "Written ニャーニャー. A small, cute meow is <i>nyan</i>."},
+ {"w": "khryu khryu", "l": "Russian", "a": "Pig", "f": ["Frog", "Horse", "Duck"], "o": "Written хрю-хрю."},
+ {"w": "kukeleku", "l": "Dutch", "a": "Rooster", "f": ["Duck", "Bird", "Chick"], "o": "Dutch cockerels sound a lot like English cock-a-doodle-doo, just quicker."},
+ {"w": "mō mō", "l": "Japanese", "a": "Cow", "f": ["Sheep", "Pig", "Horse"], "o": "Written モーモー. Cows sound much the same everywhere."},
+ {"w": "kwa kwa", "l": "Polish", "a": "Duck", "f": ["Frog", "Chick", "Bird"], "o": "Polish ducks say kwa kwa; Polish frogs say re re."},
+ {"w": "kā kā", "l": "Japanese", "a": "Bird", "f": ["Duck", "Cat", "Frog"], "o": "Written カーカー: a crow's caw."},
+ {"w": "kukuruyuk", "l": "Indonesian", "a": "Rooster", "f": ["Duck", "Cat", "Cow"], "o": "Indonesian cockerels crow at sunrise like everyone else's."},
+ {"w": "miāo miāo", "l": "Mandarin Chinese", "a": "Cat", "f": ["Dog", "Mouse", "Bird"], "o": "Written 喵喵. The word for cat itself, <i>māo</i>, sounds like a meow too."},
+ {"w": "voff voff", "l": "Swedish", "a": "Dog", "f": ["Pig", "Frog", "Duck"], "o": "Swedish dogs say voff; Swedish pigs say nöff."},
+ {"w": "bhow bhow", "l": "Hindi", "a": "Dog", "f": ["Cow", "Cat", "Horse"], "o": "Written भौं-भौं."}
 ];
 
 // English abroad · English-looking words with a meaning of their own
@@ -203,7 +231,20 @@ const ABROAD = [
  {w:"lo smart working",l:"Italian",a:"Working from home",f:["Working very hard","Office dress code","Wearing a smart suit"],o:"It took off in Italy in 2020."},
  {w:"un crack",l:"Spanish",a:"An ace, a star player",f:["A broken bone","A joke","A small mistake"],o:"Usually said of brilliant footballers."},
  {w:"baikingu",l:"Japanese",a:"An all-you-can-eat buffet",f:["Cycling","Baking","A Viking ship"],o:"From ‘Viking’, after a Swedish-style smorgasbord restaurant in a Tokyo hotel in the 1950s."},
- {w:"haendeupon",l:"Korean",a:"A mobile phone",f:["A telephone box","A handbag","A remote control"],o:"From ‘hand phone’: 핸드폰."}
+ {w:"haendeupon",l:"Korean",a:"A mobile phone",f:["A telephone box","A handbag","A remote control"],o:"From ‘hand phone’: 핸드폰."},
+ // ---- New from 15 Dec 2026 ----
+ {"w": "Dressman", "l": "German", "a": "A male model", "f": ["A tailor", "A butler", "A smart dresser"], "o": "English speakers would just say model."},
+ {"w": "Showmaster", "l": "German", "a": "A TV presenter", "f": ["A circus ringmaster", "A magician", "A theatre director"], "o": "The host of a big TV entertainment show."},
+ {"w": "un talkie-walkie", "l": "French", "a": "A walkie-talkie", "f": ["A chatty person", "A pedometer", "A baby monitor"], "o": "The French turned it round."},
+ {"w": "le baby-foot", "l": "French", "a": "Table football", "f": ["A baby's shoe", "Children's football", "A tiny footprint"], "o": "English speakers say table football, or foosball."},
+ {"w": "un rugbyman", "l": "French", "a": "A rugby player", "f": ["A rugby fan", "A rugby referee", "A rugby ball"], "o": "The French also have <i>un tennisman</i> for a tennis player."},
+ {"w": "il beauty case", "l": "Italian", "a": "A make-up bag or vanity case", "f": ["A beauty salon", "A pretty suitcase", "A beauty contest"], "o": "In English it would be a vanity case or wash bag."},
+ {"w": "kanningu", "l": "Japanese", "a": "Cheating in an exam", "f": ["Canning food", "Being clever", "Hiding something"], "o": "From English <i>cunning</i>."},
+ {"w": "sābisu", "l": "Japanese", "a": "Free of charge, on the house", "f": ["Waiter", "Tip", "Good manners"], "o": "From <i>service</i>. A shop might throw in something extra as <i>sābisu</i>."},
+ {"w": "pēpā doraibā", "l": "Japanese", "a": "Someone who has a driving licence but never drives", "f": ["A taxi driver", "A delivery driver", "A learner driver"], "o": "A <i>paper driver</i>: a driver only on paper."},
+ {"w": "skinship", "l": "Korean", "a": "Physical affection, like hugs and holding hands", "f": ["Skin care", "A tattoo", "A close friendship"], "o": "Used in Korean and Japanese, from <i>skin</i> + <i>-ship</i>."},
+ {"w": "eye shopping", "l": "Korean", "a": "Window shopping", "f": ["Buying glasses", "Online shopping", "Shopping for make-up"], "o": "Looking but not buying."},
+ {"w": "o shopping", "l": "Portuguese (Brazil)", "a": "A shopping centre", "f": ["Shopping", "A shopping bag", "A shopaholic"], "o": "In Brazil you go to <i>o shopping</i>, the mall."}
 ];
 
 // Real or Babel? · r = three real words [word, language, meaning], k = the one we made up
@@ -306,5 +347,20 @@ const MENU = [
  {w:"teriyaki",l:"Japanese",a:"Glossy grill",f:["Sweet sauce","Soy chicken","Fire roast"],o:"<i>Teri</i> is the shine of the glaze and <i>yaki</i> is grilling."},
  {w:"smörgåsbord",l:"Swedish",a:"Sandwich table",f:["Butter feast","Cold buffet","Swedish table"],o:"English uses it for any big spread of choices."},
  {w:"Apfelstrudel",l:"German",a:"Apple whirlpool",f:["Apple pie","Apple roll","Apple layers"],o:"The rolled pastry swirls like a whirlpool."},
- {w:"risotto",l:"Italian",a:"Little rice",f:["Rice stew","Creamy rice","Cooked rice"],o:"From <i>riso</i>, ‘rice’."}
+ {w:"risotto",l:"Italian",a:"Little rice",f:["Rice stew","Creamy rice","Cooked rice"],o:"From <i>riso</i>, ‘rice’."},
+ // ---- New from 15 Dec 2026 ----
+ {"w": "cappuccino", "l": "Italian", "a": "Little Capuchin", "f": ["Little cup", "Little cap", "Little coffee"], "o": "The colour of the coffee and milk was likened to the brown habits of Capuchin friars."},
+ {"w": "focaccia", "l": "Italian", "a": "Hearth bread", "f": ["Flat cake", "Oily bread", "Fold-over bread"], "o": "From Latin <i>focus</i>, the hearth, where it was baked."},
+ {"w": "carpaccio", "l": "Italian", "a": "Named after a painter", "f": ["Raw and thin", "Carp's meat", "Little slices"], "o": "Created in Venice in 1950 and named after the Renaissance painter Vittore Carpaccio, famous for his reds."},
+ {"w": "gnocchi", "l": "Italian", "a": "Lumps", "f": ["Little knees", "Potato balls", "Little dumplings"], "o": "Soft dumplings, usually made with potato."},
+ {"w": "penne", "l": "Italian", "a": "Quills", "f": ["Tubes", "Little pipes", "Pencils"], "o": "Cut at an angle like an old quill pen."},
+ {"w": "ciabatta", "l": "Italian", "a": "Slipper", "f": ["Flat bread", "Holey loaf", "Little shoe"], "o": "Shaped a bit like one. Created in 1982 by a baker near Venice as Italy's answer to the baguette."},
+ {"w": "burrito", "l": "Spanish", "a": "Little donkey", "f": ["Little roll", "Little parcel", "Little burro bean"], "o": "Nobody is quite sure why. Perhaps because it carries so much."},
+ {"w": "quesadilla", "l": "Spanish", "a": "Little cheese thing", "f": ["Small tortilla", "Folded pancake", "Cheese sandwich"], "o": "From <i>queso</i>, cheese."},
+ {"w": "piña colada", "l": "Spanish", "a": "Strained pineapple", "f": ["Cold pineapple", "Pineapple party", "Pineapple with coconut"], "o": "A cocktail of rum, coconut and pineapple from Puerto Rico."},
+ {"w": "croissant", "l": "French", "a": "Crescent", "f": ["Crispy", "Buttery", "Crossed"], "o": "Named after its curved shape, like a crescent moon."},
+ {"w": "baguette", "l": "French", "a": "Little stick", "f": ["Little bag", "Long loaf", "Little bake"], "o": "<i>Baguette</i> also means a wand or a chopstick."},
+ {"w": "bouillabaisse", "l": "French", "a": "Boil, then lower the heat", "f": ["Fish soup", "Bowl of the sea", "Bubbling base"], "o": "A fish stew from Marseille, named after how it's cooked."},
+ {"w": "Schnitzel", "l": "German", "a": "Little cut", "f": ["Fried meat", "Crumbs", "Little flat thing"], "o": "A thin cutlet in breadcrumbs, from <i>schnitzen</i>, to carve."},
+ {"w": "edamame", "l": "Japanese", "a": "Beans on a branch", "f": ["Green beans", "Salty beans", "Little peas"], "o": "Young soya beans, traditionally sold still on the stalk."}
 ];
