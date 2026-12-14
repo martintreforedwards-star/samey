@@ -121,7 +121,7 @@ const WD=EPOCH%7, WEEKS=DAYS.length/7;
 // Days before 23 Nov 2026 (launch weekend) keep Week 1. From then on, WEEKS_ORDER says which data week plays:
 // the new Weeks 2, 3 and 4 first, then Week 1. Add new weeks to WEEKS_ORDER.
 const WN=Math.floor(EPOCH/7), WS=2969; // WS = week of 23 Nov 2026
-const WEEKS_ORDER=[1,2,3,0];
+const WEEKS_ORDER=[1,2,3,0,4]; // Week 5 added 14 Dec 2026, first plays 21 Dec
 const WK=WN<WS?0:WEEKS_ORDER[(WN-WS)%WEEKS_ORDER.length];
 const BASE=DAYS[WK*7+WD];
 // From the second time through, each round slides along at its own pace (round r moves r/R places per pass, never more than one),

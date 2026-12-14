@@ -207,5 +207,55 @@ const DAYS = [
     p: {t: "hostelrye", h: "The pilgrims meet at the Tabard, a “hostelrye” in Southwark", c: "An inn", o: ["A hospital", "A stable", "A chapel"], n: "Hostel, hotel and hospital are all relatives, from Latin <i>hospes</i>, a guest."},
     m: [["The lunatic, the lover and the poet", "A Midsummer Night's Dream"], ["Pride, pomp and circumstance of glorious war", "Othello"], ["The wheel is come full circle", "King Lear"], ["Neither rhyme nor reason", "As You Like It"]],
     q: {ask: "Earliest to latest written", i: [["Richard III", "c. 1593"], ["Romeo and Juliet", "c. 1595"], ["Hamlet", "c. 1600"], ["The Tempest", "c. 1611"]], n: "The Tempest is often read as Shakespeare's farewell to the stage: Prospero gives up his magic."}
+  },
+  /* ---------- Week 5 (first plays 21 Dec 2026) ---------- */
+  /* Mon */ {
+    s: {t: "Infinite riches in a little room", c: "Christopher Marlowe", o: ["William Shakespeare", "Ben Jonson", "Thomas Kyd"], n: "Barabas gloats over his jewels in Marlowe's The Jew of Malta (about 1590)."},
+    x: {f: "lines exactly as Shakespeare wrote them", w: ["I must be cruel only to be kind", "What a piece of work is a man!", "Though this be madness, yet there is method in 't"], odd: "A rose by any other name would smell as sweet", n: "Juliet says “That which we call a rose / By any other name would smell as sweet.”"},
+    p: {t: "lemman", h: "Found across The Canterbury Tales", c: "A sweetheart or lover", o: ["A lemon", "A servant", "A neighbour"], n: "From Old English <i>lēof</i>, dear, and <i>mann</i>, person. It could mean a man or a woman."},
+    m: [["Off with his head!", "Richard III"], ["Put out the light, and then put out the light", "Othello"], ["Yond Cassius has a lean and hungry look", "Julius Caesar"], ["Sweets to the sweet", "Hamlet"]],
+    q: {ask: "Earliest to latest written", i: [["The Taming of the Shrew", "c. 1591"], ["Henry IV Part 1", "c. 1597"], ["King Lear", "c. 1606"], ["Cymbeline", "c. 1610"]], n: "These are scholars' best guesses: hardly any of the plays were dated at the time."}
+  },
+  /* Tue */ {
+    s: {t: "Still to be neat, still to be drest", c: "Ben Jonson", o: ["Robert Herrick", "John Donne", "Thomas Campion"], n: "A song from Jonson's comedy Epicoene (1609)."},
+    x: {f: "lines exactly as Shakespeare wrote them", w: ["Sweet are the uses of adversity", "Can one desire too much of a good thing?", "True is it that we have seen better days"], odd: "To err is human, to forgive divine", n: "That's Alexander Pope, in An Essay on Criticism (1711). The other three are all from As You Like It."},
+    p: {t: "wood", h: "Used by Chaucer of people in a rage", c: "Mad, out of one's mind", o: ["Stiff, wooden", "Wild, living in the forest", "Stubborn"], n: "From Old English <i>wōd</i>. It has nothing to do with the wood of trees, and it lived on in dialect for centuries."},
+    m: [["I'll put a girdle round about the earth / In forty minutes", "A Midsummer Night's Dream"], ["Sigh no more, ladies, sigh no more", "Much Ado About Nothing"], ["My salad days, / When I was green in judgment", "Antony and Cleopatra"], ["Who steals my purse steals trash", "Othello"]],
+    q: {ask: "Earliest to latest born", i: [["Thomas Wyatt", "c. 1503"], ["Philip Sidney", "1554"], ["Robert Herrick", "1591"], ["Andrew Marvell", "1621"]], n: "Wyatt helped bring the sonnet into English in Henry VIII's reign."}
+  },
+  /* Wed */ {
+    s: {t: "Had we but world enough and time", c: "Andrew Marvell", o: ["John Donne", "Robert Herrick", "Richard Lovelace"], n: "The opening of To His Coy Mistress, published in 1681, after Marvell's death."},
+    x: {f: "lines exactly as Shakespeare wrote them", w: ["When shall we three meet again", "As flies to wanton boys are we to the gods", "Give every man thy ear, but few thy voice"], odd: "Ignorance is bliss", n: "Thomas Gray wrote “where ignorance is bliss, / 'Tis folly to be wise” in 1742."},
+    p: {t: "shrewe", h: "Used by Chaucer of wicked people, men as well as women", c: "A wicked or spiteful person", o: ["A small mouse", "A clever trickster", "A gossip"], n: "From the little animal, once thought to be venomous. Only later did shrew narrow to a nagging woman."},
+    m: [["Age cannot wither her, nor custom stale / Her infinite variety", "Antony and Cleopatra"], ["In my mind's eye, Horatio", "Hamlet"], ["'Tis neither here nor there", "Othello"], ["I know a bank where the wild thyme blows", "A Midsummer Night's Dream"]],
+    q: {ask: "Earliest to latest died", i: [["Philip Sidney", "1586"], ["Christopher Marlowe", "1593"], ["Edmund Spenser", "1599"], ["William Shakespeare", "1616"]], n: "Sidney died of a wound from the battle of Zutphen, in the Netherlands."}
+  },
+  /* Thu */ {
+    s: {t: "Stone walls do not a prison make, / Nor iron bars a cage", c: "Richard Lovelace", o: ["John Milton", "George Herbert", "Ben Jonson"], n: "From To Althea, from Prison (1642), written while Lovelace was locked up in London."},
+    x: {f: "lines exactly as Shakespeare wrote them", w: ["The evil that men do lives after them", "Thus with a kiss I die", "When sorrows come, they come not single spies"], odd: "The pen is mightier than the sword", n: "Edward Bulwer-Lytton, in his play Richelieu (1839)."},
+    p: {t: "fredom", h: "From the General Prologue, of the Knight: “Trouthe and honour, fredom and curteisie”", c: "Generosity, nobility of spirit", o: ["Liberty from prison", "Spare time", "Plain speaking"], n: "For Chaucer, fredom was the open-handed generosity of a true gentleman."},
+    m: [["Bell, book, and candle shall not drive me back", "King John"], ["Why, then the world's mine oyster", "The Merry Wives of Windsor"], ["Sweet are the uses of adversity", "As You Like It"], ["As flies to wanton boys are we to the gods", "King Lear"]],
+    q: {ask: "Earliest to latest written", i: [["Tamburlaine", "c. 1587"], ["The Jew of Malta", "c. 1590"], ["Volpone", "1605"], ["The Duchess of Malfi", "c. 1613"]], n: "Marlowe's mighty lines in Tamburlaine showed everyone what blank verse could do on stage."}
+  },
+  /* Fri */ {
+    s: {t: "Never send to know for whom the bell tolls; it tolls for thee", c: "John Donne", o: ["George Herbert", "Thomas Browne", "Lancelot Andrewes"], n: "From Donne's Devotions upon Emergent Occasions (1624), written when he was gravely ill. The same passage says “No man is an island”."},
+    x: {f: "lines exactly as Shakespeare wrote them", w: ["Who steals my purse steals trash", "Put out the light, and then put out the light", "'Tis neither here nor there"], odd: "Hope springs eternal in the human breast", n: "Alexander Pope, An Essay on Man (1734). The other three are all from Othello."},
+    p: {t: "yeman", h: "From the General Prologue, of the Knight: “A Yeman hadde he and servantz namo”", c: "A servant or attendant", o: ["A small farmer", "A night watchman", "A ploughman"], n: "The Knight's Yeoman is a forester and archer. Yeoman only came to mean a farmer who owned his land later."},
+    m: [["Infinite riches in a little room", "The Jew of Malta"], ["Make me immortal with a kiss", "Doctor Faustus"], ["I am Duchess of Malfi still", "The Duchess of Malfi"], ["Still to be neat, still to be drest", "Epicoene"]],
+    q: {ask: "Earliest to latest written", i: [["Richard II", "c. 1595"], ["Henry IV Part 1", "c. 1597"], ["Henry V", "1599"], ["Henry VIII", "1613"]], n: "A cannon fired during Henry VIII in 1613 set the Globe's thatch alight and burned the theatre down."}
+  },
+  /* Sat */ {
+    s: {t: "Nowher so bisy a man as he ther nas, / And yet he semed bisier than he was", c: "Geoffrey Chaucer", o: ["John Gower", "William Langland", "John Lydgate"], n: "The Sergeant of the Law in the General Prologue: always busy, or at least looking it."},
+    x: {f: "lines by Chaucer", w: ["And Frenssh she spak ful faire and fetisly", "Housbondes at chirche dore she hadde fyve", "If gold ruste, what shal iren do?"], odd: "Westron wynde, when wilt thou blow", n: "An anonymous song from around 1500, not Chaucer."},
+    p: {t: "carpe", h: "From the General Prologue, of the Wife of Bath: “In felaweship wel koude she laughe and carpe”", c: "To chat, talk", o: ["To complain", "To fish", "To sing"], n: "From Old Norse <i>karpa</i>, to boast. Later it slid to mean finding fault, as in carping."},
+    m: [["housbonde", "husband"], ["chirche", "church"], ["iren", "iron"], ["heed", "head"]],
+    q: {ask: "Earliest to latest born", i: [["William Langland", "c. 1330"], ["Geoffrey Chaucer", "c. 1343"], ["Thomas Hoccleve", "c. 1367"], ["John Lydgate", "c. 1370"]], n: "Hoccleve and Lydgate both looked up to Chaucer as their master."}
+  },
+  /* Sun */ {
+    s: {t: "They flee from me that sometime did me seek", c: "Thomas Wyatt", o: ["Henry Howard, Earl of Surrey", "Philip Sidney", "Walter Raleigh"], n: "Wyatt was a courtier and diplomat under Henry VIII, and one of the first to write sonnets in English."},
+    x: {f: "lines exactly as Shakespeare wrote them", w: ["Why, then the world's mine oyster", "Bell, book, and candle shall not drive me back", "Sweets to the sweet"], odd: "To the manor born", n: "Hamlet says he's “to the manner born”: used to the custom since birth."},
+    p: {t: "sikerly", h: "From the General Prologue, of the Prioress: “And sikerly she was of greet desport”", c: "Certainly, truly", o: ["Sickly", "Secretly", "Seriously"], n: "From <i>siker</i>, sure, a cousin of secure."},
+    m: [["Stone walls do not a prison make", "To Althea, from Prison"], ["Had we but world enough and time", "To His Coy Mistress"], ["Love bade me welcome", "Love (III)"], ["Whenas in silks my Julia goes", "Upon Julia's Clothes"]],
+    q: {ask: "Earliest to latest published", i: [["Venus and Adonis", "1593"], ["Shakespeare's Sonnets", "1609"], ["Shakespeare's First Folio", "1623"], ["Paradise Lost", "1667"]], n: "Venus and Adonis, a long poem, was the first work printed with Shakespeare's name."}
   }
 ];
