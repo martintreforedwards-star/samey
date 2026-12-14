@@ -63,7 +63,14 @@ const SILENT=[
   {w:'viscount',s:2,o:'From Old French <i>visconte</i>, where the s had already gone quiet: VY-count.'},
   {w:'mnemonic',s:0,o:'From Greek <i>mnēmonikos</i>, to do with memory. English can\'t start a word with mn, so the m goes quiet.'},
   {w:'pseudonym',s:0,o:'Greek <i>pseudo-</i>, false. English drops the p at the start, as in psychology.'},
-  {w:'soften',s:3,o:'The t is heard in soft, but drops out before -en, as in fasten and listen.'}
+  {w:'soften',s:3,o:'The t is heard in soft, but drops out before -en, as in fasten and listen.'},
+  // ---- Added 14 Dec 2026 ----
+  {"w": "castle", "s": 3, "o": "The t went quiet after s, as in whistle, listen and fasten."},
+  {"w": "subtle", "s": 2, "o": "Old French <i>soutil</i> had no b. Scholars added it to match Latin <i>subtilis</i>."},
+  {"w": "aisle", "s": 2, "o": "It was <i>ele</i>, then <i>ile</i>. The s crept in through confusion with <i>isle</i>."},
+  {"w": "Wednesday", "s": 2, "o": "Woden's day. The d has been fading from speech for centuries."},
+  {"w": "half", "s": 2, "o": "The l stopped being said in the 1400s and 1500s, as in calf and walk."},
+  {"w": "guard", "s": 1, "o": "The u is there to keep the g hard, as in guess and guitar."}
 ];
 
 // Say the place. a = how locals say it, f = three wrong versions. Capitals mark the stressed syllable.
@@ -124,7 +131,16 @@ const PLACE=[
   {p:'Alcester',c:'Warwickshire',a:'AWL-ster',f:['AL-ses-ter','AL-chester','AL-ster'],o:'Another -cester that shrinks to -ster, like Leicester and Bicester.'},
   {p:'Haworth',c:'West Yorkshire',a:'HOW-uth',f:['HAY-worth','HAW-worth','HAR-worth'],o:'The Brontës\' village. The first syllable rhymes with how.'},
   {p:'Deptford',c:'London',a:'DET-fud',f:['DEPT-ford','DEP-ford','DEFT-ford'],o:'The p is lost in everyday speech: DET-fud.'},
-  {p:'Streatham',c:'London',a:'STRET-um',f:['STREET-ham','STREET-um','STRAY-tham'],o:'Streat- says stret, and -ham shrinks to -um, as in Clapham and Fulham.'}
+  {p:'Streatham',c:'London',a:'STRET-um',f:['STREET-ham','STREET-um','STRAY-tham'],o:'Streat- says stret, and -ham shrinks to -um, as in Clapham and Fulham.'},
+  // ---- Added 14 Dec 2026 ----
+  {"p": "Worcester", "c": "Worcestershire", "a": "WUSS-ter", "f": ["WOR-ses-ter", "WOR-ster", "WUSS-es-ter"], "o": "The middle syllable vanished long ago, as in Gloucester and Leicester."},
+  {"p": "Marlborough", "c": "Wiltshire", "a": "MAWL-bruh", "f": ["MARL-bur-oh", "MARL-burra", "MALL-bur-oh"], "o": "The r goes quiet and -borough shrinks to -bruh."},
+  {"p": "Wednesbury", "c": "West Midlands", "a": "WENZ-bree", "f": ["WEDNZ-berry", "WEDDENS-bury", "WENZ-berry"], "o": "Like Wednesday, the d drops out. Both are named after Woden."},
+  {"p": "Reading", "c": "Berkshire", "a": "RED-ing", "f": ["REED-ing", "RAY-ding", "RED-ding-ton"], "o": "Nothing to do with books: it's named after the Readingas, Reada's people."},
+  {"p": "Grosvenor Square", "c": "London", "a": "GROVE-ner", "f": ["GROSS-ven-or", "GROS-ven-er", "GROVE-nor-ee"], "o": "The s is silent. The name is Norman French: gros veneur, chief huntsman."},
+  {"p": "Kirkby", "c": "Merseyside", "a": "KUR-bee", "f": ["KIRK-bee", "KIRK-by", "KER-ib-ee"], "o": "The middle k is swallowed. Kirkby-in-Ashfield, in Nottinghamshire, also says KUR-bee."},
+  {"p": "Torquay", "c": "Devon", "a": "tor-KEE", "f": ["TOR-kway", "tor-KAY", "TOR-kee"], "o": "Quay is said key, so Torquay is tor-key."},
+  {"p": "Lympne", "c": "Kent", "a": "LIM", "f": ["LIMP-nee", "LIMP-un", "LIM-nee"], "o": "Just one syllable. The Romans called it Portus Lemanis."}
 ];
 
 // Stress test. s = sentence with the word in [brackets], a = the right stress, f = the other. Capitals = stressed.
@@ -179,7 +195,16 @@ const STRESS=[
   {s:'Experts [attribute] the painting to Turner.',a:'atTRIBute',f:'ATtribute',o:'A verb. Kindness is a fine ATtribute.'},
   {s:'Pigeons [frequent] the station roof.',a:'freQUENT',f:'FREquent',o:'A verb: to visit often. Trains are FREquent.'},
   {s:'She paints in an [abstract] style.',a:'ABstract',f:'abSTRACT',o:'An adjective, stressed at the front. To abSTRACT is to take something out.'},
-  {s:'He plans to [contest] the result.',a:'conTEST',f:'CONtest',o:'A verb: to challenge. A CONtest is a competition.'}
+  {s:'He plans to [contest] the result.',a:'conTEST',f:'CONtest',o:'A verb: to challenge. A CONtest is a competition.'},
+  // ---- Added 14 Dec 2026 ----
+  {"s": "They'll [refund] the full price.", "a": "reFUND", "f": "REfund", "o": "A verb, so the stress moves to the end. You get a REfund."},
+  {"s": "Members get a ten per cent [discount].", "a": "DIScount", "f": "disCOUNT", "o": "A noun. To disCOUNT an idea is to dismiss it."},
+  {"s": "The farmer drove the [combine] into the field.", "a": "COMbine", "f": "comBINE", "o": "A COMbine harvester. To comBINE is to mix."},
+  {"s": "Spread some strawberry [conserve] on your scone.", "a": "CONserve", "f": "conSERVE", "o": "A noun: a jam. To conSERVE is to save."},
+  {"s": "His daring [exploits] made the papers.", "a": "EXploits", "f": "exPLOITS", "o": "A noun: bold deeds. To exPLOIT is to make use of."},
+  {"s": "The comet's [impact] made a huge crater.", "a": "IMpact", "f": "imPACT", "o": "A noun. As a verb, imPACT is often heard, though many say IMpact for both."},
+  {"s": "Grandad loves to [recount] his old stories.", "a": "reCOUNT", "f": "REcount", "o": "To tell. A REcount is counting the votes again."},
+  {"s": "She ran the last leg of the [relay].", "a": "RElay", "f": "reLAY", "o": "A noun. To reLAY a message is to pass it on."}
 ];
 
 // Odd sound out. w[0] is the odd one; the other three share a sound. [Brackets] mark the letters to listen to.
@@ -237,7 +262,16 @@ const ODD=[
   {t:'y',w:['g[y]m','m[y]','b[y]','fl[y]'],o:'My, by and fly say <i>eye</i>. Gym has a short <i>i</i>, as in myth and hymn.'},
   {t:'ei',w:['h[ei]ght','w[ei]ght','[ei]ght','fr[ei]ght'],o:'Weight, eight and freight say <i>ay</i>. Height says <i>eye</i>.'},
   {t:'c',w:['musi[c]ian','[c]ar','[c]old','[c]up'],o:'Car, cold and cup have a hard <i>k</i>. In musician the c says <i>sh</i>, as in magician and optician.'},
-  {t:'t',w:['ac[t]ion','[t]op','[t]en','[t]ime'],o:'Top, ten and time have a plain <i>t</i>. In action, -tion says <i>shun</i>.'}
+  {t:'t',w:['ac[t]ion','[t]op','[t]en','[t]ime'],o:'Top, ten and time have a plain <i>t</i>. In action, -tion says <i>shun</i>.'},
+  // ---- Added 14 Dec 2026 ----
+  {"t": "ea", "w": ["br[ea]k", "b[ea]n", "t[ea]", "s[ea]"], "o": "Break says <i>ay</i>, like steak and great. The others say <i>ee</i>."},
+  {"t": "ch", "w": ["[ch]emist", "[ch]in", "[ch]at", "[ch]ew"], "o": "Chemist has the Greek <i>k</i> sound, from alchemy. The others have the English <i>ch</i>."},
+  {"t": "g", "w": ["[g]enius", "[g]ap", "[g]ood", "[g]old"], "o": "Before e, g often softens to <i>j</i>."},
+  {"t": "th", "w": ["[th]yme", "[th]in", "[th]ick", "[th]orn"], "o": "Thyme is said <i>time</i>. The h came from the Greek spelling."},
+  {"t": "i", "w": ["mach[i]ne", "f[i]t", "s[i]t", "b[i]t"], "o": "Machine kept the French <i>ee</i>."},
+  {"t": "o", "w": ["s[o]n", "c[o]t", "h[o]p", "l[o]t"], "o": "Son rhymes with sun. Medieval scribes wrote o for u next to letters like n and m, to make the writing easier to read."},
+  {"t": "ai", "w": ["s[ai]d", "p[ai]d", "l[ai]d", "m[ai]d"], "o": "Said is the odd one out: it rhymes with bed."},
+  {"t": "e", "w": ["pr[e]tty", "p[e]t", "b[e]d", "t[e]n"], "o": "Pretty is said <i>pritty</i>. The spelling kept an older vowel."}
 ];
 
 // Spot the stop: tap every t that a London accent swaps for a glottal stop.
@@ -293,7 +327,16 @@ const STOP=[
   {p:'Fi##ed shee#',o:'Fitted\'s tt comes before an unstressed -ed. Sheet ends in t.'},
   {p:'Sor# i# ou#',o:'In a London accent the r in sort isn\'t said, so its t comes straight after a vowel at the end of the word. It and out go too.'},
   {p:'A fla# ba##ery',o:'Flat ends in t. In battery the tt comes after the stressed BAT, before an unstressed syllable.'},
-  {p:'Take a sea#',o:'Take starts with t, so it stays. Seat ends in t, so it goes.'}
+  {p:'Take a sea#',o:'Take starts with t, so it stays. Seat ends in t, so it goes.'},
+  // ---- Added 14 Dec 2026 ----
+  {"p": "A grea# nigh# ou#", "o": "Great, night and out all end in t, so all three can go."},
+  {"p": "Pu# a ha# on", "o": "Put and hat end in t. On has no t at all."},
+  {"p": "Hur# my foo#", "o": "In a London accent the r in hurt isn't said, so its t comes straight after a vowel. Foot goes too."},
+  {"p": "I# fel# cold ou#side", "o": "It, felt and out end in t. Outside's t comes before s, so it goes too."},
+  {"p": "Sco#land a# nigh#", "o": "In Scotland, the t comes before l, a common spot for a glottal stop. At and night end in t."},
+  {"p": "A gree#ing for Ka#e", "o": "In greeting, the t sits between vowels in an unstressed syllable. Kate ends in a t sound."},
+  {"p": "Bu# no# ye#", "o": "Three words, three t's at the ends: all can go."},
+  {"p": "Too la#e for tea", "o": "Too and tea start with t, so they keep it. Late ends in a t sound, so it goes."}
 ];
 
 // Sunday special: Sound it out. i = the word in phonetic script (IPA, British), a = the word, f = three decoys.
@@ -339,7 +382,16 @@ const SENSE=[
   {t:'cr-',m:'cracking and crunching',w:['[cr]own','[cr]ack','[cr]unch','[cr]ackle'],o:'Crack, crunch, crackle, crash, creak: cr- is the sound of something breaking. Crown is from Latin <i>corona</i>, a garland.'},
   {t:'-ounce',m:'a sudden springy movement',w:['[ounce]','b[ounce]','p[ounce]','fl[ounce]'],o:'Bounce, pounce and flounce all spring into action. Ounce, from Latin <i>uncia</i>, a twelfth, just sits on the scales.'},
   {t:'-ing',m:'ringing',w:['k[ing]','r[ing]','d[ing]','p[ing]'],o:'Ring, ding, ping, ting, zing: -ing rings on. King (Old English <i>cyning</i>) is no bell.'},
-  {t:'scr-',m:'scraping',w:['[scr]een','[scr]ape','[scr]atch','[scr]ub'],o:'Scrape, scratch, scrub, scrawl, scrabble: scr- drags across a surface. Screen came from Old French <i>escren</i>, a protective panel.'}
+  {t:'scr-',m:'scraping',w:['[scr]een','[scr]ape','[scr]atch','[scr]ub'],o:'Scrape, scratch, scrub, scrawl, scrabble: scr- drags across a surface. Screen came from Old French <i>escren</i>, a protective panel.'},
+  // ---- Added 14 Dec 2026 ----
+  {"t": "sm-", "m": "smearing and smoothing", "w": ["[sm]all", "[sm]ear", "[sm]udge", "[sm]ooth"], "o": "Smear, smudge, smooth, smother: sm- spreads things around. Small just shares the start."},
+  {"t": "-ush", "m": "rushing water", "w": ["b[ush]", "g[ush]", "fl[ush]", "sl[ush]"], "o": "Gush, flush, slush and rush all pour. A bush stays put."},
+  {"t": "-irl", "m": "spinning", "w": ["g[irl]", "sw[irl]", "tw[irl]", "wh[irl]"], "o": "Swirl, twirl and whirl all go round. Girl's origin is a mystery, but it's not about spinning."},
+  {"t": "sk-", "m": "skimming fast over a surface", "w": ["[sk]ull", "[sk]ate", "[sk]im", "[sk]id"], "o": "Skate, ski, skim, skid and skitter all glide. Skull just shares the sound."},
+  {"t": "-ap", "m": "a sharp hit", "w": ["m[ap]", "sl[ap]", "cl[ap]", "r[ap]"], "o": "Slap, clap, rap and tap all smack. A map, from Latin <i>mappa</i>, a cloth, does nothing of the kind."},
+  {"t": "tr-", "m": "heavy walking", "w": ["[tr]ee", "[tr]udge", "[tr]ample", "[tr]amp"], "o": "Trudge, trample, tramp and tread all stomp. Tree is Old English <i>trēow</i>."},
+  {"t": "pl-", "m": "dropping, often into water", "w": ["[pl]an", "[pl]op", "[pl]onk", "[pl]ummet"], "o": "Plop, plonk, plunk and plummet all drop. Plan came from French, meaning a flat surface."},
+  {"t": "wh-", "m": "rushing air", "w": ["[wh]ite", "[wh]oosh", "[wh]izz", "[wh]irr"], "o": "Whoosh, whizz, whirr and whistle rush past. White is Old English <i>hwīt</i>."}
 ];
 
 // Wednesday special: Sound pictures (ideophones). Words from other languages that paint a picture in sound.
