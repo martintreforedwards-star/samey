@@ -301,17 +301,88 @@ const THEMES = {
       {big: "lallies", q: "What does it mean?", c: "legs", x: ["arms", "nails", "shoes"], n: "<i>Lallies</i>, legs. Julian and Sandy were always admiring someone's lallies on <i>Round the Horne</i>."},
       {big: "fantabulosa", q: "What does it mean?", c: "wonderful", x: ["false", "tired", "enormous"], n: "<i>Fantabulosa</i>: fantastic and fabulous rolled into one. So: “Her face is all make-up but her eyes and legs are wonderful.”"}
     ]
+  },
+  tongue5: {
+    name: "Which tongue?", sub: "Goodbye across the isles. Which language is this?",
+    qs: [
+      {big: "Hwyl fawr", q: "Which language?", c: "Welsh", x: ["Cornish", "Manx", "Scottish Gaelic"], n: "Welsh for goodbye. <i>Hwyl</i> means fun or good spirits, and <i>fawr</i> is a form of <i>mawr</i>, big."},
+      {big: "Mar sin leat", q: "Which language?", c: "Scottish Gaelic", x: ["Irish", "Manx", "Welsh"], n: "Scottish Gaelic, literally “like that with you”."},
+      {big: "Slán", q: "Which language?", c: "Irish", x: ["Scottish Gaelic", "Cornish", "Welsh"], n: "Irish for goodbye, from <i>slán</i>, safe and well. <i>Slán abhaile</i> means “safe home”."},
+      {big: "Duw genes", q: "Which language?", c: "Cornish", x: ["Welsh", "Manx", "Scots"], n: "Cornish, “God with you”. English goodbye grew the same way, from “God be with ye”."},
+      {big: "Slane lhiat", q: "Which language?", c: "Manx", x: ["Irish", "Scottish Gaelic", "Cornish"], n: "Manx, a cousin of Irish <i>slán</i>. Manx spelling follows English habits, so it looks less like Irish than it sounds."}
+    ]
+  },
+  cousin5: {
+    name: "Cousin words", sub: "One word across the Celtic languages. Which is the missing one?",
+    qs: [
+      {q: "<b>milk</b>: Welsh <i>llaeth</i> · Cornish <i>leth</i> · Gaelic <i>bainne</i> · Irish <i>bainne</i> · Manx <b>?</b>", c: "bainney", x: ["laeth", "bannag", "meelk"], n: "Manx <i>bainney</i>. Welsh and Cornish share one word for milk, the Gaelic side another."},
+      {q: "<b>day</b>: Welsh <i>dydd</i> · Gaelic <i>latha</i> · Irish <i>lá</i> · Manx <i>laa</i> · Cornish <b>?</b>", c: "dydh", x: ["laa", "dee", "lath"], n: "Cornish <i>dydh</i>, like Welsh <i>dydd</i>. It's in Cornish <i>Dydh da</i>, good day."},
+      {q: "<b>person</b>: Welsh <i>dyn</i> · Cornish <i>den</i> · Gaelic <i>duine</i> · Irish <i>duine</i> · Manx <b>?</b>", c: "dooinney", x: ["dyn", "deen", "dunnag"], n: "Manx <i>dooinney</i>. All five come from the same old Celtic word."},
+      {q: "<b>sun</b>: Welsh <i>haul</i> · Gaelic <i>grian</i> · Irish <i>grian</i> · Manx <i>grian</i> · Cornish <b>?</b>", c: "howl", x: ["grian", "hayl", "sool"], n: "Cornish <i>howl</i>, the twin of Welsh <i>haul</i>, and a distant cousin of Latin <i>sol</i>."},
+      {q: "<b>mountain</b>: Welsh <i>mynydd</i> · Cornish <i>menydh</i> · Gaelic <i>beinn</i> · Manx <i>slieau</i> · Irish <b>?</b>", c: "sliabh", x: ["beinn", "mynyth", "slee"], n: "Irish <i>sliabh</i>, matching Manx <i>slieau</i>. It's the Slieve in Slieve Donard, Northern Ireland's highest peak."}
+    ]
+  },
+  map5: {
+    name: "Map it", sub: "Which language gave these places their names?",
+    qs: [
+      {big: "Glen-", q: "As in Glencoe and Glenfinnan. Which language?", c: "Scottish Gaelic", x: ["Welsh", "Old Norse", "Scots"], n: "Gaelic <i>gleann</i>, a narrow valley. English borrowed it as glen."},
+      {big: "Drum-", q: "As in Drumcondra and Drumcree. Which language?", c: "Irish", x: ["Welsh", "Cornish", "Old Norse"], n: "Irish <i>druim</i>, a ridge or back. Scotland has Drum- names too, from Gaelic."},
+      {big: "-thorpe", q: "As in Scunthorpe and Mablethorpe. Which language?", c: "Old Norse", x: ["Latin", "Welsh", "Scottish Gaelic"], n: "Old Norse <i>thorp</i>, an outlying farm or village, common where the Danes settled."},
+      {big: "Pont-", q: "As in Pontypridd and Pontypool. Which language?", c: "Welsh", x: ["Cornish", "Scottish Gaelic", "Old Norse"], n: "Welsh <i>pont</i>, bridge, borrowed long ago from Latin <i>pons</i>. Pontypridd is the bridge by the earthen house."},
+      {big: "Balla-", q: "As in Ballasalla and Ballaugh. Which language?", c: "Manx", x: ["Welsh", "Cornish", "Scots"], n: "Manx <i>balley</i>, a farm or settlement: the same word as Irish <i>baile</i> in Bally-."}
+    ]
+  },
+  lallans6: {
+    name: "Lallans", sub: "Scots and Ulster Scots. What does it mean?",
+    qs: [
+      {big: "ken", q: "If you ken something, you…", c: "know it", x: ["fear it", "want it", "doubt it"], n: "Scots <i>ken</i>, to know, the same old word as German <i>kennen</i>. Hence <i>beyond our ken</i>."},
+      {big: "fash", q: "“Dinnae fash yersel.” Don't…", c: "worry yourself", x: ["dress yourself", "rush yourself", "hurt yourself"], n: "From old French <i>fascher</i>, to annoy."},
+      {big: "havering", q: "If someone's havering, they're…", c: "talking nonsense", x: ["dithering", "boasting", "whispering"], n: "<i>Haver</i>, to talk nonsense. The Proclaimers sang about it in I'm Gonna Be (500 Miles)."},
+      {big: "outwith", q: "If it's outwith the city, it's…", c: "outside it", x: ["inside it", "next to it", "all over it"], n: "<i>Outwith</i> means outside of. It's still standard in Scottish official English."},
+      {big: "thole", q: "Ulster Scots. If you have to thole something, you…", c: "put up with it", x: ["pay for it", "tidy it", "lose it"], n: "<i>Thole</i>, to endure, from Old English <i>þolian</i>. It survives in Scots and Ulster Scots."}
+    ]
+  },
+  newt3: {
+    name: "New tongues", sub: "The languages that have come to stay, and the words they brought.",
+    qs: [
+      {q: "Which language gave English “jungle”?", c: "Hindi", x: ["Swahili", "Malay", "Portuguese"], n: "From Hindi <i>jangal</i>, which first meant rough, dry land, not rainforest."},
+      {q: "Which language gave English “bazaar”?", c: "Persian", x: ["Arabic", "Turkish", "Urdu"], n: "From Persian <i>bāzār</i>, a market."},
+      {big: "chuddies", q: "If someone says “kiss my chuddies”, what are chuddies?", c: "underpants", x: ["slippers", "cheeks", "socks"], n: "Punjabi and Hindi slang that the BBC comedy Goodness Gracious Me made famous across Britain."},
+      {big: "mandem", q: "Multicultural London English. Who are the mandem?", c: "a group of mates", x: ["the older relatives", "the police", "the neighbours"], n: "Built on <i>man</i> with a Jamaican Creole plural, <i>-dem</i>."},
+      {q: "Which language gave English “tycoon”?", c: "Japanese", x: ["Chinese", "Korean", "Malay"], n: "From Japanese <i>taikun</i>, a great lord, a title used for the shogun when speaking to foreigners."}
+    ]
+  },
+  ghost3: {
+    name: "Ghost tongues", sub: "Languages that have gone, but left traces behind.",
+    qs: [
+      {q: "Which of these everyday words came into English from Old Norse?", c: "sky", x: ["cloud", "rain", "snow"], n: "Old Norse <i>ský</i>, which meant cloud. Old English had <i>heofon</i> for the sky."},
+      {q: "When the Romans reached Britain, what did most of its people speak?", c: "Brittonic, the ancestor of Welsh and Cornish", x: ["Old English", "Old Norse", "Latin"], n: "Brittonic was spoken across most of Britain. English only arrived with the Anglo-Saxons, centuries later."},
+      {q: "Fingallian, once spoken just north of Dublin, grew out of which language?", c: "Middle English", x: ["Old Norse", "Irish", "Norman French"], n: "Like Yola in Wexford, it was a survivor of the English brought to Ireland in the Middle Ages, and it died out in the 1800s."},
+      {q: "Which day of the week is named after the god of thunder?", c: "Thursday", x: ["Tuesday", "Wednesday", "Saturday"], n: "Thor's day, or Old English <i>Thunor</i>. Wednesday is Woden's day; Saturday is Saturn's."},
+      {big: "skerry", q: "Off the coast of Scotland, what's a skerry?", c: "a small rocky island", x: ["a fishing boat", "a sea mist", "a seabird"], n: "From Old Norse <i>sker</i>. Orkney and Shetland are scattered with them."}
+    ]
+  },
+  polari5: {
+    name: "Polari Sunday", sub: "The boss round. Translate this Polari sentence one word at a time.",
+    sentence: "The manjarie was cod and naff, so we had a barney and minced off.",
+    qs: [
+      {big: "manjarie", q: "What does it mean?", c: "food", x: ["music", "company", "wine"], n: "<i>Manjarie</i>, food, from Italian <i>mangiare</i>, to eat."},
+      {big: "cod", q: "What does it mean?", c: "awful, fake", x: ["fishy", "cold", "costly"], n: "<i>Cod</i>, rubbish or fake, as in cod Latin."},
+      {big: "naff", q: "What does it mean?", c: "dreary, rubbish", x: ["fancy", "salty", "late"], n: "<i>Naff</i> crossed over into everyday British English."},
+      {big: "barney", q: "What does it mean?", c: "a row", x: ["a dance", "a pub", "a nap"], n: "<i>Barney</i>, an argument or fight, a word Polari shared with general British slang."},
+      {big: "minced", q: "What does it mean?", c: "walked off daintily", x: ["ate quickly", "chopped up", "shouted"], n: "To <i>mince</i>, walk with small, affected steps. So: “The food was awful and dreary, so we had a row and flounced off.”"}
+    ]
   }
 };
 // Monday first. Each weekday works through its own list, one step per week, then starts again.
 // Step 0 is launch week (23 to 29 Nov 2026), so the first days played never change.
 // Friday and Saturday still alternate the four strands (launch week was a "New tongues" week).
 const SLOTS = [
-  ["tongue", "tongue2", "tongue3", "tongue4"],
-  ["cousin", "cousin2", "cousin3", "cousin4"],
-  ["map", "map2", "map3", "map4"],
-  ["lallans", "lallans2", "lallans3", "lallans4", "lallans5"],
-  ["newt", "hidden", "newt2", "hidden2"],
-  ["ghost", "story", "ghost2", "story2"],
-  ["polari", "polari2", "polari3", "polari4"]
+  ["tongue", "tongue2", "tongue3", "tongue4", "tongue5"],
+  ["cousin", "cousin2", "cousin3", "cousin4", "cousin5"],
+  ["map", "map2", "map3", "map4", "map5"],
+  ["lallans", "lallans2", "lallans3", "lallans4", "lallans5", "lallans6"],
+  ["newt", "hidden", "newt2", "hidden2", "newt3"],
+  ["ghost", "story", "ghost2", "story2", "ghost3"],
+  ["polari", "polari2", "polari3", "polari4", "polari5"]
 ];
