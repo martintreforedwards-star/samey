@@ -107,7 +107,7 @@ const N=Number.isInteger(td)&&td>=1?td-1:TODAY;
 const NEWFROM=Math.round((Date.UTC(2026,11,15)-START)/864e5), P=(N-NEWFROM+1)%DAYS.length;
 // Week 4 was added on 14 Dec: it plays 22 to 27 Dec, its Monday on 28 Dec, then all four weeks take turns, Monday first.
 const NEWFROM2=Math.round((Date.UTC(2026,11,22)-START)/864e5), M28=Math.round((Date.UTC(2026,11,28)-START)/864e5)+WD, WDAY=(N+WD)%7, WK=Math.floor((N+WD-M28)/7);
-const D=N<NEWFROM?DAYS[(N+WD)%14]:N<NEWFROM2?DAYS[P>=1&&P<=7?14+P%7:P===0?0:P-7]:N+WD<M28?DAYS[21+WDAY]:DAYS[WK===0&&WDAY===0?21:(WK%4)*7+WDAY];
+const D=N<NEWFROM?DAYS[(N+WD)%14]:N<NEWFROM2?DAYS[P>=1&&P<=7?14+P%7:P===0?0:P-7]:N+WD<M28?DAYS[21+WDAY]:DAYS[WK===0?(WDAY===0?21:28+WDAY):WK===1&&WDAY===0?28:((WK-1)%5)*7+WDAY];
 const NR=D.length;
 const SKEY='splash-'+keyOf(N);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
