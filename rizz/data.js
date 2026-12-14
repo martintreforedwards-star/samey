@@ -46,7 +46,14 @@ const MEAN = [
  {"w": "beach read", "a": "A light, easy book for a holiday", "f": ["A message written in the sand", "A local guidebook to the coast", "A book that's been dropped in the sea"], "o": "Added to Merriam-Webster in 2024."},
  {"w": "heat index", "a": "How hot it feels, combining temperature and humidity", "f": ["A list of the year's hottest days", "A rating for how spicy a chilli is", "The temperature inside a car in summer"], "o": "Added to Merriam-Webster in 2024. In Britain we'd say ‘it's close’."},
  {"w": "dungeon crawler", "a": "A video game about exploring a maze full of monsters and treasure", "f": ["Someone who loves visiting castles", "A very slow internet connection", "A spider found in cellars"], "o": "Added to Merriam-Webster in 2024."},
- {"w": "For You page", "a": "The personalised feed of videos on a social media app", "f": ["A page of a magazine for readers' letters", "A gift voucher you print at home", "A section of a will for the family"], "o": "Often shortened to FYP. Added to Merriam-Webster in 2024."}
+ {"w": "For You page", "a": "The personalised feed of videos on a social media app", "f": ["A page of a magazine for readers' letters", "A gift voucher you print at home", "A section of a will for the family"], "o": "Often shortened to FYP. Added to Merriam-Webster in 2024."},
+  // ---- Added 14 Dec 2026 (second batch) ----
+  {"w": "hangry", "a": "Bad-tempered because you're hungry", "f": ["Hanging around waiting", "Angry about a hangover", "Bored on a long journey"], "o": "Hungry + angry. Added to the Oxford English Dictionary in 2018."},
+  {"w": "humblebrag", "a": "A boast disguised as a complaint or a modest remark", "f": ["A modest person who never boasts", "A small, cheap present", "A grumble about the weather"], "o": "Popularised by the American comedy writer Harris Wittels around 2010."},
+  {"w": "phubbing", "a": "Ignoring the person you're with to look at your phone", "f": ["Phoning someone over and over", "Faking a phone call to escape", "Photographing your food"], "o": "Phone + snubbing, coined for an Australian dictionary campaign in 2012."},
+  {"w": "hygge", "a": "A Danish idea of cosy, candlelit contentment", "f": ["A Norwegian winter jumper", "A Swedish open sandwich", "A Finnish sauna ritual"], "o": "Shortlisted for Oxford's Word of the Year in 2016. Said roughly 'hoo-ga'."},
+  {"w": "adulting", "a": "Doing grown-up chores, like paying bills", "f": ["Pretending to be older online", "Watching films for grown-ups", "Moving out of your parents' home"], "o": "Popular since the mid-2010s, usually with a sigh."},
+  {"w": "chugger", "a": "A charity collector who stops people in the street", "f": ["Someone who drinks very fast", "A slow old train", "A lunchtime jogger"], "o": "Charity + mugger. British, from the early 2000s."}
 ];
 
 // Round 2 · When did it land? w = word, by = who named it, a = the year, f = three wrong years, o = the story.
@@ -125,7 +132,15 @@ const FAKE = [
  {"r": [["petrichor", "The pleasant smell when rain falls after a dry spell", "Merriam-Webster, 2025"], ["heat index", "How hot it feels, combining temperature and humidity", "Merriam-Webster, 2024"], ["spotted lanternfly", "An insect pest from Asia now spreading in the US", "Merriam-Webster, 2024"]], "k": ["drizzlecast", "A weather forecast that hedges every bet"]},
  {"r": [["snog", "British slang for a long kiss", "Merriam-Webster, 2024"], ["beach read", "A light, easy book for a holiday", "Merriam-Webster, 2024"], ["maneki-neko", "A Japanese figure of a beckoning cat, for good luck", "Dictionary.com, 2025"]], "k": ["poolscroll", "Reading your phone instead of your book on holiday"]},
  {"r": [["dungeon crawler", "A video game about exploring a maze of monsters and treasure", "Merriam-Webster, 2024"], ["whack-a-mole", "A problem that keeps popping up somewhere else", "Merriam-Webster, 2026"], ["uncanny valley", "The eerie feeling from something almost, but not quite, human", "Merriam-Webster, 2026"]], "k": ["lagstalgia", "Missing the slow internet of your childhood"]},
- {"r": [["farm-to-table", "Food that comes straight from local farms", "Merriam-Webster, 2025"], ["ghost kitchen", "A kitchen that only cooks for delivery", "Merriam-Webster, 2025"], ["capicola", "An Italian cold cut of cured pork", "Merriam-Webster, 2024"]], "k": ["menuflage", "Fancy menu wording that hides a very plain dish"]}
+ {"r": [["farm-to-table", "Food that comes straight from local farms", "Merriam-Webster, 2025"], ["ghost kitchen", "A kitchen that only cooks for delivery", "Merriam-Webster, 2025"], ["capicola", "An Italian cold cut of cured pork", "Merriam-Webster, 2024"]], "k": ["menuflage", "Fancy menu wording that hides a very plain dish"]},
+  // ---- Added 14 Dec 2026 (second batch) ----
+  {"r": [["situationship", "A romantic relationship that isn't official", "Oxford Word of the Year shortlist, 2023"], ["warm bank", "A heated public place for people who can't afford to heat their homes", "Collins Word of the Year list, 2022"], ["cheugy", "Uncool and out of date, trying too hard", "Collins Word of the Year list, 2021"]], "k": ["scrollstice", "The shortest day of the year, spent entirely on your phone"]},
+  {"r": [["heat dome", "High pressure that traps hot air over a region for days", "Oxford Word of the Year shortlist, 2023"], ["Carolean", "Of the reign of King Charles III", "Collins Word of the Year list, 2022"], ["pingdemic", "Huge numbers of people told by an app to self-isolate", "Collins Word of the Year list, 2021"]], "k": ["vibeflation", "Paying more for the same atmosphere at a café"]},
+  {"r": [["de-influencing", "Urging people not to buy the latest must-have", "Oxford Word of the Year shortlist, 2023"], ["sportswashing", "Using sport to polish a country's reputation", "Collins Word of the Year list, 2022"], ["nepo baby", "A celebrity whose famous parents gave them a head start", "Collins Word of the Year list, 2023"]], "k": ["dramaversary", "The yearly anniversary of a big row in the group chat"]},
+  {"r": [["slop", "Low-quality content churned out by AI", "Oxford Word of the Year shortlist, 2024"], ["vibe shift", "A change in the cultural mood", "Collins Word of the Year list, 2022"], ["greedflation", "Prices pushed up by firms seeking bigger profits", "Collins Word of the Year list, 2023"]], "k": ["quietmas", "A Christmas spent ignoring every message"]},
+  {"r": [["dynamic pricing", "Prices that change with demand", "Oxford Word of the Year shortlist, 2024"], ["Partygate", "The row over parties in Downing Street during lockdown", "Collins Word of the Year list, 2022"], ["canon event", "A painful experience that shapes who you are", "Collins Word of the Year list, 2023"]], "k": ["cloudnesia", "Forgetting which online storage a file is saved in"]},
+  {"r": [["prompt", "An instruction typed into an AI tool", "Oxford Word of the Year shortlist, 2023"], ["ultra-processed", "Made with industrial ingredients and methods", "Collins Word of the Year list, 2023"], ["regencycore", "A fashion look inspired by Regency-era costume dramas", "Collins Word of the Year list, 2021"]], "k": ["unboxlash", "The let-down after opening a much-hyped parcel"]},
+  {"r": [["debanking", "Having your bank account closed by the bank", "Collins Word of the Year list, 2023"], ["hybrid working", "Splitting the week between the office and home", "Collins Word of the Year list, 2021"], ["climate anxiety", "Worry about the effects of climate change", "Collins Word of the Year list, 2021"]], "k": ["playlistlessness", "Not knowing what music to put on"]}
 ];
 
 // ---------- Rounds added on 28 Oct 2026 ----------
@@ -174,7 +189,11 @@ const BLEND = [
  {"w": "gerrymander", "a": "Gerry + salamander", "f": ["German + gander", "germ + meander", "Jerry + commander"], "o": "In 1812 a Massachusetts voting district redrawn under Governor Elbridge Gerry was said to look like a salamander."},
  {"w": "breathalyser", "a": "breath + analyser", "f": ["breather + lyser", "breath + analysis", "breadth + aligner"], "o": "The roadside test for alcohol on your breath, from the 1960s."},
  {"w": "workaholic", "a": "work + alcoholic", "f": ["work + holiday", "worker + frolic", "workout + aholic"], "o": "From the late 1960s. It started a family: chocoholic, shopaholic."},
- {"w": "Velcro", "a": "velours + crochet", "f": ["velvet + crow", "velocity + crock", "Velma + Crocs"], "o": "French for velvet and hook. The Swiss inventor George de Mestral got the idea from burrs stuck to his dog."}
+ {"w": "Velcro", "a": "velours + crochet", "f": ["velvet + crow", "velocity + crock", "Velma + Crocs"], "o": "French for velvet and hook. The Swiss inventor George de Mestral got the idea from burrs stuck to his dog."},
+  // ---- Added 14 Dec 2026 (second batch) ----
+  {"w": "brunch", "a": "breakfast + lunch", "f": ["bread + crunch", "brown + munch", "brew + lunch"], "o": "Recorded in 1895 in Britain, where Punch magazine credited Hunter's Weekly."},
+  {"w": "smog", "a": "smoke + fog", "f": ["smell + bog", "smother + fog", "smoke + log"], "o": "Used in London from about 1905. The Great Smog of 1952 led to the Clean Air Act."},
+  {"w": "liger", "a": "lion + tiger", "f": ["light + tiger", "lynx + jaguar", "lion + eager"], "o": "A lion father and a tigress mother. The other way round is a tigon."}
 ];
 
 // Old word, new trick · old = what it used to mean; a = the new meaning.
@@ -217,7 +236,12 @@ const TRICK = [
  {"w": "mood", "old": "how you're feeling", "a": "Something that sums up exactly how you feel", "f": ["A bad temper", "A secret crush", "A plan for the weekend"], "o": "A picture of a cat hiding under a duvet on a Monday morning: mood."},
  {"w": "cringe", "old": "to shrink back in fear", "a": "Embarrassing and awkward", "f": ["Very brave", "Extremely cold", "Out of breath"], "o": "Once only a verb. Now ‘that's so cringe’ makes it an adjective."},
  {"w": "bet", "old": "a wager", "a": "OK, deal, for sure", "f": ["No way", "Maybe later", "I'm not sure"], "o": "‘Coffee at ten?’ ‘Bet.’ Short for ‘you bet’."},
- {"w": "slaps", "old": "hits with an open hand", "a": "Is excellent, especially music", "f": ["Is too loud", "Is badly made", "Is out of fashion"], "o": "A tune that slaps is one you turn right up."}
+ {"w": "slaps", "old": "hits with an open hand", "a": "Is excellent, especially music", "f": ["Is too loud", "Is badly made", "Is out of fashion"], "o": "A tune that slaps is one you turn right up."},
+  // ---- Added 14 Dec 2026 (second batch) ----
+  {"w": "snatched", "old": "grabbed", "a": "Looking great, especially stylish", "f": ["Stolen", "Exhausted", "Rushed"], "o": "A snatched outfit fits perfectly."},
+  {"w": "bop", "old": "a light hit", "a": "A really catchy song", "f": ["A short nap", "A dance move", "A bad joke"], "o": "From bebop, the jazz style, rather than the hit."},
+  {"w": "glazing", "old": "putting a shiny coat on pottery or pastry", "a": "Praising someone far too much", "f": ["Staring blankly", "Ignoring someone", "Being very cold"], "o": "Popular online from 2024: stop glazing him."},
+  {"w": "aura", "old": "a glow said to surround a person", "a": "Cool points: how impressive someone seems", "f": ["A bad smell", "A ghost story", "A long sulk"], "o": "Do something embarrassing and you lose aura."}
 ];
 
 // Where did it come from? · a = what the word was born in.
@@ -261,7 +285,12 @@ const SOURCE = [
  {"w": "Svengali", "a": "Novel", "f": ["Play", "Film", "Song"], "o": "A man who controls someone completely, from the sinister hypnotist in George du Maurier's novel Trilby (1894)."},
  {"w": "goody two-shoes", "a": "Children's book", "f": ["Song", "Play", "TV advert"], "o": "From The History of Little Goody Two-Shoes (1765), about a poor girl so thrilled to get a pair of shoes that she tells everyone."},
  {"w": "Walter Mitty", "a": "Short story", "f": ["Song", "TV advert", "Video game"], "o": "A daydreamer who imagines a heroic life, from James Thurber's short story The Secret Life of Walter Mitty (1939)."},
- {"w": "metaverse", "a": "Novel", "f": ["Film", "Video game", "Advert"], "o": "Coined by Neal Stephenson in his science-fiction novel Snow Crash (1992), long before tech firms took it up."}
+ {"w": "metaverse", "a": "Novel", "f": ["Film", "Video game", "Advert"], "o": "Coined by Neal Stephenson in his science-fiction novel Snow Crash (1992), long before tech firms took it up."},
+  // ---- Added 14 Dec 2026 (second batch) ----
+  {"w": "kryptonite", "a": "Radio show", "f": ["Comic book", "Film", "TV series"], "o": "It first appeared in The Adventures of Superman radio serial in 1943, before the comics took it up. Now anyone's weak spot."},
+  {"w": "Goldilocks zone", "a": "Fairy tale", "f": ["Film", "Science fiction novel", "TV series"], "o": "Not too hot, not too cold, just right, like Baby Bear's porridge. Astronomers use it for planets that could hold water."},
+  {"w": "Stepford wife", "a": "Novel", "f": ["Film", "TV series", "Song"], "o": "From Ira Levin's 1972 novel The Stepford Wives. The 1975 film made it famous."},
+  {"w": "nimrod", "a": "Cartoon", "f": ["Novel", "Advert", "Video game"], "o": "Nimrod is a mighty hunter in the Bible. Bugs Bunny mocking Elmer Fudd as a 'little Nimrod' turned it into an insult."}
 ];
 
 // Older than you think · a = when it was first written down.
