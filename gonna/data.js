@@ -77,5 +77,48 @@ const DAYS = [
     {k:"Sunday boss", q:"Hussy is a worn-down…", o:["housewife","horsey","husk","hustler"], why:"Housewife wore down to hussif (also a sewing kit), then hussy, which slowly turned insulting."},
     {k:"Sunday boss", q:"In Shakespeare, i'faith means…", o:["in faith","if faith","I faith","oh faith"], why:"A mild oath, 'truly'. Shakespeare squashes in to i' all the time."},
     {k:"Sunday boss", q:"Lady began in Old English as hlǣfdīge, which meant…", o:["loaf-kneader","lovely day","lace lady","land owner"], why:"The woman who made the bread, partner to the lord, the loaf-keeper."},
-    {k:"Sunday boss", q:"Tawdry comes from…", o:["St Audrey","tawny dress","Tudor","taw-dried"], why:"St Audrey's lace was cheap neckwear sold at St Audrey's fair in Ely. 'Saint Audrey' wore down to tawdry."} ]
+    {k:"Sunday boss", q:"Tawdry comes from…", o:["St Audrey","tawny dress","Tudor","taw-dried"], why:"St Audrey's lace was cheap neckwear sold at St Audrey's fair in Ely. 'Saint Audrey' wore down to tawdry."} ],
+  // ===== Week 3 (first plays 21 Dec 2026) =====
+  // Mon
+  [ {k:"Unsquash it", q:"Wanna is a squashed…", o:["want to","want a","was not","we can"], why:"Want to, worn down in fast speech, just like gonna and gotta."},
+    {k:"What's missing?", q:"In y'all, the apostrophe stands in for…", o:["ou","ea","o","nothing"], why:"You all. Southern American English, and very handy for talking to a crowd."},
+    {k:"Poets' squashes", q:"In verse, 'tis means…", o:["it is","this is","it was","to his"], why:"It is, squashed to one syllable."},
+    {k:"Say the place", q:"Keswick in Cumbria is said…", o:["Kezzick","Kes-wick","Kes-sick-ee","Kew-ick"], why:"The w disappears, as it does in Alnwick and Berwick."},
+    {k:"Squashes abroad", q:"Italian dal, as in 'dal 1950' (since 1950), is a squashed…", o:["da il","di al","da al","de il"], why:"Da (from) + il (the). Italian squashes its little words all the time."} ],
+  // Tue
+  [ {k:"Unsquash it", q:"Howdy began as a squashed…", o:["how do ye","how are ye","how is the day","hold ye"], why:"How do ye (do), squashed over time into a cowboy hello."},
+    {k:"What's missing?", q:"In ne'er-do-well, the apostrophe replaces…", o:["v","e","r","nothing"], why:"Never-do-well: someone who never will."},
+    {k:"Poets' squashes", q:"Hymn writers print heav'n so that it counts as…", o:["one syllable","two syllables","a rhyme","a stressed beat"], why:"Heav'n squeezes heaven into one beat to fit the tune."},
+    {k:"Say the place", q:"Cholmondeley in Cheshire is said…", o:["Chumley","Chol-mond-lee","Cholm-lee","Chum-on-dee"], why:"Five letters vanish in the saying. The family name is said the same way."},
+    {k:"Squashes abroad", q:"Spanish al, as in 'voy al cine' (I'm going to the cinema), is a squashed…", o:["a el","a la","al el","a lo"], why:"A (to) + el (the). Spanish only has two of these: al and del."} ],
+  // Wed
+  [ {k:"Unsquash it", q:"Gimme is a squashed…", o:["give me","get me","give it","give them"], why:"Give me, run together. Gimme a break."},
+    {k:"What's missing?", q:"In 'em, as in 'get 'em!', what's gone?", o:["th","h","the whole word them","m"], why:"It looks like a squashed them, but 'em really comes from Old English hem, an even older word for them."},
+    {k:"Poets' squashes", q:"In verse, 'neath means…", o:["beneath","underneath it","near","need"], why:"Beneath with its first syllable sliced off."},
+    {k:"Say the place", q:"Frome in Somerset is said…", o:["Froom","Frohm","From","Fro-may"], why:"It rhymes with room. It takes its name from the river Frome."},
+    {k:"Squashes abroad", q:"French aux, as in 'aux Champs-Élysées', is a squashed…", o:["à les","au le","à aux","de les"], why:"À (to) + les (the), the plural of au."} ],
+  // Thu
+  [ {k:"Unsquash it", q:"In Xmas, the X is…", o:["the Greek letter chi, for Christ","an unknown","a kiss","a cross"], why:"Chi (X) is the first letter of Christos in Greek. Xmas has been written for centuries."},
+    {k:"What's missing?", q:"In 'twas, the apostrophe replaces…", o:["i","e","t","nothing"], why:"It was. 'Twas the night before Christmas…"},
+    {k:"Poets' squashes", q:"In verse, o'erjoyed means…", o:["overjoyed","joyless","oh, joyful","ordered"], why:"Over squashed to one syllable, as in o'er."},
+    {k:"Say the place", q:"Ruthven in Scotland is often said…", o:["Riven","Ruth-ven","Roo-ven","Ruth-fen"], why:"Ruthven Barracks, near Kingussie, is usually said this way."},
+    {k:"Squashes abroad", q:"German im, as in 'im Winter', is a squashed…", o:["in dem","in im","ich bin","in den"], why:"In (in) + dem (the)."} ],
+  // Fri
+  [ {k:"Unsquash it", q:"Christmas is a squashed…", o:["Christ's Mass","Christ's mess","Christ's mast","Christ's month"], why:"From Old English Crīstes mæsse, Christ's mass. Happy Christmas!"},
+    {k:"What's missing?", q:"In the good ol' days, ol' has dropped…", o:["d","l","e","nothing"], why:"Old, worn down to ol'."},
+    {k:"Poets' squashes", q:"Christmas Eve comes from even, an old word for…", o:["evening","the end","level ground","a feast"], why:"Eve and even are both squashed forms of evening. Poets wrote e'en."},
+    {k:"Say the place", q:"Hunstanton in Norfolk is often said by locals…", o:["Hunston","Hun-stan-ton","Hunter","Hun-tan"], why:"One syllable disappears in the local version."},
+    {k:"Squashes abroad", q:"Italian della, as in 'Madonna della Strada', is a squashed…", o:["di la","de la","da la","di il"], why:"Di (of) + la (the)."} ],
+  // Sat
+  [ {k:"Unsquash it", q:"Cos, as in 'cos I said so', is short for…", o:["because","of course","cause and effect","cousin"], why:"Because, with the be- worn away."},
+    {k:"What's missing?", q:"Sailors say boatswain as bo'sun. Which letters vanish?", o:["at and wai","oa and in","t and n","a and i"], why:"Boatswain: the keeper (swain) of the boat. Bo's'n is also used."},
+    {k:"Poets' squashes", q:"In old ballads, ta'en means…", o:["taken","tan","tame","then"], why:"Taken, squashed to one syllable."},
+    {k:"Say the place", q:"Shrewsbury: locals argue between Shrowz-bree and…", o:["Shrooz-bree","Shrews-berry","Shre-bury","Shoes-bury"], why:"A friendly argument that has gone on for generations."},
+    {k:"Squashes abroad", q:"Portuguese do, as in 'o filho do rei' (the king's son), is a squashed…", o:["de + o","do + o","da + o","di + o"], why:"De (of) + o (the). Do and da are everywhere in Portuguese."} ],
+  // Sun
+  [ {k:"Sunday boss", q:"Atone comes from a squashed…", o:["at one","a tone","at none","a ton"], why:"To be at one with someone. Atonement is at-one-ment."},
+    {k:"Sunday boss", q:"A nadder became an adder, and a napron an apron. Linguists call this…", o:["rebracketing","elision","crasis","syncope"], why:"The gap between words moves: a nadder → an adder."},
+    {k:"Sunday boss", q:"Fortnight is a squashed…", o:["fourteen nights","fourth night","forty nights","fort of night"], why:"From Old English fēowertīene niht."},
+    {k:"Sunday boss", q:"Sennight, an old word for a week, is a squashed…", o:["seven nights","seven knights","seventh night","sentry night"], why:"Seven nights. Fortnight survived; sennight didn't."},
+    {k:"Sunday boss", q:"To don is a squashed 'do on'. So to doff is…", o:["do off","dust off","dole off","doubt off"], why:"Don your hat when you go out, doff it when you meet a lady."} ]
 ];
