@@ -64,7 +64,29 @@ const FROM = [
  {w:"galore",a:"Irish",f:["Welsh","Cornish","Old Norse"],o:"Irish <i>go leor</i>, enough. It always comes after its noun: whisky galore."},
  {w:"corgi",a:"Welsh",f:["Cornish","Irish","Breton"],o:"Welsh <i>cor</i>, dwarf, and <i>ci</i>, dog."},
  {w:"patio",a:"Spanish",f:["Italian","Portuguese","French"],o:"Spanish for an inner courtyard open to the sky."},
- {w:"kiwi",a:"Maori",f:["Hawaiian","Malay","Samoan"],o:"Maori, probably imitating the bird's call. The fruit was renamed after it in the 1950s for export."}
+ {w:"kiwi",a:"Maori",f:["Hawaiian","Malay","Samoan"],o:"Maori, probably imitating the bird's call. The fruit was renamed after it in the 1950s for export."},
+ // ---- Added 14 Dec 2026: first plays 25 Dec ----
+ {w:"Santa Claus",a:"Dutch",f:["German","Danish","Swedish"],o:"From Dutch dialect <i>Sante Klaas</i>, Saint Nicholas, brought to New York by Dutch settlers. Happy Christmas."},
+ {w:"sleigh",a:"Dutch",f:["German","Norwegian","Russian"],o:"From Dutch <i>slee</i>, a short form of <i>slede</i>, a sledge. American English picked it up from Dutch New York."},
+ {w:"tinsel",a:"French",f:["Italian","Dutch","German"],o:"From Old French <i>estincele</i>, ‘a spark’. It first meant cloth with gold or silver threads that sparkled."},
+ {w:"satsuma",a:"Japanese",f:["Chinese","Korean","Thai"],o:"Named after Satsuma, an old province of Japan. A Christmas stocking regular."},
+ {w:"pretzel",a:"German",f:["Dutch","Polish","Swedish"],o:"From German <i>Brezel</i>, from Latin <i>bracchium</i>, ‘arm’: the knot looks like folded arms."},
+ {w:"duvet",a:"French",f:["Dutch","Danish","Italian"],o:"French for ‘down’, the soft feathers inside. Common in Britain only from the 1970s."},
+ {w:"igloo",a:"Inuktitut",f:["Finnish","Sami","Russian"],o:"From Inuit <i>iglu</i>, ‘house’, of any kind, not just snow."},
+ {w:"slalom",a:"Norwegian",f:["Swedish","German","Finnish"],o:"From Norwegian <i>slalåm</i>, ‘sloping track’."},
+ {w:"clementine",a:"French",f:["Spanish","Italian","Arabic"],o:"From French <i>clémentine</i>, named after Father Clément Rodier, who is said to have found the fruit in Algeria around 1900."},
+ {w:"punch",a:"Hindi",f:["Portuguese","Malay","Arabic"],o:"The drink is said to come from Hindi <i>panch</i>, ‘five’, for its five ingredients. The punch of a fist is a different word."},
+ {w:"trek",a:"Afrikaans",f:["Zulu","German","Xhosa"],o:"From Afrikaans <i>trek</i>, a journey by ox wagon, from Dutch <i>trekken</i>, ‘to pull’."},
+ {w:"chutney",a:"Hindi",f:["Persian","Malay","Tamil"],o:"From Hindi <i>chatni</i>. Perfect with Boxing Day leftovers."},
+ {w:"steppe",a:"Russian",f:["Polish","Turkish","Mongolian"],o:"From Russian <i>step'</i>, a wide grassy plain."},
+ {w:"honcho",a:"Japanese",f:["Spanish","Chinese","Korean"],o:"From Japanese <i>hanchō</i>, ‘squad leader’, brought home by American soldiers in the 1940s and 50s. It only looks Spanish."},
+ {w:"boomerang",a:"Dharug",f:["Maori","Hawaiian","Malay"],o:"From Dharug, an Aboriginal language of the Sydney area."},
+ {w:"mosquito",a:"Spanish",f:["Italian","French","Arabic"],o:"Spanish for ‘little fly’, from <i>mosca</i>."},
+ {w:"cargo",a:"Spanish",f:["Italian","French","Dutch"],o:"From Spanish <i>cargar</i>, ‘to load’. <i>Charge</i> and <i>car</i> are distant relatives."},
+ {w:"loot",a:"Hindi",f:["Persian","Malay","Portuguese"],o:"From Hindi <i>lut</i>, ‘plunder’. It came into English in the 1780s."},
+ {w:"amok",a:"Malay",f:["Hindi","Tamil","Thai"],o:"From Malay <i>amuk</i>, ‘rushing in a frenzy’, via Portuguese travellers."},
+ {w:"kitsch",a:"German",f:["Yiddish","Russian","Czech"],o:"German, from the 1920s art world: cheap, sentimental art. Some Christmas jumpers qualify."},
+ {w:"fiesta",a:"Spanish",f:["Italian","Portuguese","French"],o:"Spanish for a feast or holiday, from Latin <i>festa</i>. <i>Feast</i> and <i>festival</i> are its cousins."}
 ];
 
 // Round 2 · Then and now. m = three meanings, oldest first (the game shuffles them), o = the story.
@@ -124,7 +146,29 @@ const THEN = [
  {w:"pedagogue",m:["a slave who walked children to school","a teacher","a fussy, pedantic teacher"],o:"Greek <i>paidagōgos</i>, child-leader."},
  {w:"blackguard",m:["the kitchen servants of a great house","a gang of idlers","a scoundrel"],o:"The scullions and pot-boys who travelled with the pots and pans were the ‘black guard’. Say it BLAG-ard."},
  {w:"cheap",m:["trade, bargaining","low in price","poor in quality"],o:"Old English <i>cēap</i>, trade, which survives in Cheapside and Chipping Norton: market places."},
- {w:"quarantine",m:["forty days","a ship's period of isolation","any isolation to stop disease"],o:"Venetian <i>quaranta giorni</i>, forty days: how long ships from plague ports had to wait."}
+ {w:"quarantine",m:["forty days","a ship's period of isolation","any isolation to stop disease"],o:"Venetian <i>quaranta giorni</i>, forty days: how long ships from plague ports had to wait."},
+ // ---- Added 14 Dec 2026: first plays 25 Dec ----
+ {w:"crib",m:["a manger, an animal's feeding box","a child's bed","notes for cheating"],o:"Old English <i>crib</i>, a manger, as in the crib at Bethlehem. Cheats' cribs came in the 1700s and 1800s. Happy Christmas."},
+ {w:"wassail",m:["‘be in good health!’, a toast","spiced ale drunk at Christmas","going door to door singing"],o:"From Old Norse <i>ves heill</i>, ‘be healthy’. The drink and the singing followed the toast."},
+ {w:"pudding",m:["a kind of sausage","a dish boiled in a cloth","a sweet course after dinner"],o:"Black pudding keeps the oldest sense. Christmas pudding was boiled in a cloth for hours."},
+ {w:"dinner",m:["breakfast, the first meal","the main meal, around midday","the evening meal"],o:"From Old French <i>disner</i>, to break your fast. Dinner moved later and later through the day."},
+ {w:"bonfire",m:["a fire for burning bones","an outdoor fire for burning rubbish","a fire for celebrations"],o:"Literally a bone fire. It has nothing to do with French <i>bon</i>."},
+ {w:"cheer",m:["the face","mood, state of mind","gladness, and shouts of joy"],o:"From Old French <i>chiere</i>, ‘face’. ‘Be of good cheer’ meant keep a good face."},
+ {w:"gossip",m:["a godparent","a close friend","idle talk"],o:"Old English <i>godsibb</i>, ‘related in God’. Godparents chatted at christenings."},
+ {w:"fun",m:["a trick or hoax","teasing, a joke","enjoyment"],o:"In the 1680s to fun was to cheat. Dr Johnson called the word ‘low cant’."},
+ {w:"hobby",m:["a small horse","a hobby horse, a child's toy","a pastime"],o:"Riding your hobby horse became doing your favourite thing."},
+ {w:"nightmare",m:["an evil spirit that sat on sleepers","a feeling of being smothered in sleep","any bad dream"],o:"The mare is Old English <i>mære</i>, a goblin, not a horse."},
+ {w:"cattle",m:["property","livestock of any kind","cows"],o:"From Anglo-French <i>catel</i>, property. <i>Chattel</i> and <i>capital</i> are relatives."},
+ {w:"lord",m:["a loaf-keeper","the master of a household","a nobleman"],o:"Old English <i>hlafweard</i>, ‘loaf ward’: the one who kept the bread."},
+ {w:"steward",m:["a keeper of a house or hall","the manager of an estate","an attendant on a ship or plane"],o:"Old English <i>stigweard</i>, from <i>stig</i>, a hall, and <i>weard</i>, a guard."},
+ {w:"harbinger",m:["someone sent ahead to find lodgings","a messenger going in front","a sign of what's to come"],o:"From Old French <i>herbergeor</i>, a host. <i>Harbour</i> is a cousin."},
+ {w:"smart",m:["sharp, stinging","quick and clever","neat and well dressed"],o:"Old English <i>smeortan</i>, to hurt. A cut still smarts."},
+ {w:"bachelor",m:["a young knight","a junior university graduate","an unmarried man"],o:"From Medieval Latin <i>baccalarius</i>, a young man of low rank."},
+ {w:"shambles",m:["a stool or bench","a meat market","a mess"],o:"From butchers' benches came the meat market, then a place of slaughter, then any mess. York's Shambles was a street of butchers."},
+ {w:"magazine",m:["a storehouse","a store of weapons","a periodical"],o:"From Arabic <i>makhazin</i>, storehouses. A magazine was first a storehouse of information."},
+ {w:"explode",m:["to drive an actor off the stage by clapping","to reject with scorn","to burst loudly"],o:"From Latin <i>explodere</i>, ‘to clap out’. Gunpowder came later."},
+ {w:"secretary",m:["someone trusted with secrets","a person who writes letters for another","an office worker"],o:"From Latin <i>secretum</i>, a secret. Secretaries of State still keep a few."},
+ {w:"carol",m:["a ring dance with singing","a joyful song","a Christmas song"],o:"From Old French <i>carole</i>, a dance in a ring. The Christmas sense came last."}
 ];
 
 // Round 3 · Root family. r = the root, g = what it means and where from, y = three words that come from it,
@@ -188,7 +232,29 @@ const FAMILY = [
  {r:"vac",g:"empty (Latin <i>vacuus</i>)",y:["vacuum","vacant","evacuate"],n:"vaccine",o:"<i>Vaccine</i> comes from Latin <i>vacca</i>, cow: the first vaccine used cowpox."},
  {r:"mon",g:"warn, remind (Latin <i>monere</i>)",y:["monitor","admonish","monument"],n:"monk",o:"<i>Monk</i> comes from Greek <i>monos</i>, alone. A monument reminds you of someone."},
  {r:"sal",g:"salt (Latin <i>sal</i>)",y:["salary","saline","salad"],n:"salute",o:"<i>Salute</i> comes from Latin <i>salus</i>, health. A salad was salted greens."},
- {r:"bell",g:"war (Latin <i>bellum</i>)",y:["belligerent","rebel","bellicose"],n:"belly",o:"<i>Belly</i> comes from Old English <i>belg</i>, a bag. A rebel made war again."}
+ {r:"bell",g:"war (Latin <i>bellum</i>)",y:["belligerent","rebel","bellicose"],n:"belly",o:"<i>Belly</i> comes from Old English <i>belg</i>, a bag. A rebel made war again."},
+ // ---- Added 14 Dec 2026: first plays 25 Dec ----
+ {r:"nat",g:"born (Latin <i>nasci</i>)",y:["nativity","natal","nation"],n:"natter",o:"<i>Natter</i> is an imitative word, from the sound of chat. Happy Christmas."},
+ {r:"pac",g:"peace (Latin <i>pax</i>)",y:["pacify","Pacific","pacifist"],n:"pack",o:"<i>Pack</i> is Germanic, from Dutch or Low German. Magellan called the Pacific peaceful because it was calm."},
+ {r:"fest",g:"feast (Latin <i>festum</i>)",y:["festival","festive","festoon"],n:"fester",o:"<i>Fester</i> comes from Latin <i>fistula</i>, a pipe or ulcer."},
+ {r:"ign",g:"fire (Latin <i>ignis</i>)",y:["ignite","igneous","ignition"],n:"ignore",o:"<i>Ignore</i> is from Latin <i>ignorare</i>, not to know."},
+ {r:"grat",g:"pleasing, thankful (Latin <i>gratus</i>)",y:["grateful","gratitude","congratulate"],n:"grate",o:"A fireplace <i>grate</i> comes from Latin <i>cratis</i>, a hurdle."},
+ {r:"pan",g:"bread (Latin <i>panis</i>)",y:["companion","pantry","pannier"],n:"pancake",o:"A companion shares your bread. The pan in <i>pancake</i> is Old English <i>panne</i>."},
+ {r:"noct",g:"night (Latin <i>nox</i>)",y:["nocturnal","nocturne","equinoctial"],n:"noxious",o:"<i>Noxious</i> is from Latin <i>noxa</i>, harm."},
+ {r:"ang",g:"messenger (Greek <i>angelos</i>)",y:["angel","evangelist","archangel"],n:"angle",o:"<i>Angle</i> is from Latin <i>angulus</i>, a corner."},
+ {r:"dom",g:"house, lord (Latin <i>domus</i>, <i>dominus</i>)",y:["domestic","dominate","dome"],n:"freedom",o:"The -dom of <i>freedom</i> is Old English <i>dōm</i>, a state or judgement, as in <i>kingdom</i>."},
+ {r:"corp",g:"body (Latin <i>corpus</i>)",y:["corpse","corporal","incorporate"],n:"scorpion",o:"<i>Scorpion</i> comes from Greek <i>skorpios</i>."},
+ {r:"greg",g:"flock (Latin <i>grex</i>)",y:["gregarious","congregation","segregate"],n:"Gregory",o:"<i>Gregory</i> is Greek <i>Gregorios</i>, ‘watchful’."},
+ {r:"pod",g:"foot (Greek <i>pous</i>)",y:["tripod","podium","podiatrist"],n:"podcast",o:"<i>Podcast</i> is iPod plus broadcast. No feet involved."},
+ {r:"fid",g:"faith, trust (Latin <i>fides</i>)",y:["fidelity","confide","infidel"],n:"fiddle",o:"<i>Fiddle</i> is Old English <i>fiþele</i>, perhaps from Medieval Latin <i>vitula</i>."},
+ {r:"mal",g:"bad (Latin <i>malus</i>)",y:["malice","malady","malfunction"],n:"mall",o:"A shopping <i>mall</i> is named after the Mall in London, an alley for the game pall-mall."},
+ {r:"lingu",g:"tongue (Latin <i>lingua</i>)",y:["linguist","bilingual","linguine"],n:"linger",o:"<i>Linger</i> is from Old English <i>lengan</i>, to lengthen. Linguine are ‘little tongues’."},
+ {r:"mus",g:"the Muses (Greek <i>Mousa</i>)",y:["music","museum","Muse"],n:"amuse",o:"<i>Amuse</i> is from French <i>muser</i>, to stare or idle about. Museums were places of the Muses."},
+ {r:"reg",g:"to rule (Latin <i>regere</i>)",y:["regal","regent","region"],n:"regret",o:"<i>Regret</i> is from Old French <i>regreter</i>, probably Germanic."},
+ {r:"temp",g:"time (Latin <i>tempus</i>)",y:["temporary","contemporary","tempo"],n:"temple",o:"<i>Temple</i> is from Latin <i>templum</i>, a holy space."},
+ {r:"voc",g:"voice, to call (Latin <i>vox</i>, <i>vocare</i>)",y:["vocal","vocation","advocate"],n:"avocado",o:"<i>Avocado</i> comes from Nahuatl <i>ahuacatl</i>, via Spanish."},
+ {r:"nom",g:"name (Latin <i>nomen</i>)",y:["nominate","nominal","denomination"],n:"nomad",o:"<i>Nomad</i> is from Greek <i>nomas</i>, roaming for pasture."},
+ {r:"luc",g:"light (Latin <i>lux</i>, <i>lucere</i>)",y:["lucid","translucent","elucidate"],n:"luck",o:"<i>Luck</i> came from Dutch or Low German <i>luk</i>."}
 ];
 
 // Round 4 · Long-lost twins. w = the word, a = its twin (same ancestor, different route), f = three unrelated words, o = the story.
@@ -251,7 +317,29 @@ const TWINS = [
  {w:"dauphin",a:"dolphin",f:["duffel","dolmen","dolly"],o:"The French king's heir was the <i>dauphin</i>, from a family whose badge was a dolphin."},
  {w:"onion",a:"union",f:["opinion","minion","bunion"],o:"Both from Latin <i>unio</i>, oneness: an onion grows as a single bulb."},
  {w:"mint",a:"money",f:["mind","minute","mince"],o:"Both from Latin <i>moneta</i>. Rome's mint was in the temple of Juno Moneta."},
- {w:"frenzy",a:"frantic",f:["French","fringe","friend"],o:"Both from Greek <i>phrenitis</i>, inflammation of the brain."}
+ {w:"frenzy",a:"frantic",f:["French","fringe","friend"],o:"Both from Greek <i>phrenitis</i>, inflammation of the brain."},
+ // ---- Added 14 Dec 2026: first plays 25 Dec ----
+ {w:"Noel",a:"natal",f:["novel","nail","nasal"],o:"Both from Latin <i>natalis</i>, ‘of birth’. French Noël is the birthday. Happy Christmas."},
+ {w:"pilgrim",a:"peregrine",f:["pillar","program","penguin"],o:"Both from Latin <i>peregrinus</i>, a foreigner or traveller. The falcon was caught on its travels."},
+ {w:"cross",a:"crux",f:["cress","crust","crow"],o:"<i>Cross</i> came from Latin <i>crux</i> via Old Irish and Old Norse."},
+ {w:"jealous",a:"zealous",f:["jewel","zany","jolly"],o:"Both from Greek <i>zēlos</i>, eager rivalry."},
+ {w:"lobster",a:"locust",f:["lobby","lotus","lollipop"],o:"Latin <i>locusta</i> meant both: Old English turned it into <i>loppestre</i>."},
+ {w:"tulip",a:"turban",f:["turnip","tureen","tunic"],o:"Both from Turkish <i>tülbend</i>. The flower looks like a turban."},
+ {w:"chapter",a:"capital",f:["chapel","chaplain","capture"],o:"Both from Latin <i>caput</i>, head: a chapter is a little head, a heading."},
+ {w:"amiable",a:"amicable",f:["amble","amenable","ample"],o:"Both from Latin <i>amicabilis</i>, friendly. One came via French, one straight from Latin."},
+ {w:"dungeon",a:"dominion",f:["dune","dudgeon","pigeon"],o:"The donjon was the lord's tower, from Latin <i>dominionem</i>. Prisons were kept below it."},
+ {w:"costume",a:"custom",f:["cost","coastal","costly"],o:"Both from Latin <i>consuetudinem</i>, habit. A costume was the custom of a time and place."},
+ {w:"chance",a:"cadence",f:["chant","cadet","chalice"],o:"Both from Latin <i>cadere</i>, to fall: how the dice fall, and how a voice falls."},
+ {w:"minster",a:"monastery",f:["monster","minister","mister"],o:"Both from Latin <i>monasterium</i>. York Minster, Westminster."},
+ {w:"sir",a:"senior",f:["sore","stir","seminar"],o:"Sir is from sire, from Latin <i>senior</i>, older."},
+ {w:"tavern",a:"tabernacle",f:["table","tablet","turbine"],o:"Latin <i>taberna</i>, a hut or shop; <i>tabernaculum</i>, a little tent."},
+ {w:"kennel",a:"canine",f:["kernel","channel","cannon"],o:"Both from Latin <i>canis</i>, dog."},
+ {w:"Advent",a:"venue",f:["vend","vein","veneer"],o:"Both from Latin <i>venire</i>, to come. Advent is the coming."},
+ {w:"parable",a:"parole",f:["parasol","payroll","barrel"],o:"Both from Latin <i>parabola</i>, a comparison or saying. Parole is your word of honour."},
+ {w:"lens",a:"lentil",f:["lend","lent","lengthen"],o:"Latin <i>lens</i> was a lentil. Glass lenses are lentil-shaped."},
+ {w:"muscle",a:"mussel",f:["muzzle","musket","muster"],o:"Both from Latin <i>musculus</i>, little mouse. A flexed muscle looks like a mouse under the skin."},
+ {w:"reward",a:"regard",f:["record","rewind","reword"],o:"Both from Old French <i>regarder</i>, to take notice. Reward came via Norman French <i>rewarder</i>."},
+ {w:"probe",a:"prove",f:["prone","robe","proud"],o:"Both from Latin <i>probare</i>, to test."}
 ];
 
 // ---- Special days ----
