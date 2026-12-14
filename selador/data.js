@@ -131,7 +131,7 @@ const DAYS = [
     {k:"Animal noises abroad", q:"In Hindi, a dog says…", o:["bhau bhau","wan wan","gav gav","guau guau"], why:"Wan wan is Japanese, gav gav Russian, guau guau Spanish."},
     {k:"Sound devices", q:"The consonants m, n and ng are called nasals because…", o:["air comes out through the nose","they're hard to say","they're always at the end","they're quiet"], why:"Pinch your nose and try saying 'morning'."},
     {k:"Beautiful words", q:"Susurrus means…", o:["a whispering, rustling sound","a gentle breeze","a sleepy feeling","a soft light"], why:"Latin for a whisper or hum. It sounds like what it means."} ],
-  [ {k:"Sound and feeling", q:"Fizzle, sizzle, drizzle, frizzle. The -izzle ending often suggests…", o:["small hissing or spattering sounds","cold","fast movement","sleep"], why:"Bacon in the pan and rain on the window. Merry Christmas Eve-Eve."},
+  [ {k:"Sound and feeling", q:"Fizzle, sizzle, drizzle, frizzle. The -izzle ending often suggests…", o:["small hissing or spattering sounds","cold","fast movement","sleep"], why:"Bacon in the pan, rain on the window, and the odd damp firework tonight."},
     {k:"Bouba or kiki?", q:"Japanese 'pyon pyon' describes…", o:["hopping","crying","snoring","shivering"], why:"Rabbits and frogs go pyon pyon."},
     {k:"Animal noises abroad", q:"In Polish, a duck says…", o:["kwa kwa","coin coin","quack quack","pak pak"], why:"Coin coin is French. Polish is close to English quack."},
     {k:"Sound devices", q:"p, b and m are called bilabials because…", o:["they use both lips","they come in pairs","they're said twice","they're loud"], why:"Bi-, two, and labia, lips."},
