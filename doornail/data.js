@@ -187,5 +187,41 @@ const DAYS = [
   [ {t:"boss", q:"It has teeth but never bites, and it gets the knots out of your morning.", o:["a comb","a fork","a key","a brush"], why:"A comb: teeth, but a gentle nature."},
     {t:"boss", q:"It has a head and a foot but no body, and you spend a third of your life on it.", o:["a bed","a bench","a ladder","a page"], why:"The head of the bed and the foot of the bed: a body you lie on."},
     {t:"boss", q:"“Love is a smoke made with the fume of sighs”", o:["love","grief","a fire","a dream"], why:"Shakespeare, Romeo and Juliet: Romeo explains love itself, in metaphor."},
-    {t:"boss", q:"It arrives at midnight to cheers and bangs, carrying twelve empty chapters.", o:["the new year","a newspaper","a firework","a postman"], why:"The new year: twelve months to fill. Happy New Year from Doornail."} ]
+    {t:"boss", q:"It arrives at midnight to cheers and bangs, carrying twelve empty chapters.", o:["the new year","a newspaper","a firework","a postman"], why:"The new year: twelve months to fill. Happy New Year from Doornail."} ],
+  // ===== Week 6 (first plays 28 Dec 2026) =====
+  // Mon
+  [ {t:"sim", q:"as smooth as ___", o:["silk","glass","butter","velvet"], why:"Smooth as silk, the fabric everyone wanted to touch."},
+    {t:"cls", q:"The wind was a wolf at the door.", a:"Metaphor", why:"No like or as: the wind is called a wolf."},
+    {t:"mix", q:"We'll have to nip it in the bud before the horse bolts.", o:["Nip it in the bud","Shut the stable door after the horse has bolted","Bite the bullet","Let the cat out of the bag"], a:["Nip it in the bud","Shut the stable door after the horse has bolted"], why:"A gardener and a stable hand, both arriving at once."},
+    {t:"hid", q:"Which phrase about tiredness hides a metaphor?", o:["running on empty","very tired","exhausted","weary"], why:"Running on empty: like a car with no petrol."} ],
+  // Tue
+  [ {t:"sim", q:"as sharp as a ___", o:["tack","spoon","pillow","sponge"], why:"Sharp as a tack is the American favourite; needle and razor work too. All are used for clever people."},
+    {t:"cls", q:"Snow fell softly on the hills.", a:"Neither", why:"Plain description: no comparison at all."},
+    {t:"mix", q:"That's a whole new kettle of worms.", o:["A different kettle of fish","A can of worms","Small fry","A storm in a teacup"], a:["A different kettle of fish","A can of worms"], why:"A different matter, and a nasty one to open."},
+    {t:"hid", q:"Which word for money is secretly a metaphor?", o:["nest egg","savings","funds","cash"], why:"A nest egg was a real or fake egg left in a nest to coax a hen to lay more there."} ],
+  // Wed
+  [ {t:"sim", q:"as stiff as a ___", o:["board","jelly","rubber","string"], why:"Stiff as a board, or as a poker, the fireside iron."},
+    {t:"poet", q:"“The fog comes / on little cat feet.”", o:["Carl Sandburg","Robert Frost","Emily Dickinson","Walt Whitman"], why:"Carl Sandburg, Fog (1916): the fog is a cat, without a like or an as."},
+    {t:"mix", q:"It's a double-edged sword of Damocles.", o:["A double-edged sword","The sword of Damocles","Cross swords","Fall on your sword"], a:["A double-edged sword","The sword of Damocles"], why:"One cuts both ways; the other hangs over your head by a hair."},
+    {t:"hid", q:"Which word for a traffic hold-up is secretly a metaphor?", o:["bottleneck","junction","queue","delay"], why:"A narrow neck makes the liquid slow down, just like the road."} ],
+  // Thu
+  [ {t:"sim", q:"as sober as a ___", o:["judge","saint","vicar","monk"], why:"Judges were expected to be serious and solemn. Fitting for New Year's Eve, or not."},
+    {t:"cls", q:"The year flew by.", a:"Metaphor", why:"Years can't fly: the year is pictured as a bird."},
+    {t:"mix", q:"It's time to ring in the new leaf.", o:["Ring in the New Year","Turn over a new leaf","Ring the changes","Make a fresh start"], a:["Ring in the New Year","Turn over a new leaf"], why:"Bells and a fresh page, all at midnight."},
+    {t:"hid", q:"Which phrase for a fresh start is secretly a metaphor?", o:["a clean slate","a beginning","a restart","a new start"], why:"Pubs and schools once kept accounts and sums on slates, wiped clean to start again."} ],
+  // Fri
+  [ {t:"sim", q:"as clear as ___", o:["crystal","porridge","treacle","pea soup"], why:"Clear as crystal, as day, or as a bell for a sound. Happy New Year."},
+    {t:"poet", q:"“No man is an island, entire of itself”", o:["John Donne","John Milton","George Herbert","Andrew Marvell"], why:"John Donne, in his Devotions (1624). A metaphor so good it became a proverb."},
+    {t:"mix", q:"Don't look a gift horse in the bag.", o:["Don't look a gift horse in the mouth","Let the cat out of the bag","A pig in a poke","Hold your horses"], a:["Don't look a gift horse in the mouth","Let the cat out of the bag"], why:"Checking a horse's teeth tells you its age. A cat in a bag is a secret."},
+    {t:"hid", q:"Which word for top quality is secretly a metaphor?", o:["first-rate","excellent","superb","great"], why:"The navy rated warships by size: a first-rate ship was the biggest."} ],
+  // Sat
+  [ {t:"sim", q:"as tough as ___", o:["old boots","butter","jelly","silk"], why:"Tough as old boots: worn, scuffed and still going."},
+    {t:"cls", q:"She has a heart of gold.", a:"Metaphor", why:"Her heart isn't really gold: it's precious and good."},
+    {t:"mix", q:"That's water off a duck's back under the bridge.", o:["Water off a duck's back","Water under the bridge","Like a duck to water","Still waters run deep"], a:["Water off a duck's back","Water under the bridge"], why:"One shrugs it off; the other has already forgotten it."},
+    {t:"hid", q:"Which river word is secretly a metaphor?", o:["mouth","end","source","length"], why:"Where the river opens into the sea, as if it were speaking."} ],
+  // Sun
+  [ {t:"boss", q:"It has a neck but no head, and it wears a cap.", o:["a bottle","a giraffe","a shirt","a guitar"], why:"A bottle. Guitars have heads; giraffes have heads and no caps."},
+    {t:"boss", q:"It has eyes but cannot see, and it grows in the dark under the ground.", o:["a potato","a needle","a storm","a mole"], why:"A potato's eyes are the buds that sprout."},
+    {t:"boss", q:"“The moon was a ghostly galleon tossed upon cloudy seas”", o:["the moon","a ship","a ghost","the sea"], why:"Alfred Noyes, The Highwayman (1906): the clouds are waves and the moon sails through them."},
+    {t:"boss", q:"It has leaves but no branches, and a spine but no bones.", o:["a book","a cactus","a fish","a tree"], why:"A book: leaves of paper and a spine to hold them."} ]
 ];
