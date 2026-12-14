@@ -151,5 +151,41 @@ const DAYS = [
     {t:"boss",q:"It runs but never walks, has a mouth but never talks, and has a bed but never sleeps.",o:["a river","a road","a clock","a train"],why:"An old riddle. A river runs, has a mouth at the sea, and lies in its bed."},
     {t:"boss",q:"Overnight a white sheet is laid over the whole county, deep enough to swallow your boots. By noon the sun has started folding it away.",o:["snow","frost","fog","a cloud"],why:"Deep enough to swallow boots: frost is only a thin coat."},
     {t:"boss",q:"Every December a green guest comes in from the cold. It is dressed in lights and jewels, admired for a fortnight, then put out bare in January.",o:["a Christmas tree","a snowman","a robin","holly"],why:"Comes indoors, dressed in lights and baubles, out in January: the Christmas tree."}
-  ]
+  ],
+  // ===== Week 5 (first plays 21 Dec 2026) =====
+  // Mon
+  [ {t:"sim", q:"as light as a ___", o:["feather","cloud","leaf","bubble"], why:"Feathers have stood for lightness for centuries, which is why we're still tickled by a featherweight."},
+    {t:"cls", q:"The traffic was a nightmare.", a:"Metaphor", why:"No like or as: it says the traffic was a nightmare, not that it was like one."},
+    {t:"mix", q:"We'll just have to bite the bullet and run with it.", o:["Bite the bullet","Run with it","Jump the gun","Take the plunge"], a:["Bite the bullet","Run with it"], why:"Two ways of saying get on with it, fused into one very uncomfortable jog."},
+    {t:"hid", q:"Which word is secretly a metaphor?", o:["bookworm","library","novel","author"], why:"A bookworm is a real grub that eats its way through paper. Keen readers were named after it."} ],
+  // Tue
+  [ {t:"sim", q:"as hard as ___", o:["nails","bricks","stone","iron"], why:"Hard as nails described things first, then tough people."},
+    {t:"cls", q:"The baby slept like a log.", a:"Simile", why:"Like gives it away: the baby isn't a log, it sleeps like one."},
+    {t:"mix", q:"He's skating on thin ice by the skin of his teeth.", o:["Skating on thin ice","By the skin of your teeth","Cut to the chase","Hit the ground running"], a:["Skating on thin ice","By the skin of your teeth"], why:"One danger, one narrow escape. He'll need both."},
+    {t:"hid", q:"Which word is secretly a metaphor when you use it of a mountain?", o:["foot","summit","slope","ridge"], why:"The foot of a mountain borrows from the body. Summit is from Latin summum, the highest point."} ],
+  // Wed
+  [ {t:"sim", q:"as safe as ___", o:["houses","castles","banks","churches"], why:"Safe as houses, from the 1800s. Nobody is quite sure why houses, though the railways and banks of the time were anything but safe."},
+    {t:"poet", q:"“My love is like to ice, and I to fire”", o:["Edmund Spenser","William Shakespeare","Philip Sidney","John Donne"], why:"Spenser, Amoretti 30 (1595). The puzzle of the sonnet: why doesn't her ice melt, or his fire go out?"},
+    {t:"mix", q:"That's the pot calling the kettle the black sheep.", o:["The pot calling the kettle black","The black sheep of the family","Out of the frying pan","A storm in a teacup"], a:["The pot calling the kettle black","The black sheep of the family"], why:"Two black things that wandered into the same sentence."},
+    {t:"hid", q:"Which word for a computer problem is secretly a metaphor?", o:["bug","error","fault","failure"], why:"Engineers called glitches bugs long before computers. Thomas Edison was using the word in 1878."} ],
+  // Thu
+  [ {t:"sim", q:"as white as ___", o:["snow","milk","chalk","paper"], why:"In the King James Bible, Isaiah promises sins that “shall be as white as snow”."},
+    {t:"cls", q:"The Christmas tree was a tower of light.", a:"Metaphor", why:"It doesn't say like a tower: it says the tree was one."},
+    {t:"mix", q:"You've opened a can of worms out of the bag.", o:["Open a can of worms","Let the cat out of the bag","Spill the beans","Rock the boat"], a:["Open a can of worms","Let the cat out of the bag"], why:"Two ways of letting a secret loose. Mind the worms."},
+    {t:"hid", q:"Which weather phrase is secretly a metaphor?", o:["a blanket of snow","snowfall","sleet","hail"], why:"Snow lies over the land like a blanket. The others just describe what falls."} ],
+  // Fri
+  [ {t:"sim", q:"as warm as ___", o:["toast","tea","soup","an oven"], why:"Warm as toast, from the days when toast was made at the fire."},
+    {t:"poet", q:"“Bright star, would I were stedfast as thou art”", o:["John Keats","Percy Bysshe Shelley","Lord Byron","William Wordsworth"], why:"Keats, in one of his last sonnets, wishing he could be as constant as a star."},
+    {t:"mix", q:"The proof of the pudding is in the over-egging.", o:["The proof of the pudding is in the eating","Over-egg the pudding","Too many cooks spoil the broth","Bring home the bacon"], a:["The proof of the pudding is in the eating","Over-egg the pudding"], why:"One pudding is tested by eating it, the other is ruined by trying too hard. Very Christmas Day."},
+    {t:"hid", q:"Which of these is secretly a metaphor?", o:["the heart of the matter","the main point","the subject","the topic"], why:"The heart is the centre of the body, so it became the centre of an argument too."} ],
+  // Sat
+  [ {t:"sim", q:"as cold as ___", o:["ice","frost","steel","winter"], why:"Cold as ice: about the oldest simile there is."},
+    {t:"cls", q:"The old car was as slow as a snail.", a:"Simile", why:"As slow as: comparing, not claiming the car is a snail."},
+    {t:"mix", q:"We're all singing from the same page.", o:["Singing from the same hymn sheet","On the same page","Read between the lines","Turn over a new leaf"], a:["Singing from the same hymn sheet","On the same page"], why:"Two ways of saying we agree, which, ironically, don't."},
+    {t:"hid", q:"Which word for a crowd is secretly a metaphor?", o:["a sea of faces","a crowd","an audience","a group"], why:"So many faces they look like waves stretching away."} ],
+  // Sun
+  [ {t:"boss", q:"It has teeth but never bites, and it gets the knots out of your morning.", o:["a comb","a fork","a key","a brush"], why:"A comb: teeth, but a gentle nature."},
+    {t:"boss", q:"It has a head and a foot but no body, and you spend a third of your life on it.", o:["a bed","a bench","a ladder","a page"], why:"The head of the bed and the foot of the bed: a body you lie on."},
+    {t:"boss", q:"“Love is a smoke made with the fume of sighs”", o:["love","grief","a fire","a dream"], why:"Shakespeare, Romeo and Juliet: Romeo explains love itself, in metaphor."},
+    {t:"boss", q:"It arrives at midnight to cheers and bangs, carrying twelve empty chapters.", o:["the new year","a newspaper","a firework","a postman"], why:"The new year: twelve months to fill. Happy New Year from Doornail."} ]
 ];
