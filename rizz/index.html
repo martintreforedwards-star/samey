@@ -144,12 +144,17 @@ const T={
 const PLAY_ORDER=['spell','mean','blend','trick','use','source','older','fake','when','translate'];   // easier rounds first
 const CYCLE=['mean','blend','when','use','spell','fake','trick','older','source'];
 const isSunday=n=>dayDate(n).getUTCDay()===0;
+// Lists grew on 15 Dec 2026. Days before then keep the list lengths they were played with, so the archive doesn't change;
+// from 15 Dec each grown list carries on from its first new item, then cycles through the whole list.
+const NEWFROM=Math.round((Date.UTC(2026,11,15)-START)/864e5);
+const OLDLEN={mean:33,when:36,fake:27,blend:31,trick:28,source:28,older:25,use:26,spell:31,translate:15};
 function plan(n){
-  let p=0;const seen={};let today=null;
+  let p=0;const seen={},base={};let today=null;
   for(let d=0;d<=n;d++){
     const take=isSunday(d)?4:5,keys=[];
     for(let i=0;i<take;i++)keys.push(CYCLE[(p+i)%CYCLE.length]);
     p+=take;if(isSunday(d))keys.push('translate');
+    if(d===NEWFROM)Object.assign(base,seen);
     if(d===n)today=keys.map(k=>({k,c:seen[k]||0}));
     keys.forEach(k=>seen[k]=(seen[k]||0)+1);
   }
@@ -157,8 +162,8 @@ function plan(n){
   const used=new Set(),norm=s=>String(s).toLowerCase().replace(/[^a-z0-9]/g,'');
   const wordsOf=(k,it)=>k==='fake'?[...it.r.map(x=>x[0]),it.k[0]]:k==='translate'?[]:[it.w];
   return today.sort((x,y)=>PLAY_ORDER.indexOf(x.k)-PLAY_ORDER.indexOf(y.k)).map(({k,c})=>{
-    const L=T[k].list;let it=L[c%L.length];
-    for(let j=1;j<L.length&&wordsOf(k,it).some(w=>used.has(norm(w)));j++)it=L[(c+j)%L.length];
+    const L=T[k].list,M=n<NEWFROM?OLDLEN[k]:L.length,i0=n<NEWFROM||L.length===OLDLEN[k]?c%M:(OLDLEN[k]+c-(base[k]||0))%M;let it=L[i0];
+    for(let j=1;j<M&&wordsOf(k,it).some(w=>used.has(norm(w)));j++)it=L[(i0+j)%M];
     wordsOf(k,it).forEach(w=>used.add(norm(w)));
     return{key:k,...T[k],it};
   });
