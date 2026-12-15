@@ -55,6 +55,10 @@ const DAYS = [
     "why": "A loyal sign. Highworth, in Wiltshire, had one in Victorian times."
    }
   ],
+  "spares": [
+   "Crown",
+   "Bull"
+  ],
   "real": [
    {
     "w": [
@@ -62,6 +66,69 @@ const DAYS = [
      "Cock"
     ],
     "name": "The Cock and Anchor"
+   },
+   {
+    "w": [
+     "Compasses",
+     "Crown"
+    ],
+    "name": "The Crown and Compasses"
+   },
+   {
+    "w": [
+     "Bull",
+     "Cock"
+    ],
+    "name": "The Cock and Bull"
+   },
+   {
+    "w": [
+     "Anchor",
+     "Crown"
+    ],
+    "name": "The Crown and Anchor"
+   },
+   {
+    "w": [
+     "Crown",
+     "Thistle"
+    ],
+    "name": "The Crown and Thistle"
+   },
+   {
+    "w": [
+     "Crown",
+     "Hand"
+    ],
+    "name": "The Hand and Crown"
+   },
+   {
+    "w": [
+     "Crown",
+     "Rose"
+    ],
+    "name": "The Rose and Crown"
+   },
+   {
+    "w": [
+     "Bull",
+     "Dog"
+    ],
+    "name": "The Dog and Bull"
+   },
+   {
+    "w": [
+     "Crown",
+     "Shears"
+    ],
+    "name": "The Crown and Shears"
+   },
+   {
+    "w": [
+     "Anchor",
+     "Bull"
+    ],
+    "name": "The Bull and Anchor"
    }
   ],
   "name": {
@@ -128,13 +195,31 @@ const DAYS = [
     "why": "Named for duck-baiting, a cruel sport in which dogs chased ducks on a pond."
    }
   ],
+  "spares": [
+   "Lion",
+   "Bell"
+  ],
   "real": [
    {
     "w": [
-     "Crown",
-     "Fox"
+     "Bell",
+     "Dog"
     ],
-    "name": "The Fox and Crown"
+    "name": "The Dog and Bell"
+   },
+   {
+    "w": [
+     "Fiddle",
+     "Lion"
+    ],
+    "name": "The Lion and Fiddle"
+   },
+   {
+    "w": [
+     "Bell",
+     "Crown"
+    ],
+    "name": "The Bell and Crown"
    },
    {
     "w": [
@@ -145,10 +230,45 @@ const DAYS = [
    },
    {
     "w": [
+     "Bell",
+     "Coach"
+    ],
+    "name": "The Coach and Bell"
+   },
+   {
+    "w": [
+     "Crown",
+     "Fox"
+    ],
+    "name": "The Fox and Crown"
+   },
+   {
+    "w": [
      "Dog",
      "Fox"
     ],
     "name": "The Dog and Fox"
+   },
+   {
+    "w": [
+     "Crown",
+     "Lion"
+    ],
+    "name": "The Lion and Crown"
+   },
+   {
+    "w": [
+     "Lamb",
+     "Lion"
+    ],
+    "name": "The Lion and Lamb"
+   },
+   {
+    "w": [
+     "Cat",
+     "Lion"
+    ],
+    "name": "The Cat and Lion"
    }
   ],
   "name": {
@@ -215,13 +335,38 @@ const DAYS = [
     "why": "A sign that cricket was played nearby."
    }
   ],
+  "spares": [
+   "Castle",
+   "Fox"
+  ],
   "real": [
    {
     "w": [
-     "Harrow",
-     "Horse"
+     "Castle",
+     "Crown"
     ],
-    "name": "The Horse and Harrow"
+    "name": "The Crown and Castle"
+   },
+   {
+    "w": [
+     "Crown",
+     "Fox"
+    ],
+    "name": "The Fox and Crown"
+   },
+   {
+    "w": [
+     "Castle",
+     "Plough"
+    ],
+    "name": "The Castle and Plough"
+   },
+   {
+    "w": [
+     "Anchor",
+     "Fox"
+    ],
+    "name": "The Fox and Anchor"
    },
    {
     "w": [
@@ -232,10 +377,10 @@ const DAYS = [
    },
    {
     "w": [
-     "Anchor",
-     "Bull"
+     "Hare",
+     "Lamb"
     ],
-    "name": "The Bull and Anchor"
+    "name": "The Lamb and Hare"
    },
    {
     "w": [
@@ -246,10 +391,52 @@ const DAYS = [
    },
    {
     "w": [
-     "Hare",
-     "Lamb"
+     "Anchor",
+     "Bull"
     ],
-    "name": "The Lamb and Hare"
+    "name": "The Bull and Anchor"
+   },
+   {
+    "w": [
+     "Harrow",
+     "Horse"
+    ],
+    "name": "The Horse and Harrow"
+   },
+   {
+    "w": [
+     "Anchor",
+     "Castle"
+    ],
+    "name": "The Castle and Anchor"
+   },
+   {
+    "w": [
+     "Ball",
+     "Fox"
+    ],
+    "name": "The Fox and Ball"
+   },
+   {
+    "w": [
+     "Fox",
+     "Hounds"
+    ],
+    "name": "The Fox and Hounds"
+   },
+   {
+    "w": [
+     "Ball",
+     "Castle"
+    ],
+    "name": "The Castle and Ball"
+   },
+   {
+    "w": [
+     "Castle",
+     "Lion"
+    ],
+    "name": "The Lion and Castle"
    }
   ],
   "name": {
@@ -316,7 +503,18 @@ const DAYS = [
     "why": "Kentish Town's Bull and Gate, recorded in Victorian times as Camden Town."
    }
   ],
+  "spares": [
+   "Anchor",
+   "Swan"
+  ],
   "real": [
+   {
+    "w": [
+     "Bell",
+     "Swan"
+    ],
+    "name": "The Bell and Swan"
+   },
    {
     "w": [
      "Bell",
@@ -326,10 +524,52 @@ const DAYS = [
    },
    {
     "w": [
+     "Anchor",
+     "Bell"
+    ],
+    "name": "The Bell and Anchor"
+   },
+   {
+    "w": [
+     "Anchor",
+     "Bull"
+    ],
+    "name": "The Bull and Anchor"
+   },
+   {
+    "w": [
      "Crown",
      "Lion"
     ],
     "name": "The Lion and Crown"
+   },
+   {
+    "w": [
+     "Lion",
+     "Swan"
+    ],
+    "name": "The Lion and Swan"
+   },
+   {
+    "w": [
+     "Anchor",
+     "Star"
+    ],
+    "name": "The Star and Anchor"
+   },
+   {
+    "w": [
+     "Anchor",
+     "Crown"
+    ],
+    "name": "The Crown and Anchor"
+   },
+   {
+    "w": [
+     "Bull",
+     "Swan"
+    ],
+    "name": "The Bull and Swan"
    }
   ],
   "name": {
@@ -396,20 +636,17 @@ const DAYS = [
     "why": "Wetherspoon pubs named after Somerset Maugham's 1919 novel."
    }
   ],
+  "spares": [
+   "Cock",
+   "Ball"
+  ],
   "real": [
    {
     "w": [
-     "Crown",
-     "Grapes"
+     "Castle",
+     "Ship"
     ],
-    "name": "The Crown and Grapes"
-   },
-   {
-    "w": [
-     "Anchor",
-     "Crown"
-    ],
-    "name": "The Crown and Anchor"
+    "name": "The Ship and Castle"
    },
    {
     "w": [
@@ -417,13 +654,6 @@ const DAYS = [
      "Crown"
     ],
     "name": "The Crown and Castle"
-   },
-   {
-    "w": [
-     "Castle",
-     "Ship"
-    ],
-    "name": "The Ship and Castle"
    },
    {
     "w": [
@@ -435,16 +665,30 @@ const DAYS = [
    {
     "w": [
      "Anchor",
-     "Castle"
+     "Grapes"
     ],
-    "name": "The Castle and Anchor"
+    "name": "The Grapes and Anchor"
    },
    {
     "w": [
      "Anchor",
+     "Crown"
+    ],
+    "name": "The Crown and Anchor"
+   },
+   {
+    "w": [
+     "Cock",
+     "Hoop"
+    ],
+    "name": "The Cock and Hoop"
+   },
+   {
+    "w": [
+     "Crown",
      "Grapes"
     ],
-    "name": "The Grapes and Anchor"
+    "name": "The Crown and Grapes"
    },
    {
     "w": [
@@ -452,6 +696,41 @@ const DAYS = [
      "Grapes"
     ],
     "name": "The Fox and Grapes"
+   },
+   {
+    "w": [
+     "Anchor",
+     "Cock"
+    ],
+    "name": "The Cock and Anchor"
+   },
+   {
+    "w": [
+     "Anchor",
+     "Castle"
+    ],
+    "name": "The Castle and Anchor"
+   },
+   {
+    "w": [
+     "Ball",
+     "Fox"
+    ],
+    "name": "The Fox and Ball"
+   },
+   {
+    "w": [
+     "Ball",
+     "Castle"
+    ],
+    "name": "The Castle and Ball"
+   },
+   {
+    "w": [
+     "Castle",
+     "Cock"
+    ],
+    "name": "The Cock and Castle"
    }
   ],
   "name": {
@@ -518,13 +797,45 @@ const DAYS = [
     "why": "The riverside pub at Pin Mill, on the Orwell in Suffolk. A butt is a flatfish."
    }
   ],
+  "spares": [
+   "Duck",
+   "Hounds"
+  ],
   "real": [
+   {
+    "w": [
+     "Dog",
+     "Duck"
+    ],
+    "name": "The Dog and Duck"
+   },
+   {
+    "w": [
+     "Duck",
+     "Fox"
+    ],
+    "name": "The Fox and Duck"
+   },
+   {
+    "w": [
+     "Fox",
+     "Hounds"
+    ],
+    "name": "The Fox and Hounds"
+   },
    {
     "w": [
      "Dog",
      "Fox"
     ],
     "name": "The Dog and Fox"
+   },
+   {
+    "w": [
+     "Hare",
+     "Hounds"
+    ],
+    "name": "The Hare and Hounds"
    }
   ],
   "name": {
@@ -712,7 +1023,18 @@ const DAYS = [
     "why": "Two things to drink from."
    }
   ],
+  "spares": [
+   "Barrel",
+   "Dolphin"
+  ],
   "real": [
+   {
+    "w": [
+     "Dolphin",
+     "Horse"
+    ],
+    "name": "The Horse and Dolphin"
+   },
    {
     "w": [
      "Crown",
@@ -722,10 +1044,31 @@ const DAYS = [
    },
    {
     "w": [
+     "Barrel",
+     "Grapes"
+    ],
+    "name": "The Barrel and Grapes"
+   },
+   {
+    "w": [
+     "Crown",
+     "Dolphin"
+    ],
+    "name": "The Crown and Dolphin"
+   },
+   {
+    "w": [
      "Crown",
      "Fox"
     ],
     "name": "The Fox and Crown"
+   },
+   {
+    "w": [
+     "Barrel",
+     "Fox"
+    ],
+    "name": "The Fox and Barrel"
    }
   ],
   "name": {
@@ -793,7 +1136,39 @@ const DAYS = [
     "why": "As in a cock-and-bull story. A Victorian collection records one."
    }
   ],
+  "spares": [
+   "Gate",
+   "Acorn"
+  ],
   "real": [
+   {
+    "w": [
+     "Anchor",
+     "Cock"
+    ],
+    "name": "The Cock and Anchor"
+   },
+   {
+    "w": [
+     "Acorn",
+     "Oak"
+    ],
+    "name": "The Oak and Acorn"
+   },
+   {
+    "w": [
+     "Gate",
+     "George"
+    ],
+    "name": "The George and Gate"
+   },
+   {
+    "w": [
+     "Bull",
+     "Gate"
+    ],
+    "name": "The Bull and Gate"
+   },
    {
     "w": [
      "Bull",
@@ -807,13 +1182,6 @@ const DAYS = [
      "Bull"
     ],
     "name": "The Bull and Anchor"
-   },
-   {
-    "w": [
-     "Anchor",
-     "Cock"
-    ],
-    "name": "The Cock and Anchor"
    }
   ],
   "name": {
@@ -880,7 +1248,39 @@ const DAYS = [
     "why": "A sign that cricket was played nearby."
    }
   ],
+  "spares": [
+   "Dog",
+   "Grapes"
+  ],
   "real": [
+   {
+    "w": [
+     "Crown",
+     "Grapes"
+    ],
+    "name": "The Crown and Grapes"
+   },
+   {
+    "w": [
+     "Crown",
+     "Fox"
+    ],
+    "name": "The Fox and Crown"
+   },
+   {
+    "w": [
+     "Dog",
+     "Fox"
+    ],
+    "name": "The Dog and Fox"
+   },
+   {
+    "w": [
+     "Fox",
+     "Grapes"
+    ],
+    "name": "The Fox and Grapes"
+   },
    {
     "w": [
      "Ball",
@@ -890,10 +1290,10 @@ const DAYS = [
    },
    {
     "w": [
-     "Crown",
-     "Fox"
+     "Bull",
+     "Dog"
     ],
-    "name": "The Fox and Crown"
+    "name": "The Dog and Bull"
    }
   ],
   "name": {
@@ -961,6 +1361,10 @@ const DAYS = [
     "why": "A becket is a spade for cutting peat in the Fens. Chatteris has one."
    }
   ],
+  "spares": [
+   "Falcon",
+   "Horns"
+  ],
   "real": [
    {
     "w": [
@@ -971,10 +1375,38 @@ const DAYS = [
    },
    {
     "w": [
+     "Bell",
+     "Horns"
+    ],
+    "name": "The Bell and Horns"
+   },
+   {
+    "w": [
      "Castle",
      "Crown"
     ],
     "name": "The Crown and Castle"
+   },
+   {
+    "w": [
+     "Crown",
+     "Horns"
+    ],
+    "name": "The Crown and Horns"
+   },
+   {
+    "w": [
+     "Crown",
+     "Falcon"
+    ],
+    "name": "The Crown and Falcon"
+   },
+   {
+    "w": [
+     "Castle",
+     "Falcon"
+    ],
+    "name": "The Castle and Falcon"
    },
    {
     "w": [
@@ -1055,7 +1487,18 @@ const DAYS = [
     "why": "Snape's, near the Maltings in Suffolk."
    }
   ],
+  "spares": [
+   "Glove",
+   "Magpie"
+  ],
   "real": [
+   {
+    "w": [
+     "Crown",
+     "Glove"
+    ],
+    "name": "The Crown and Glove"
+   },
    {
     "w": [
      "Lamb",
@@ -1065,24 +1508,10 @@ const DAYS = [
    },
    {
     "w": [
-     "Cock",
-     "Lion"
-    ],
-    "name": "The Cock and Lion"
-   },
-   {
-    "w": [
      "Anchor",
      "Star"
     ],
     "name": "The Star and Anchor"
-   },
-   {
-    "w": [
-     "Compasses",
-     "Crown"
-    ],
-    "name": "The Crown and Compasses"
    },
    {
     "w": [
@@ -1100,6 +1529,13 @@ const DAYS = [
    },
    {
     "w": [
+     "Crown",
+     "Shears"
+    ],
+    "name": "The Crown and Shears"
+   },
+   {
+    "w": [
      "Anchor",
      "Cock"
     ],
@@ -1107,10 +1543,38 @@ const DAYS = [
    },
    {
     "w": [
-     "Crown",
-     "Shears"
+     "Cock",
+     "Magpie"
     ],
-    "name": "The Crown and Shears"
+    "name": "The Cock and Magpie"
+   },
+   {
+    "w": [
+     "Cock",
+     "Lion"
+    ],
+    "name": "The Cock and Lion"
+   },
+   {
+    "w": [
+     "Compasses",
+     "Crown"
+    ],
+    "name": "The Crown and Compasses"
+   },
+   {
+    "w": [
+     "Glove",
+     "Hand"
+    ],
+    "name": "The Hand and Glove"
+   },
+   {
+    "w": [
+     "Crown",
+     "Magpie"
+    ],
+    "name": "The Magpie and Crown"
    }
   ],
   "name": {
@@ -1177,7 +1641,39 @@ const DAYS = [
     "why": "The two beasts holding up the royal coat of arms."
    }
   ],
+  "spares": [
+   "Fiddle",
+   "Lamb"
+  ],
   "real": [
+   {
+    "w": [
+     "Cat",
+     "Fiddle"
+    ],
+    "name": "The Cat and Fiddle"
+   },
+   {
+    "w": [
+     "Fiddle",
+     "Lion"
+    ],
+    "name": "The Lion and Fiddle"
+   },
+   {
+    "w": [
+     "Hare",
+     "Lamb"
+    ],
+    "name": "The Lamb and Hare"
+   },
+   {
+    "w": [
+     "Lamb",
+     "Lion"
+    ],
+    "name": "The Lion and Lamb"
+   },
    {
     "w": [
      "Cat",

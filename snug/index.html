@@ -31,6 +31,7 @@ h1 svg{width:30px;height:30px;vertical-align:-5px;margin-right:6px}
 .tag{font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);font-weight:600}
 .kind{font-weight:700;color:var(--accent);font-size:15px;margin:10px 0 6px}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px}
+.grid.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .grid button{min-height:58px;border:1.5px solid var(--line);border-radius:12px;background:var(--chip);font:700 15px/1.15 var(--head);padding:4px 2px;overflow-wrap:anywhere;color:var(--ink)}
 .grid button[aria-pressed="true"]{background:var(--sel);border-color:var(--accent)}
 .grid button.shake{animation:shake .35s}
@@ -118,7 +119,8 @@ const save=()=>store.set(SKEY,st);
 const tagLine=()=>`${isTest?'Test · ':''}No. ${N+1} · ${fmt(N,{weekday:'short',day:'numeric',month:'short'})}`;
 const pints=()=>{$('#pts').innerHTML=`<span aria-label="${LIVES-st.miss} goes left">${'🍺'.repeat(Math.max(0,LIVES-st.miss))}${'<span style="opacity:.25">🍺</span>'.repeat(Math.min(LIVES,st.miss))}</span>`};
 const howBoard=`<details class="ex"><summary>How to play</summary><ol class="how">
-  <li>Pair the sixteen words into <b>eight real pubs</b>, like The Rose and Crown. Tap two words to pair them.</li>
+  <li>Pair the words into <b>eight real pubs</b>, like The Rose and Crown. Tap two words to pair them.</li>
+  <li>There are eighteen words, so <b>two are spares</b> left at the bar. They look as if they belong.</li>
   <li>Some words fit more than one real pub. If you find a real pub that isn't one of today's eight, it costs nothing, but you'll need another home for those words.</li>
   <li>A pairing that isn't a pub costs a pint. Lose three and it's last orders.</li>
   <li>Then a bonus: work out where a one-off pub is from its name. On Sundays the board is a pub crawl.</li></ol></details>`;
@@ -129,7 +131,7 @@ const howCrawl=`<details class="ex"><summary>How to play the Sunday crawl</summa
 let msg='';
 
 // ---------- the board ----------
-const TILES=D.type==='board'?seeded(D.pairs.flatMap(p=>[p.a,p.b]),N*7919+17):[];
+const TILES=D.type==='board'?seeded([...D.pairs.flatMap(p=>[p.a,p.b]),...(D.spares||[])],N*7919+17):[];
 let sel=null;
 function boardOver(){return st.found.length===8||st.miss>=LIVES}
 function board(){
@@ -139,7 +141,7 @@ function board(){
   app.innerHTML=`<div class="card">
     <div class="tag">${tagLine()} · ${st.found.length} of 8 pubs</div>
     ${!st.found.length&&!st.miss?howBoard:''}
-    <div class="grid" role="group" aria-label="Words">${left.map(t=>`<button data-t="${esc(t)}" aria-pressed="${sel===t}">${esc(t)}</button>`).join('')}</div>
+    <div class="grid g3" role="group" aria-label="Words">${left.map(t=>`<button data-t="${esc(t)}" aria-pressed="${sel===t}">${esc(t)}</button>`).join('')}</div>
     <p class="msg" role="status">${msg||'Tap two words to make a pub.'}</p>
     ${st.found.length?`<ul class="found">${st.found.map(i=>`<li>${esc(D.pairs[i].name)}</li>`).join('')}</ul>`:''}
   </div>`;
@@ -151,14 +153,14 @@ function tap(t,btn){
   if(sel===t){sel=null;return board()}
   const a=sel,b=t;sel=null;
   const i=D.pairs.findIndex(p=>same(a,b,p.a,p.b));
-  if(i>=0){st.found.push(i);msg=`<b class="g">${esc(D.pairs[i].name)}.</b> ${esc(D.pairs[i].why)}`}
+  if(i>=0){st.found.push(i);msg=`<b class="g">${esc(D.pairs[i].name)}.</b> ${esc(D.pairs[i].why)}`+(st.found.length===8&&D.spares?` <b class="a">Left at the bar: ${esc(D.spares.join(' and '))}.</b>`:'')}
   else{
     const r=D.real.find(x=>same(a,b,x.w[0],x.w[1]));
     if(r){if(!st.real.includes(r.name))st.real.push(r.name);msg=`<b class="a">${esc(r.name)} is real</b>, but it isn't one of today's eight. No charge.`}
     else{st.miss++;msg=`<b class="r">No pub called The ${esc(a)} and ${esc(b)} that we know of.</b> ${st.miss>=LIVES?'Last orders.':'Know one? Tell the noticeboard when you finish.'}`}
   }
   save();
-  if(boardOver()){st.stage='name';save();setTimeout(()=>{msg='';nameRound()},st.found.length===8?1400:1800)}
+  if(boardOver()){st.stage='name';save();setTimeout(()=>{msg='';nameRound()},st.found.length===8?2600:1800)}
   board();
   if(i<0&&!D.real.find(x=>same(a,b,x.w[0],x.w[1]))){const el=app.querySelector(`.grid button[data-t="${CSS.escape(b)}"]`);if(el){el.classList.add('shake')}}
 }
@@ -228,7 +230,7 @@ function end(){
   const share=`Snug No. ${N+1}${D.type==='crawl'?' · Sunday crawl':''}\n${top}\n${line2}\n${t}/10 ${rank(t)}\nYour round: https://samey.uk/snug/ #sameyuk`;
   let recap='';
   if(D.type==='board'){
-    recap=`<ul class="recap">${D.pairs.map((p,i)=>`<li>${st.found.includes(i)?'🍺':'⬜'} <span class="a">${esc(p.name)}</span><br><span class="muted">${esc(p.why)}</span></li>`).join('')}</ul>
+    recap=`${D.spares?`<p class="muted" style="margin:8px 0 0"><b>Left at the bar:</b> ${esc(D.spares.join(' and '))}</p>`:''}<ul class="recap">${D.pairs.map((p,i)=>`<li>${st.found.includes(i)?'🍺':'⬜'} <span class="a">${esc(p.name)}</span><br><span class="muted">${esc(p.why)}</span></li>`).join('')}</ul>
     ${D.real.length?`<p class="muted" style="margin-top:10px"><b>Real pubs hiding in today's words:</b> ${D.real.map(r=>esc(r.name)).join(', ')}.</p>`:''}`;
   }else{
     const r=routes();

@@ -200,6 +200,39 @@ NAMES = {
 NAME_ORDER = ["ingoldsby","hornby","cushing","segrave","phillips","scotts","moon",
               "eagle","wells","hope","lloyd","brodrick","chimneys","foxanchor"]
 
+# ---- spare words: two per board that make real pubs with some tiles but belong to none of today's ----
+FAMILIAR = """Crown Anchor Bell Fox Lion Swan Castle Star Horse Dog Bull Ship Lamb Hare Cock Rose Plough Grapes Compasses
+Bottle Glass Barrel Shears Feathers Hat Boot Key Duck Goose Pheasant Magpie Punchbowl Woolpack Wheatsheaf Mitre Harp
+Sceptre Thistle Horns Gate Sun Oak Ivy Unicorn Dragon Angel Eagle Hounds Horses Groom Fiddle Flag Harrow Ball Hope
+Chequers Falcon Trumpet Dolphin Leek Cushion Glove Hammer Partridge Gun Chickens Lobster Eel Pike Sail Hops Malt Acorn""".split()
+def perfect(tiles, edges):
+    tiles = list(tiles)
+    if not tiles: return 1
+    a = tiles[0]; n = 0
+    for b in tiles[1:]:
+        if frozenset((a, b)) in edges:
+            n += perfect([t for t in tiles if t not in (a, b)], edges)
+    return n
+def eight_matchings(tiles, edges):
+    return sum(perfect([t for t in tiles if t not in s], edges) for s in itertools.combinations(tiles, 2))
+def choose_spares(b, seed):
+    tiles = [w for k in b for w in k.split()]
+    cands = [w.lower() for w in FAMILIAR if w.lower() not in tiles]
+    def tempt(w): return sum(1 for t in tiles if frozenset((w, t)) in KN)
+    cands = sorted((w for w in cands if tempt(w) >= 1), key=lambda w: (-tempt(w), w))
+    best = None
+    for x, y in itertools.combinations(cands, 2):
+        if frozenset((x, y)) in KN: continue
+        # Each spare makes a real pub with at least one of today's words, so it looks as if it belongs.
+        # Pairing it is answered "real, but not one of today's", like any other trap.
+        # tempting, but spread out: a word already used as a spare loses points each time
+        score = min(tempt(x), 3) + min(tempt(y), 3) - 4 * (USED.get(x, 0) + USED.get(y, 0))
+        if best is None or score > best[0]: best = (score, [x, y])
+    assert best, ("no spares found", b)
+    for w in best[1]: USED[w] = USED.get(w, 0) + 1
+    return best[1]
+USED = {}
+
 DAYS_OUT = []
 for wk, boards in enumerate((W1, W2)):
     for d in range(7):
@@ -210,11 +243,14 @@ for wk, boards in enumerate((W1, W2)):
             # the name round mustn't give away a pair on the same day's board
             for k in b:
                 assert P[k][0].lower() not in nm["pub"].lower(), (wk, d, k)
+            spares = choose_spares(b, wk * 7 + d)
+            tiles = tiles + spares
+            print(f"week {wk+1} day {d+1}: spares {spares}")
             pairs = [dict(a=k.split()[0].capitalize(), b=k.split()[1].capitalize(), name=P[k][0], why=P[k][1]) for k in b]
             edges = {e for e in KN if all(x in tiles for x in e)}
             sol = {frozenset(k.split()) for k in b}
             real = [dict(w=sorted(x.capitalize() for x in e), name="The " + KN[e]) for e in edges if e not in sol]
-            DAYS_OUT.append(dict(type="board", pairs=pairs, real=real, name=nm))
+            DAYS_OUT.append(dict(type="board", pairs=pairs, spares=[w.capitalize() for w in spares], real=real, name=nm))
         else:
             c = CRAWLS[wk]
             words = [c["start"]] + c["pool"] + [c["end"]]
