@@ -5,7 +5,7 @@
 //  t:'pool'   five items, each answered from the same list of options (opts). once:true = each option is used up when played.
 //             drift:true = the items are one story, revealed a sentence at a time.
 //  t:'clues'  one hidden word, five clues, hardest first. accept = spellings that count. Each wrong guess costs a point.
-//  t:'splice' pairs = two halves of a genre name; real = other real genres hiding in the tiles (no charge); bonus = last question.
+//  t:'splice' pairs = two halves of a genre name; real = other real genres hiding in the tiles (no charge; check only one full matching exists); bonus = last question.
 
 const BADGE=["Insult","Badge"], FAKE=["Real","Invented"];
 
@@ -37,15 +37,20 @@ const DAYS = [
     {q:"Shoegaze",a:"Insult",why:"The British music press was mocking bands who stood still and stared down, usually at their effects pedals."}
    ]},
   // Thu
-  {t:'splice',k:"Genre splice",intro:"Join the halves to make five genres. Each slip costs a point.",
+  {t:'splice',k:"Genre splice",intro:"Join the halves to make five genres. Some fit more than one way, but only one way uses them all.",
    pairs:[
-    ["Penny","dreadful","Cheap Victorian serials full of highwaymen and murder, at a penny a part."],
     ["Horse","opera","An old nickname for a western. Soap opera and space opera followed the same pattern."],
-    ["Bodice","ripper","A steamy historical romance. Usually not what its authors call it."],
+    ["Space","western","Frontier towns, outlaws and showdowns, on other planets."],
+    ["Folk","horror","Old customs, lonely villages and outsiders who should have gone home. The Wicker Man is the classic."],
     ["Magic","realism","First used of German painting, by the critic Franz Roh in 1925, long before it was used of Latin American novels."],
-    ["Tear","jerker","A story built to make you cry."]],
-   real:[["Magic","opera","Magic opera","a real genre, in German Zauberoper. Mozart's The Magic Flute is close kin"]],
-   bonus:{q:"Which of the five is a western?",o:["Horse opera","Penny dreadful","Bodice ripper","Magic realism","Tear jerker"],why:"Horses, and plenty of drama."}},
+    ["Tartan","noir","Scottish crime fiction. The American writer James Ellroy usually gets the credit for the name."]],
+   real:[
+    ["Space","opera","Space opera","real: big, starry adventure stories"],
+    ["Space","horror","Space horror","real: think of the film Alien"],
+    ["Folk","opera","Folk opera","real: it's what Gershwin called Porgy and Bess"],
+    ["Folk","noir","Folk noir","real: dark, brooding folk music"],
+    ["Magic","opera","Magic opera","real: Zauberoper in German, and close kin to The Magic Flute"]],
+   bonus:{q:"Which of the five began as a joke name for an ordinary cowboy film?",o:["Horse opera","Space western","Folk horror","Magic realism","Tartan noir"],why:"The space western borrows the cowboys. The horse opera simply is one."}},
   // Fri
   {t:'pool',k:"Real or invented?",intro:"Some of these genres exist. Some we made up.",
    opts:FAKE,
@@ -109,15 +114,21 @@ const DAYS = [
     {q:"The Decadents",a:"Insult",why:"French critics meant it as abuse. The writers liked it so much that by 1886 there was a magazine called Le Décadent."}
    ]},
   // Thu
-  {t:'splice',k:"Genre splice",intro:"Join the halves to make five genres. Each slip costs a point.",
+  {t:'splice',k:"Genre splice",intro:"Join the halves to make five genres. Some fit more than one way, but only one way uses them all.",
    pairs:[
-    ["Space","opera","Coined as an insult in 1941, by the writer Wilson Tucker, for hackneyed spaceship yarns."],
-    ["Spaghetti","western","Westerns made by Italian directors, many of them filmed in Spain."],
-    ["Steam","punk","The writer K. W. Jeter suggested it in 1987, as a joke on cyberpunk."],
-    ["Tartan","noir","Scottish crime fiction. The American writer James Ellroy usually gets the credit for the name."],
-    ["Screwball","comedy","Fast-talking 1930s Hollywood comedy, in which love makes everyone behave oddly."]],
-   real:[["Space","western","Space western","a real genre, with frontier towns on other planets"]],
-   bonus:{q:"Which of the five shares its name with a baseball pitch?",o:["Screwball comedy","Space opera","Spaghetti western","Steam punk","Tartan noir"],why:"A screwball curves the opposite way from what you'd expect. By the 1930s it was also slang for an eccentric."}},
+    ["Steam","punk","The writer K. W. Jeter suggested it in 1987, as a joke on cyberpunk.","Steampunk"],
+    ["Slapstick","comedy","Custard pies and falling over."],
+    ["Body","horror","The terror is your own flesh, changing. David Cronenberg's The Fly is the classic."],
+    ["Romantic","fiction","Love stories in print. Britain's Romantic Novelists' Association was founded in 1960."],
+    ["Gothic","romance","Castles, secrets and a heroine in danger. 'Romance' first meant a tale of wonders, not a love story."]],
+   real:[
+    ["Romantic","comedy","Romantic comedy","real, of course, and usually cut down to romcom"],
+    ["Gothic","fiction","Gothic fiction","real: the family name for the whole haunted lot"],
+    ["Gothic","horror","Gothic horror","real: Dracula and friends"],
+    ["Gothic","comedy","Gothic comedy","real: cobwebs, played for laughs"],
+    ["Gothic","punk","Gothic punk","real: where punk put on its black eyeliner"],
+    ["Slapstick","horror","Slapstick horror","real, and also known as splatstick"]],
+   bonus:{q:"Which of the five is named after a stage prop?",o:["Slapstick comedy","Steampunk","Body horror","Romantic fiction","Gothic romance"],why:"A slapstick was two flat pieces of wood that clapped together, so a stage blow sounded far worse than it was."}},
   // Fri
   {t:'pool',k:"Real or invented?",intro:"Some of these genres exist. Some we made up.",
    opts:FAKE,

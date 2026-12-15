@@ -126,7 +126,7 @@ const app=$('#app');
 
 function seeded(arr,seed){const a=[...arr];let s=seed;for(let i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;const j=Math.floor(s/233280*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 const cap=s=>s[0].toUpperCase()+s.slice(1);
-const splicePair=p=>p[0]+' '+p[1];
+const splicePair=p=>p[3]||p[0]+' '+p[1];
 
 // picks = answers given so far; miss = slips in the splice; found = pairs joined; done = finished
 let st=store.get(SKEY)||{picks:[],at:0,miss:0,found:[],real:[],bonus:null,done:false};
@@ -202,7 +202,7 @@ function splice(){
   app.innerHTML=`<div class="card">
     ${head(all?'last question':`${st.found.length} of 5`,!st.found.length&&!st.miss)}
     ${all?'':`<p class="intro">${esc(D.intro)}</p><div class="halves">${col(LEFT,'l',0)}${col(RIGHT,'r',1)}</div>`}
-    <p class="msg" role="status">${msg||(all?'':'Tap one from each side.')}</p>
+    <p class="msg" role="status">${msg||(all?'':'Tap one from each side. Each slip costs a point.')}</p>
     ${st.found.length?`<ul class="found">${st.found.map(i=>`<li>${esc(splicePair(D.pairs[i]))}</li>`).join('')}</ul>`:''}
     ${all?`<p class="q">${esc(D.bonus.q)}</p><div class="opts">${BOPTS.map(o=>`<button data-o="${esc(o)}" class="${b?(o===D.bonus.o[0]?'ok':o===b?'no':''):''}"${b?' disabled':''}>${esc(o)}</button>`).join('')}</div>`:''}
     ${b?`<p class="why" role="status">${ok?'<b class="g">Spot on.</b>':`<b class="r">Not quite: it's ${esc(D.bonus.o[0].toLowerCase())}.</b>`} ${esc(D.bonus.why)}</p><div class="btns"><button class="primary" id="nx">See how you did</button></div>`:''}
@@ -217,7 +217,7 @@ function join(){
   if(i>=0){st.found.push(i);msg=`<b class="g">${esc(splicePair(D.pairs[i]))}.</b> ${esc(D.pairs[i][2])}`}
   else{
     const x=D.real.find(p=>p[0]===l&&p[1]===r);
-    if(x)msg=`<b class="a">${esc(x[2])}</b> is ${esc(x[3])}. It isn't one of today's five, so no charge.`;
+    if(x)msg=`<b class="a">${esc(x[2])}</b> is ${esc(x[3])}. But it isn't one of today's five. No charge.`;
     else{st.miss=Math.min(5,st.miss+1);msg=`<b class="r">No ${esc(l.toLowerCase()+' '+r)} that we know of.</b>`}
   }
   save();
