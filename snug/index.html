@@ -251,7 +251,7 @@ function end(){
   <div id="wall" style="margin-top:14px"></div>
   <div class="xg" data-sy-cards></div>`;
   $('#share').onclick=()=>{if(navigator.share){navigator.share({text:share}).catch(()=>{});return}try{navigator.clipboard.writeText(share).then(()=>{$('#share').textContent='Copied'})}catch(e){}};
-  if(window.SameyWall&&!isTest)SameyWall.mount('#wall',{page:'snug/'+keyOf(N),title:'The Snug noticeboard',prompt:"Know a real pub made from today's words that we missed? Or a story about one of today's? Say where it is.",placeholder:"There's a Fox and Anchor in…",empty:'Nothing on the board yet. Be the first.'});
+  if(window.SameyWall)SameyWall.mount('#wall',{page:isTest?'test':'snug/'+keyOf(N),title:isTest?'The Snug noticeboard (test board)':'The Snug noticeboard',prompt:"Know a real pub made from today's words that we missed? Or a story about one of today's? Say where it is.",placeholder:"There's a Fox and Anchor in…",empty:'Nothing on the board yet. Be the first.'});
 }
 
 function go(){
