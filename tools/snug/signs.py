@@ -114,3 +114,35 @@ SIGNS = {
      f'<path d="M240 160q22 18 10 52" stroke="{D}" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M240 160q22 18 10 52" stroke="#8f8f8f" stroke-width="8" fill="none" stroke-linecap="round"/>'
      f'<path d="M210 132q-22 6-14 34 12 4 22-6z" fill="#a3a3a3" stroke="{D}" stroke-width="2.5"/><circle cx="230" cy="142" r="3" fill="{D}"/>')),
 }
+
+SIGNS["lamb flag"] = dict(
+   pub="The Lamb and Flag",
+   o=["The Lamb and Flag", "The Lamb and Lion", "The Flag", "The Shepherd and Flock"],
+   hint="A holy lamb carrying a banner.",
+   why="The Lamb of God with a banner, a sign traced back to the Crusades. Oxford's Lamb and Flag is a famous one.",
+   svg=frame(
+     f'<path d="M206 72V200" stroke="{D}" stroke-width="5"/>'
+     f'<path d="M208 74h52v36h-52z" fill="{WHITE}" stroke="{D}" stroke-width="2.5"/><path d="M226 74v36M208 90h52" stroke="{RED}" stroke-width="7"/>'
+     f'<g fill="{WHITE}" stroke="{D}" stroke-width="2.5">'
+     f'<circle cx="122" cy="168" r="20"/><circle cx="146" cy="160" r="22"/><circle cx="172" cy="166" r="20"/><circle cx="134" cy="184" r="18"/><circle cx="162" cy="186" r="18"/></g>'
+     f'<path d="M126 196v26M140 198v26M160 198v26M174 196v26" stroke="{D}" stroke-width="6" stroke-linecap="round"/>'
+     f'<ellipse cx="196" cy="150" rx="16" ry="13" fill="#f2e6cf" stroke="{D}" stroke-width="2.5"/>'
+     f'<path d="M184 142q-10-4-14 4" stroke="{D}" stroke-width="2.5" fill="#f2e6cf"/><circle cx="200" cy="147" r="2" fill="{D}"/>'
+     f'<circle cx="196" cy="150" r="24" fill="none" stroke="{GOLD}" stroke-width="2" stroke-dasharray="3 3"/>'))
+
+SIGNS["fox grapes"] = dict(
+   pub="The Fox and Grapes",
+   o=["The Fox and Grapes", "The Fox and Hounds", "The Hoop and Grapes", "The Bunch of Grapes"],
+   hint="Think of Aesop.",
+   why="Aesop's fox, who can't reach the grapes and decides they were sour anyway.",
+   svg=frame(
+     f'<path d="M150 66Q200 60 250 70" stroke="{BROWN}" stroke-width="6" fill="none"/><path d="M214 66l-6-10 12 2z" fill="{GREEN}"/><path d="M232 68l4-12 6 10z" fill="{GREEN}"/>'
+     f'<path d="M222 68v12" stroke="{BROWN}" stroke-width="3"/>'
+     + "".join(f'<circle cx="{x}" cy="{y}" r="7" fill="#6b3a8a" stroke="{D}" stroke-width="1.5"/>' for x, y in [(216,86),(228,86),(210,98),(222,98),(234,98),(216,110),(228,110),(222,121)]) +
+     f'<path d="M86 222q40 10 70-6l12-40q-6-26-30-30-30 4-40 34z" fill="#c8662a" stroke="{D}" stroke-width="3"/>'
+     f'<path d="M86 222q-30-4-26-30 14 10 32 6" fill="#c8662a" stroke="{D}" stroke-width="3"/><path d="M60 194q4 8 12 10" stroke="{WHITE}" stroke-width="5"/>'
+     f'<path d="M150 150q8-30 26-40 14-2 20 10 2 16-16 24z" fill="#c8662a" stroke="{D}" stroke-width="3"/>'
+     f'<path d="M168 112l-2-18 12 12zM186 112l8-14 2 16z" fill="#c8662a" stroke="{D}" stroke-width="2.5" stroke-linejoin="round"/>'
+     f'<path d="M194 124l10-4-6 8z" fill="{D}"/><circle cx="182" cy="118" r="2.4" fill="{D}"/>'
+     f'<path d="M156 140q10 6 20 0" stroke="{WHITE}" stroke-width="5" fill="none"/>'
+     f'<path d="M120 220v14M146 214v18" stroke="{D}" stroke-width="6" stroke-linecap="round"/>'))
