@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Wall test</title>
+<style>
+:root{--bg:#f6f4f1;--card:#fff;--ink:#222;--muted:#666;--line:#e3ddd6;--deep:#3b2a1a;--head:Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--bg:#141210;--card:#1f1c19;--ink:#eee;--muted:#aaa;--line:#3a342e;--deep:#f0d589}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+main{max-width:560px;margin:0 auto;padding:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+</style>
+</head>
+<body>
+<main>
+<h1 style="font-family:var(--head)">Wall test</h1>
+<p>An unlisted page for trying the noticeboard on the live site. Delete test posts from the admin page.</p>
+<div id="wall"></div>
+</main>
+<script src="/wall.js"></script>
+<script>SameyWall.mount('#wall', { page: 'test', title: 'Test noticeboard', prompt: 'Post anything to check it works.' })</script>
+</body>
+</html>
