@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Snug</title>
+<meta name="description" content="A daily pub-names puzzle. Pair sixteen words into eight real pubs, from the Rose and Crown to the Drum and Monkey, then work out where a one-off pub is from its name. Sunday is a pub crawl.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://samey.uk/snug/">
+<meta property="og:site_name" content="Snug">
+<meta property="og:title" content="Snug: a daily pub-names puzzle">
+<meta property="og:description" content="Pair the words into eight real pubs. Mind the traps.">
+<meta property="og:image" content="https://samey.uk/snug/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="/snug/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+:root{--bg:#faf6ef;--card:#fff;--ink:#22170e;--muted:#6b5a4a;--line:#eadfcf;--accent:#9a4f12;--deep:#3a2414;--good:#2b8a3e;--bad:#c92a2a;--goodbg:#ebfbee;--badbg:#fff0f0;--chip:#f4ebdc;--sel:#f6d58a;--head:"Bitter",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--bg:#15100b;--card:#211912;--ink:#f3eadf;--muted:#b4a28f;--line:#3d2f22;--accent:#f0a95a;--deep:#f0d589;--good:#8ce99a;--bad:#ff8787;--goodbg:#173022;--badbg:#3a1a1a;--chip:#2c2117;--sel:#6b4a12}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+main{max-width:480px;margin:0 auto;padding:16px 16px 40px;min-height:100vh}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+h1{font-family:var(--head);font-weight:700;font-size:30px;margin:0;line-height:1}
+h1 svg{width:30px;height:30px;vertical-align:-5px;margin-right:6px}
+.pts{font-size:20px;letter-spacing:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.tag{font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);font-weight:600}
+.kind{font-weight:700;color:var(--accent);font-size:15px;margin:10px 0 6px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px}
+.grid button{min-height:58px;border:1.5px solid var(--line);border-radius:12px;background:var(--chip);font:700 15px/1.15 var(--head);padding:4px 2px;overflow-wrap:anywhere;color:var(--ink)}
+.grid button[aria-pressed="true"]{background:var(--sel);border-color:var(--accent)}
+.grid button.shake{animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media (prefers-reduced-motion:reduce){.grid button.shake{animation:none}}
+.msg{min-height:3.2em;margin:12px 0 0;font-size:15.5px;line-height:1.45}
+.msg b.g{color:var(--good)}.msg b.r{color:var(--bad)}.msg b.a{color:var(--accent)}
+.found{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.found li{background:var(--goodbg);color:var(--good);border-radius:999px;padding:4px 10px;font:700 14px var(--head)}
+.found li.gave{background:var(--chip);color:var(--muted)}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 4px;font:700 16px var(--head)}
+.chain span{background:var(--goodbg);color:var(--good);border-radius:999px;padding:4px 10px}
+.chain span.end{background:var(--chip);color:var(--accent);border:1.5px dashed var(--accent)}
+.chain i{font-style:normal;color:var(--muted)}
+.q{font-family:var(--head);font-size:23px;line-height:1.35;margin:6px 0 4px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 0}
+.opts.wide{grid-template-columns:1fr}
+.opts button{min-height:54px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);font:700 17px/1.2 var(--head);padding:8px;color:var(--ink)}
+.opts button.ok{border-color:var(--good);background:var(--goodbg);color:var(--good)}
+.opts button.no{border-color:var(--bad);background:var(--badbg);color:var(--bad)}
+button{font:inherit;color:inherit;cursor:pointer}
+button:disabled{cursor:default}
+button:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
+.btns{display:flex;gap:10px;margin-top:14px}
+.primary{flex:1;padding:14px;border:0;border-radius:12px;background:var(--deep);color:var(--bg);font-weight:700;min-height:50px}
+.ghost{padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);font-weight:600;font-size:15px}
+.why{margin:14px 0 0;font-size:16px;line-height:1.5}
+.why b.g{color:var(--good)}.why b.r{color:var(--bad)}
+.center{text-align:center}
+.rank{font-family:var(--head);font-weight:700;font-size:24px;margin:8px 0 4px;color:var(--accent)}
+.squares{font-size:22px;letter-spacing:2px;margin:6px 0 4px}
+.muted{color:var(--muted);font-size:15px}
+a{color:var(--accent)}
+.test{background:var(--chip);border-radius:10px;padding:8px 12px;font-size:14px;margin-bottom:12px}
+.ex{margin:10px 0 4px;font-size:15px}.ex summary{cursor:pointer;color:var(--accent);font-weight:600}
+.how{margin:8px 0 0;padding-left:20px;color:var(--muted)}
+.how li{margin:3px 0}
+.recap{list-style:none;padding:0;margin:8px 0 0}
+.recap li{border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.recap .a{font-family:var(--head);font-weight:700;color:var(--accent)}
+footer{margin-top:18px;text-align:center}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+</head>
+<body>
+<main>
+  <header><h1><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="12" fill="#3a2414"/><path d="M12 12v40M12 14h38" stroke="#c9a46a" stroke-width="3" stroke-linecap="round"/><path d="M22 14v6M44 14v6" stroke="#c9a46a" stroke-width="1.6"/><rect x="17" y="20" width="32" height="28" rx="3" fill="#f4ebdc" stroke="#e8b64c" stroke-width="2"/><path d="M27 27h11l-1.3 15.5a2 2 0 0 1-2 1.8h-4.4a2 2 0 0 1-2-1.8z" fill="#e8a33c"/><path d="M26.6 27c0-2.6 2.2-3.6 3.8-3 1-1.6 4-1.6 5 0 1.8-.5 3.3.8 3 3z" fill="#fff" stroke="#c9a46a" stroke-width=".8"/><path d="M38 30.5h2.2a2 2 0 0 1 2 2v3.2a2 2 0 0 1-2 2h-2.7" fill="none" stroke="#e8a33c" stroke-width="1.8"/></svg>Snug</h1><span class="pts" id="pts" aria-live="polite"></span></header>
+  <nav class="sy-bar" aria-label="Games"></nav>
+  <div id="test"></div>
+  <div id="app"></div>
+  <footer><p class="muted"><a href="/feedback/?game=snug">Send feedback</a> · <a href="/support/?game=snug">Support the games</a></p></footer>
+</main>
+<script src="data.js"></script>
+<script src="/wall.js"></script>
+<script>
+// ---- Which day is on screen ----
+// ?day=N plays Snug No. N; #test plays without saving.
+// Live from Wed 16 Dec 2026, which is No. 1. DAYS in data.js run Monday first,
+// so WD lines the boards up with the real weekday (harder boards later in the week; Sunday is the pub crawl).
+const START=Date.UTC(2026,11,16);
+const WD=(new Date(START).getUTCDay()+6)%7;
+const dayDate=n=>new Date(START+n*864e5);
+const fmt=(n,o)=>dayDate(n).toLocaleDateString('en-GB',Object.assign({timeZone:'UTC'},o));
+const keyOf=n=>{const d=dayDate(n);return d.getUTCFullYear()+'-'+String(d.getUTCMonth()+1).padStart(2,'0')+'-'+String(d.getUTCDate()).padStart(2,'0')};
+addEventListener('hashchange',()=>location.reload());
+const params=new URLSearchParams(location.search);
+const now=new Date();
+const TODAY=Math.max(0,Math.round((Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())-START)/864e5));
+const isTest=location.hash==='#test';
+const td=parseInt(params.get('day'),10);
+const N=Number.isInteger(td)&&td>=1?td-1:TODAY;
+const D=DAYS[(N+WD)%DAYS.length];
+const SKEY='snug-'+keyOf(N);
+const LIVES=3;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){if(isTest)return;try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const $=s=>document.querySelector(s);
+const app=$('#app');
+function seeded(arr,seed){const a=[...arr];let s=seed;for(let i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;const j=Math.floor(s/233280*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const same=(x,y,a,b)=>(x===a&&y===b)||(x===b&&y===a);
+
+let st=store.get(SKEY)||{found:[],miss:0,real:[],path:null,stage:'play',pick:null,hint:false,done:false};
+if(D.type==='crawl'&&!st.path)st.path=[D.start];
+const save=()=>store.set(SKEY,st);
+const tagLine=()=>`${isTest?'Test · ':''}No. ${N+1} · ${fmt(N,{weekday:'short',day:'numeric',month:'short'})}`;
+const pints=()=>{$('#pts').innerHTML=`<span aria-label="${LIVES-st.miss} goes left">${'🍺'.repeat(Math.max(0,LIVES-st.miss))}${'<span style="opacity:.25">🍺</span>'.repeat(Math.min(LIVES,st.miss))}</span>`};
+const howBoard=`<details class="ex"><summary>How to play</summary><ol class="how">
+  <li>Pair the sixteen words into <b>eight real pubs</b>, like The Rose and Crown. Tap two words to pair them.</li>
+  <li>Some words fit more than one real pub. If you find a real pub that isn't one of today's eight, it costs nothing, but you'll need another home for those words.</li>
+  <li>A pairing that isn't a pub costs a pint. Lose three and it's last orders.</li>
+  <li>Then a bonus: work out where a one-off pub is from its name. On Sundays the board is a pub crawl.</li></ol></details>`;
+const howCrawl=`<details class="ex"><summary>How to play the Sunday crawl</summary><ol class="how">
+  <li>Get from the first word to the last in exactly <b>${D.pubs||4} pubs</b>. Each step must make a real pub with the word before, like Rose → Crown for The Rose and Crown.</li>
+  <li>Any real route counts. A step that isn't a pub costs a pint, and so does arriving too early. Lose three and it's last orders.</li>
+  <li>Stuck in a dead end? Step back for free.</li></ol></details>`;
+let msg='';
+
+// ---------- the board ----------
+const TILES=D.type==='board'?seeded(D.pairs.flatMap(p=>[p.a,p.b]),N*7919+17):[];
+let sel=null;
+function boardOver(){return st.found.length===8||st.miss>=LIVES}
+function board(){
+  pints();
+  const used=new Set(st.found.flatMap(i=>[D.pairs[i].a,D.pairs[i].b]));
+  const left=TILES.filter(t=>!used.has(t));
+  app.innerHTML=`<div class="card">
+    <div class="tag">${tagLine()} · ${st.found.length} of 8 pubs</div>
+    ${!st.found.length&&!st.miss?howBoard:''}
+    <div class="grid" role="group" aria-label="Words">${left.map(t=>`<button data-t="${esc(t)}" aria-pressed="${sel===t}">${esc(t)}</button>`).join('')}</div>
+    <p class="msg" role="status">${msg||'Tap two words to make a pub.'}</p>
+    ${st.found.length?`<ul class="found">${st.found.map(i=>`<li>${esc(D.pairs[i].name)}</li>`).join('')}</ul>`:''}
+  </div>`;
+  app.querySelectorAll('.grid button').forEach(b=>b.onclick=()=>tap(b.dataset.t,b));
+}
+function tap(t,btn){
+  if(boardOver())return;
+  if(sel===null){sel=t;msg='';return board()}
+  if(sel===t){sel=null;return board()}
+  const a=sel,b=t;sel=null;
+  const i=D.pairs.findIndex(p=>same(a,b,p.a,p.b));
+  if(i>=0){st.found.push(i);msg=`<b class="g">${esc(D.pairs[i].name)}.</b> ${esc(D.pairs[i].why)}`}
+  else{
+    const r=D.real.find(x=>same(a,b,x.w[0],x.w[1]));
+    if(r){if(!st.real.includes(r.name))st.real.push(r.name);msg=`<b class="a">${esc(r.name)} is real</b>, but it isn't one of today's eight. No charge.`}
+    else{st.miss++;msg=`<b class="r">No pub called The ${esc(a)} and ${esc(b)} that we know of.</b> ${st.miss>=LIVES?'Last orders.':'Know one? Tell the noticeboard when you finish.'}`}
+  }
+  save();
+  if(boardOver()){st.stage='name';save();setTimeout(()=>{msg='';nameRound()},st.found.length===8?1400:1800)}
+  board();
+  if(i<0&&!D.real.find(x=>same(a,b,x.w[0],x.w[1]))){const el=app.querySelector(`.grid button[data-t="${CSS.escape(b)}"]`);if(el){el.classList.add('shake')}}
+}
+
+// ---------- the Sunday crawl ----------
+const linkFor=(a,b)=>D.links.find(x=>same(a,b,x.w[0],x.w[1]));
+function routes(){const out=[];const words=[...D.pool,D.end];(function walk(p){if(p.length===D.pubs+1){if(p[p.length-1]===D.end)out.push(p);return}
+  for(const w of words){if(p.includes(w))continue;if(w===D.end&&p.length!==D.pubs)continue;if(linkFor(p[p.length-1],w))walk([...p,w])}})([D.start]);return out}
+const crawlDone=()=>st.path[st.path.length-1]===D.end;
+const crawlOver=()=>crawlDone()||st.miss>=LIVES;
+function chain(path){return path.map((w,i)=>(i?`<i>→</i>`:'')+`<span>${esc(w)}</span>`).join('')+(path[path.length-1]!==D.end?`<i>…</i><span class="end">${esc(D.end)}</span>`:'')}
+function crawl(){
+  pints();
+  const pool=seeded(D.pool,N*7919+17);
+  const n=st.path.length-1;
+  app.innerHTML=`<div class="card">
+    <div class="tag">${tagLine()} · Sunday crawl · ${n} of ${D.pubs} pubs</div>
+    ${n===0&&!st.miss?howCrawl:''}
+    <div class="chain" aria-label="Your crawl so far">${chain(st.path)}</div>
+    <div class="grid" role="group" aria-label="Next stop">${[...pool,D.end].map(w=>`<button data-t="${esc(w)}"${st.path.includes(w)?' disabled style="opacity:.35"':''}>${esc(w)}</button>`).join('')}</div>
+    <p class="msg" role="status">${msg||`Start at the ${esc(D.start)}. Which word makes a pub with it?`}</p>
+    ${n>0&&!crawlOver()?`<div class="btns"><button class="ghost" id="back">Step back</button></div>`:''}
+  </div>`;
+  app.querySelectorAll('.grid button').forEach(b=>b.onclick=()=>step(b.dataset.t));
+  const bk=$('#back');if(bk)bk.onclick=()=>{st.path.pop();msg='';save();crawl()};
+}
+function step(w){
+  if(crawlOver())return;
+  const last=st.path[st.path.length-1],l=linkFor(last,w),n=st.path.length-1;
+  if(!l){st.miss++;msg=`<b class="r">No pub called The ${esc(last)} and ${esc(w)} that we know of.</b>${st.miss>=LIVES?' Last orders.':''}`}
+  else if(w===D.end&&n+1!==D.pubs){st.miss++;msg=`<b class="a">${esc(l.name)} is real</b>, but that's only ${n+1} pub${n?'s':''}. The crawl needs ${D.pubs}.${st.miss>=LIVES?' Last orders.':''}`}
+  else{st.path.push(w);msg=`<b class="g">${esc(l.name)}.</b>${w===D.end?' You made it.':''}`}
+  save();
+  if(crawlOver()){st.stage='name';save();setTimeout(()=>{msg='';nameRound()},1600)}
+  crawl();
+}
+
+// ---------- the name's the clue ----------
+const NR=D.name,NOPTS=seeded(NR.o,N*104729+3);
+function nameRound(){
+  pints();
+  const answered=st.pick!==null;
+  const ok=answered&&st.pick===NR.o[0];
+  app.innerHTML=`<div class="card">
+    <div class="tag">${tagLine()} · Bonus: the name's the clue</div>
+    <p class="q">${esc(NR.pub)}</p>
+    <p class="muted" style="margin:0">${esc(NR.ask||'Which town is it in?')}</p>
+    ${st.hint||answered?`<p class="why" style="margin-top:8px">💡 ${esc(NR.hint)}</p>`:`<div class="btns"><button class="ghost" id="hint">Need a clue? (costs a point)</button></div>`}
+    <div class="opts${NOPTS.some(o=>o.length>20)?' wide':''}">${NOPTS.map(o=>`<button data-o="${esc(o)}" class="${answered?(o===NR.o[0]?'ok':o===st.pick?'no':''):''}"${answered?' disabled':''}>${esc(o)}</button>`).join('')}</div>
+    ${answered?`<p class="why" role="status">${ok?'<b class="g">Spot on.</b>':`<b class="r">It's ${esc(NR.o[0])}.</b>`} ${esc(NR.why)}</p><div class="btns"><button class="primary" id="nx">See how you did</button></div>`:''}
+  </div>`;
+  const h=$('#hint');if(h)h.onclick=()=>{st.hint=true;save();nameRound()};
+  app.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{if(st.pick!==null)return;st.pick=b.dataset.o;save();nameRound();$('#nx').focus({preventScroll:true})});
+  if(answered)$('#nx').onclick=()=>{st.done=true;save();end()};
+}
+
+// ---------- the end ----------
+const mainPts=()=>D.type==='board'?st.found.length:(crawlDone()?8:0);
+const namePts=()=>st.pick===NR.o[0]?(st.hint?1:2):0;
+function rank(t){return t>=10?'Landlord of the Year':t>=9?'Landlord':t>=7?'Local legend':t>=5?'Regular':t>=3?'Lightweight':'Barred'}
+function end(){
+  const t=mainPts()+namePts();
+  $('#pts').textContent=t+'/10';
+  const top=D.type==='board'?'🍺'.repeat(st.found.length)+'⬜'.repeat(8-st.found.length):(crawlDone()?'🍺→'.repeat(D.pubs-1)+'🍺':'🍺→'.repeat(Math.max(0,st.path.length-2))+'🚫');
+  const line2=`${'❌'.repeat(st.miss)||'✨'} · 📍${namePts()?'✅':'❌'}${st.hint?'💡':''}`;
+  if(!isTest&&N===TODAY)(window.SameySetQ=window.SameySetQ||[]).push(['snug',t+'/10']);
+  const share=`Snug No. ${N+1}${D.type==='crawl'?' · Sunday crawl':''}\n${top}\n${line2}\n${t}/10 ${rank(t)}\nYour round: https://samey.uk/snug/ #sameyuk`;
+  let recap='';
+  if(D.type==='board'){
+    recap=`<ul class="recap">${D.pairs.map((p,i)=>`<li>${st.found.includes(i)?'🍺':'⬜'} <span class="a">${esc(p.name)}</span><br><span class="muted">${esc(p.why)}</span></li>`).join('')}</ul>
+    ${D.real.length?`<p class="muted" style="margin-top:10px"><b>Real pubs hiding in today's words:</b> ${D.real.map(r=>esc(r.name)).join(', ')}.</p>`:''}`;
+  }else{
+    const r=routes();
+    recap=`<p class="muted">${crawlDone()?'Your crawl':'One way round'}:</p><div class="chain">${chain(crawlDone()?st.path:r[0])}</div>
+    <ul class="recap">${(crawlDone()?st.path:r[0]).slice(1).map((w,i,arr)=>{const prev=i?arr[i-1]:D.start;return `<li><span class="a">${esc(linkFor(prev,w).name)}</span></li>`}).join('')}</ul>
+    ${r.length>1?`<p class="muted">There ${r.length===2?'was one other route':'were '+(r.length-1)+' other routes'} too.</p>`:''}`;
+  }
+  app.innerHTML=`<div class="card center">
+    <div class="tag">${tagLine()}</div>
+    <div class="rank">${t}/10 · ${rank(t)}</div>
+    <div class="squares" aria-hidden="true">${top}</div>
+    <p class="muted" style="margin:0">${line2}</p>
+    <div class="btns"><button class="primary" id="share">Share</button></div>
+    <p class="muted"><span data-next="Next Snug in {t}.">A new round tomorrow.</span></p>
+    <p class="muted">All the games are free and ad-free, made by one librarian in Canterbury. Enjoyed today's? <a href="https://ko-fi.com/playtheroute" target="_blank" rel="noopener" style="font-weight:700;white-space:nowrap">☕ Buy me a coffee</a></p>
+  </div>
+  <div class="card" style="margin-top:14px"><div class="tag">${D.type==='board'?"Today's eight":"Today's crawl"}</div>${recap}
+    <p class="muted" style="margin-top:8px">Think one of today's is wrong? <a href="/feedback/?game=snug&type=puzzle&puzzle=${encodeURIComponent('No. '+(N+1))}">Tell us</a>.</p>
+  </div>
+  <div id="wall" style="margin-top:14px"></div>
+  <div class="xg" data-sy-cards></div>`;
+  $('#share').onclick=()=>{if(navigator.share){navigator.share({text:share}).catch(()=>{});return}try{navigator.clipboard.writeText(share).then(()=>{$('#share').textContent='Copied'})}catch(e){}};
+  if(window.SameyWall&&!isTest)SameyWall.mount('#wall',{page:'snug/'+keyOf(N),title:'The Snug noticeboard',prompt:"Know a real pub made from today's words that we missed? Or a story about one of today's? Say where it is.",placeholder:"There's a Fox and Anchor in…",empty:'Nothing on the board yet. Be the first.'});
+}
+
+function go(){
+  if(st.done)return end();
+  if(st.stage==='name')return nameRound();
+  D.type==='board'?board():crawl();
+}
+if(isTest)$('#test').innerHTML=`<div class="test">Test mode: No. ${N+1} · results not saved · <a href="?day=${N+2}#test">Next day</a></div>`;
+go();
+</script>
+<script src="/daily.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "210d8562172a4416bc59877612814183"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
