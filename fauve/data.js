@@ -1,0 +1,151 @@
+// Fauve: a daily game about the words for genres, in art, books, film and music.
+// Named after les fauves, 'the wild beasts', a critic's insult that became the name of a movement.
+// One kind of puzzle a day, always out of five. DAYS run Monday first; WD in index.html lines them up with the real weekday.
+// Three shapes of puzzle:
+//  t:'pool'   five items, each answered from the same list of options (opts). once:true = each option is used up when played.
+//             drift:true = the items are one story, revealed a sentence at a time.
+//  t:'clues'  one hidden word, five clues, hardest first. accept = spellings that count. Each wrong guess costs a point.
+//  t:'splice' pairs = two halves of a genre name; real = other real genres hiding in the tiles (no charge); bonus = last question.
+
+const BADGE=["Insult","Badge"], FAKE=["Real","Invented"];
+
+const DAYS = [
+  // ===== Week 1 =====
+  // Mon
+  {t:'pool',k:"In the style of",intro:"Someone misses a train. Which genre is telling the story?",
+   opts:["Noir","Gothic","Kitchen sink","Regency romance","Epic fantasy","Western","Science fiction","Fairy tale"],once:true,
+   items:[
+    {q:"The 7.14 left without me. They always do. Her tail lights lied to me all the way down the line.",a:"Noir",why:"First person, world-weary, and even the train is a woman who did him wrong."},
+    {q:"'Missed it, then,' said Mam, not turning from the chip pan. 'Your dad missed his an' all.'",a:"Kitchen sink",why:"Ordinary homes, plain speech and small disappointments. The name comes from a 1954 article about painters such as John Bratby, who really did paint kitchen sinks."},
+    {q:"Miss Harcourt had missed the train, her aunt's good opinion and, she now perceived, Captain Lisle, who was standing directly behind her.",a:"Regency romance",why:"Manners, an aunt and a captain. Strictly, there were no trains to miss in Regency England, so she was very early indeed."},
+    {q:"No train has stopped here, sir, since the old Count died. And yet there were footprints on the platform, and they were wet.",a:"Gothic",why:"A dead count, a lonely place and something that shouldn't be there."},
+    {q:"Nine platforms had the kings of old, and from the ninth the Iron Wyrm was gone. 'Then we walk,' said Brannoc, and took up the sandwiches of his fathers.",a:"Epic fantasy",why:"Ancient kings, a capitalised Wyrm and a very long walk ahead."}
+   ]},
+  // Tue
+  {t:'clues',k:"One word, many arts",intro:"One word fits every clue. You get the next clue each time you miss.",
+   answer:"Grotesque",accept:["grotesque","grotesques"],
+   clues:["An early kind of sans-serif typeface","A carving on a church that looks like a gargoyle but carries no rainwater","Painted ornament of twining plants and odd creatures, copied from buried Roman rooms","A Southern kind of American fiction, as discussed by Flannery O'Connor","Hideously ugly or distorted"],
+   why:"From the Italian grotta, a cave. When the buried rooms of Nero's palace were found in Rome, they looked like caves, so the strange paintings on the walls were called grottesche."},
+  // Wed
+  {t:'pool',k:"Insult or badge?",intro:"Did the name start as a put-down, or did the artists' own side choose it?",
+   opts:BADGE,
+   items:[
+    {q:"Cubism",a:"Insult",why:"The critic Louis Vauxcelles sneered in 1908 that Braque reduced everything to cubes."},
+    {q:"Futurism",a:"Badge",why:"The poet Marinetti announced it himself, in a manifesto on the front page of Le Figaro in 1909."},
+    {q:"The metaphysical poets",a:"Insult",why:"Samuel Johnson used it to complain that Donne and company were showing off their learning. None of them ever used the name."},
+    {q:"The Pre-Raphaelites",a:"Badge",why:"Seven young men formed the Pre-Raphaelite Brotherhood in 1848 and signed pictures with a secretive 'PRB'."},
+    {q:"Shoegaze",a:"Insult",why:"The British music press was mocking bands who stood still and stared down, usually at their effects pedals."}
+   ]},
+  // Thu
+  {t:'splice',k:"Genre splice",intro:"Join the halves to make five genres. Each slip costs a point.",
+   pairs:[
+    ["Penny","dreadful","Cheap Victorian serials full of highwaymen and murder, at a penny a part."],
+    ["Horse","opera","An old nickname for a western. Soap opera and space opera followed the same pattern."],
+    ["Bodice","ripper","A steamy historical romance. Usually not what its authors call it."],
+    ["Magic","realism","First used of German painting, by the critic Franz Roh in 1925, long before it was used of Latin American novels."],
+    ["Tear","jerker","A story built to make you cry."]],
+   real:[["Magic","opera","Magic opera","a real genre, in German Zauberoper. Mozart's The Magic Flute is close kin"]],
+   bonus:{q:"Which of the five is a western?",o:["Horse opera","Penny dreadful","Bodice ripper","Magic realism","Tear jerker"],why:"Horses, and plenty of drama."}},
+  // Fri
+  {t:'pool',k:"Real or invented?",intro:"Some of these genres exist. Some we made up.",
+   opts:FAKE,
+   items:[
+    {q:"Skweee: squelchy synth-funk from Sweden and Finland",a:"Real",why:"Named by the producer Daniel Savio, who was trying to squeeze every last sound out of his synthesiser."},
+    {q:"Mulchwave: slowed-down theme tunes from gardening programmes",a:"Invented",why:"We made it up. Vaporwave, which slows down old pop and shopping-centre music, is real."},
+    {q:"Zeuhl: French progressive rock sung in an invented language",a:"Real",why:"The band Magma sing in Kobaïan, the language of their made-up planet. Zeuhl is Kobaïan for celestial."},
+    {q:"Lowercase: music made from very quiet sounds, such as paper being handled",a:"Real",why:"The artist Steve Roden named it. His album Forms of Paper is made entirely from the sounds of paper."},
+    {q:"Kettlestep: dance music built around the rise of a boiling kettle",a:"Invented",why:"We made it up, though dubstep and its cousins are real enough."}
+   ]},
+  // Sat
+  {t:'pool',k:"Literally speaking",intro:"What does the name mean, word for word?",
+   opts:["new trend","pictures of the floating world","shellwork","building house","work","wild beasts","goat song"],once:true,
+   items:[
+    {q:"Rococo",a:"shellwork",why:"From the French rocaille, the shell and pebble decoration of garden grottoes. It may be blended with the Italian for baroque."},
+    {q:"Bossa nova",a:"new trend",why:"Brazilian Portuguese. Bossa was slang for a knack or a way of doing things."},
+    {q:"Opera",a:"work",why:"Plain Italian for a work, from the Latin. It's the same word as in 'magnum opus'."},
+    {q:"Ukiyo-e",a:"pictures of the floating world",why:"Japanese prints of the pleasure districts: actors, beauties, wrestlers and later landscapes."},
+    {q:"Bauhaus",a:"building house",why:"Walter Gropius turned round the ordinary German word Hausbau, house-building, to name his school in 1919. The spares were Fauvism's wild beasts and tragedy, Greek for goat song."}
+   ]},
+  // Sun
+  {t:'pool',k:"Genre drift",intro:"One story, five genres. Name each one as it changes.",drift:true,
+   opts:["Whodunnit","Historical romance","Science fiction","Western","Fairy tale","Gothic","Spy thriller","War story"],once:true,
+   items:[
+    {q:"The body lay in the library, and the butler had already dusted round it.",a:"Whodunnit",why:"The library, the body and the butler: all three on the first line."},
+    {q:"Lady Ashcombe's bosom heaved as the inspector slowly removed his gloves.",a:"Historical romance",why:"Nobody's bosom heaves in a whodunnit."},
+    {q:"Beyond the window, the third moon was rising.",a:"Science fiction",why:"One word, 'third', and we've left the planet."},
+    {q:"'Draw,' said the butler, and the piano stopped.",a:"Western",why:"When the piano stops in a saloon, get under a table."},
+    {q:"And so they divided the kingdom in three, and the youngest got the horse that could talk.",a:"Fairy tale",why:"Everything comes in threes, and the youngest always does best."}
+   ]},
+
+  // ===== Week 2 =====
+  // Mon
+  {t:'pool',k:"In the style of",intro:"Someone makes a cup of tea. Which genre is telling the story?",
+   opts:["Spy thriller","Norse saga","Cyberpunk","Nature writing","Fairy tale","Police procedural","Regency romance","Gothic"],once:true,
+   items:[
+    {q:"Thorgrim, son of Ketil, put the kettle on. He was a quiet man, and unlucky. The milk was off. For this, eleven men would die.",a:"Norse saga",why:"Family trees, flat understatement, and a small slight that ends in a feud."},
+    {q:"Two sugars meant he'd been followed. One meant it was safe to talk. Harker looked down at the saucer. Three.",a:"Spy thriller",why:"Everything is a signal, and the signal is always wrong."},
+    {q:"The kettle wanted a firmware update. Rain crawled down the neon. She jacked in, paid the water company in stolen credit, and drank it black.",a:"Cyberpunk",why:"High tech, low life: hackers, neon, rain and big companies."},
+    {q:"I have been watching the steam for some weeks now. It does not know it is steam. My father, too, took milk.",a:"Nature writing",why:"Patient looking, present wonder, and then, quietly, the father."},
+    {q:"The first cup was too hot and the second was too cold, and the old woman at the door said, 'You may have the third, but you must never ask who washed it.'",a:"Fairy tale",why:"Threes again, an old woman at the door and one rule that's bound to be broken."}
+   ]},
+  // Tue
+  {t:'pool',k:"In the style of",intro:"The wifi has gone down. Which genre is telling the story?",
+   opts:["Melodrama","Ghost story","Police procedural","Sea story","Superhero comic","Noir","Epic fantasy","Western"],once:true,
+   items:[
+    {q:"'Router's been dead since about four,' said Marsh, signing the log. 'No sign of forced entry. Get me everyone with the password.'",a:"Police procedural",why:"Times, logs and a list of people to interview. The paperwork is the point."},
+    {q:"'Cut off! And on the very night the rent is due! Oh, Father, what is to become of us?' At the window, Sir Jasper twirled his moustache.",a:"Melodrama",why:"Big feelings, unpaid rent and a villain with a moustache. The 'melo' is Greek for song: the first ones had music."},
+    {q:"Four days we lay without a signal, and the men grew strange. On the fifth the mate swore he saw one bar, low on the horizon.",a:"Sea story",why:"The wifi is becalmed, and so is the crew."},
+    {q:"The engineer was very kind and had it working by six. It was only afterwards that my wife asked who had let him in, and why his boots had left no mark.",a:"Ghost story",why:"A calm, sensible teller, and the chill saved for the last few words."},
+    {q:"By day, a mild-mannered librarian. But when the network falls, one woman alone can turn it off… AND ON AGAIN!",a:"Superhero comic",why:"A secret identity, capital letters and a power that's really quite ordinary."}
+   ]},
+  // Wed
+  {t:'pool',k:"Insult or badge?",intro:"Did the name start as a put-down, or did the artists' own side choose it?",
+   opts:BADGE,
+   items:[
+    {q:"Impressionism",a:"Insult",why:"Louis Leroy's mocking review of the 1874 show picked on the title of Monet's Impression, Sunrise."},
+    {q:"Dada",a:"Badge",why:"The group in Zurich chose it in 1916. One story says they stuck a knife in a dictionary and it landed on a child's word for a hobby horse."},
+    {q:"Vorticism",a:"Badge",why:"The poet Ezra Pound, one of the circle, gave it its name, after the still point at the heart of a whirlpool."},
+    {q:"Gothic architecture",a:"Insult",why:"Renaissance Italians blamed the pointed style on the Goths, meaning barbarians. The Goths had nothing to do with it."},
+    {q:"The Decadents",a:"Insult",why:"French critics meant it as abuse. The writers liked it so much that by 1886 there was a magazine called Le Décadent."}
+   ]},
+  // Thu
+  {t:'splice',k:"Genre splice",intro:"Join the halves to make five genres. Each slip costs a point.",
+   pairs:[
+    ["Space","opera","Coined as an insult in 1941, by the writer Wilson Tucker, for hackneyed spaceship yarns."],
+    ["Spaghetti","western","Westerns made by Italian directors, many of them filmed in Spain."],
+    ["Steam","punk","The writer K. W. Jeter suggested it in 1987, as a joke on cyberpunk."],
+    ["Tartan","noir","Scottish crime fiction. The American writer James Ellroy usually gets the credit for the name."],
+    ["Screwball","comedy","Fast-talking 1930s Hollywood comedy, in which love makes everyone behave oddly."]],
+   real:[["Space","western","Space western","a real genre, with frontier towns on other planets"]],
+   bonus:{q:"Which of the five shares its name with a baseball pitch?",o:["Screwball comedy","Space opera","Spaghetti western","Steam punk","Tartan noir"],why:"A screwball curves the opposite way from what you'd expect. By the 1930s it was also slang for an eccentric."}},
+  // Fri
+  {t:'pool',k:"Real or invented?",intro:"Some of these genres exist. Some we made up.",
+   opts:FAKE,
+   items:[
+    {q:"Bardcore: modern pop hits played as if they were medieval",a:"Real",why:"It took off online in 2020, all lutes and recorders, sometimes with the words rewritten in mock Middle English."},
+    {q:"Ferrycore: electronic music made from car-deck recordings",a:"Invented",why:"We made it up. Music made from everyday recorded sounds is real, and called musique concrète."},
+    {q:"Pirate metal: heavy metal about life on the high seas",a:"Real",why:"The Scottish band Alestorm are its best-known crew."},
+    {q:"Weird West: cowboys meet ghosts, monsters and magic",a:"Real",why:"A long-standing mix of western and horror or fantasy, in comics, games and books."},
+    {q:"Allotment gothic: ghost stories set among sheds and runner beans",a:"Invented",why:"We made it up, but somebody should write it."}
+   ]},
+  // Sat
+  {t:'pool',k:"Literally speaking",intro:"What does the name mean, or come from, word for word?",
+   opts:["yellow","fate","little song","joke","whimsical pictures","black","new wave"],once:true,
+   items:[
+    {q:"Giallo, Italian crime and horror",a:"yellow",why:"After the yellow covers of a series of cheap crime novels that the publisher Mondadori began in 1929."},
+    {q:"Sonnet",a:"little song",why:"From the Italian sonetto."},
+    {q:"Fado, Portuguese song",a:"fate",why:"From the Latin fatum. The songs are full of longing and bad luck."},
+    {q:"Burlesque",a:"joke",why:"From the Italian burla. It meant a comic send-up long before it meant feathers and sequins."},
+    {q:"Manga",a:"whimsical pictures",why:"The artist Hokusai used the word for his sketchbooks from 1814. The spares were film noir and the French nouvelle vague."}
+   ]},
+  // Sun
+  {t:'pool',k:"Genre drift",intro:"One story, five genres. Name each one as it changes.",drift:true,
+   opts:["Noir","Regency romance","Horror","Action thriller","Musical","Science fiction","Western","Fairy tale"],once:true,
+   items:[
+    {q:"It was raining in the city, and I was out of gin, luck and clients, in that order.",a:"Noir",why:"Rain, gin and a private eye feeling sorry for himself."},
+    {q:"'You must marry Mr Pemberton by Michaelmas,' said Mama, 'or we shall be obliged to live in Bath.'",a:"Regency romance",why:"Money, marriage and the threat of Bath."},
+    {q:"Far beneath the drawing room, something older than the house turned over in its sleep.",a:"Horror",why:"Nothing good has ever been older than the house."},
+    {q:"'Ninety seconds, two wires,' said the captain. 'Red or blue?'",a:"Action thriller",why:"A countdown and a choice of wires. It stops at one second, every time."},
+    {q:"And at that, the milkman threw down his crate, and the whole street turned as one and told her how he'd always felt about Doreen.",a:"Musical",why:"When the feelings get too big to say, everybody sings, and somehow knows the steps."}
+   ]}
+];
