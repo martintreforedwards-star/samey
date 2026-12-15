@@ -242,14 +242,16 @@ function end(){
     <div class="squares" aria-hidden="true">${top}</div>
     <p class="muted" style="margin:0">${line2}</p>
     <div class="btns"><button class="primary" id="share">Share</button></div>
+    <p style="margin:12px 0 0"><a href="#wall" id="tonb" style="font-weight:700">📌 Read the noticeboard ↓</a></p>
     <p class="muted"><span data-next="Next Snug in {t}.">A new round tomorrow.</span></p>
     <p class="muted">All the games are free and ad-free, made by one librarian in Canterbury. Enjoyed today's? <a href="https://ko-fi.com/playtheroute" target="_blank" rel="noopener" style="font-weight:700;white-space:nowrap">☕ Buy me a coffee</a></p>
   </div>
+  <div id="wall" style="margin-top:14px"></div>
   <div class="card" style="margin-top:14px"><div class="tag">${D.type==='board'?"Today's eight":"Today's crawl"}</div>${recap}
     <p class="muted" style="margin-top:8px">Think one of today's is wrong? <a href="/feedback/?game=snug&type=puzzle&puzzle=${encodeURIComponent('No. '+(N+1))}">Tell us</a>.</p>
   </div>
-  <div id="wall" style="margin-top:14px"></div>
   <div class="xg" data-sy-cards></div>`;
+  $('#tonb').onclick=e=>{e.preventDefault();$('#wall').scrollIntoView({behavior:'smooth',block:'start'})};
   $('#share').onclick=()=>{if(navigator.share){navigator.share({text:share}).catch(()=>{});return}try{navigator.clipboard.writeText(share).then(()=>{$('#share').textContent='Copied'})}catch(e){}};
   if(window.SameyWall)SameyWall.mount('#wall',{page:isTest?'test':'snug/'+keyOf(N),title:isTest?'The Snug noticeboard (test board)':'The Snug noticeboard',prompt:"Know a real pub made from today's words that we missed? Or a story about one of today's? Say where it is.",placeholder:"There's a Fox and Anchor in…",empty:'Nothing on the board yet. Be the first.'});
 }
