@@ -158,5 +158,78 @@ const DAYS = [
     {q:"Far beneath the drawing room, something older than the house turned over in its sleep.",a:"Horror",why:"Nothing good has ever been older than the house."},
     {q:"'Ninety seconds, two wires,' said the captain. 'Red or blue?'",a:"Action thriller",why:"A countdown and a choice of wires. It stops at one second, every time."},
     {q:"And at that, the milkman threw down his crate, and the whole street turned as one and told her how he'd always felt about Doreen.",a:"Musical",why:"When the feelings get too big to say, everybody sings, and somehow knows the steps."}
+   ]},
+
+  // ===== Week 3 =====
+  // Mon
+  {t:'pool',k:"In the style of",intro:"Someone has lost their keys. Which genre is telling the story?",
+   opts:["Dystopian fiction","Greek tragedy","Courtroom drama","Magic realism","Stream of consciousness","Spy thriller","Ghost story","Regency romance"],once:true,
+   items:[
+    {q:"'And when you say you left them on the hook, Mr Pym, would that be the same hook you told us on Tuesday had fallen off?'",a:"Courtroom drama",why:"A polite question with a trap in it. The witness always forgets what he said on Tuesday."},
+    {q:"Citizens who have lost their keys are reminded that there are no locks. There have never been locks. Please report to Door Services.",a:"Dystopian fiction",why:"A cheerful official voice, a rewritten past and a department with an innocent name."},
+    {q:"The year the keys began to leave us, my grandmother took to sleeping with the front door in her bed. Nobody thought it odd. It was also the year it rained buttons.",a:"Magic realism",why:"The impossible, told as calmly as the weather."},
+    {q:"Keys yes the blue bowl no that was Mother's bowl and the sea that day, the sea and his hat, blue, Thursday, where was I, keys",a:"Stream of consciousness",why:"Thoughts as they arrive, with hardly a full stop to hold them. The philosopher William James made the phrase famous in 1890."},
+    {q:"Unhappy man, who swore no key was lost! Look not within the coat, O master. See: he looks within the coat.",a:"Greek tragedy",why:"The chorus can see it coming, says so, and can't do a thing about it."}
+   ]},
+  // Tue
+  {t:'clues',k:"One word, many arts",intro:"One word fits every clue. You get the next clue each time you miss.",
+   answer:"Pastoral",accept:["pastoral","pastorale","pastorals"],
+   clues:["A letter from a bishop","American ___, a 1997 novel by Philip Roth","The kind of care a school gives, beyond the lessons","Beethoven's Sixth Symphony","Poems and paintings of shepherds and the simple country life"],
+   why:"From the Latin pastor, a shepherd. Poets used it for life among the sheep, and the Church for looking after its flock, which is how it reached schools."},
+  // Wed
+  {t:'pool',k:"Insult or badge?",intro:"Did the name start as a put-down, or did the artists' own side choose it?",
+   opts:BADGE,
+   items:[
+    {q:"Surrealism",a:"Badge",why:"The poet Apollinaire coined it in 1917, and André Breton took it up for his manifesto in 1924."},
+    {q:"The Lake Poets",a:"Insult",why:"The Edinburgh Review used it to look down on Wordsworth, Coleridge and Southey, as if they were one gang with one bad habit."},
+    {q:"Arts and Crafts",a:"Badge",why:"Taken from the Arts and Crafts Exhibition Society, which the makers set up themselves in 1887."},
+    {q:"The Kailyard school of Scottish fiction",a:"Insult",why:"A kailyard is a cabbage patch. Critics in the 1890s used it for cosy, sentimental tales of village life, such as J. M. Barrie's early books."},
+    {q:"Imagism",a:"Badge",why:"Ezra Pound again. In 1912 he sent off some of Hilda Doolittle's poems signed 'H.D., Imagiste'."}
+   ]},
+  // Thu
+  {t:'splice',k:"Genre splice",intro:"Join the halves to make five genres. Some fit more than one way, but only one way uses them all.",
+   pairs:[
+    ["Free","jazz","No fixed chords or beat. Named after a 1961 album by Ornette Coleman."],
+    ["Glam","metal","Loud guitars, louder hair. Also known as hair metal."],
+    ["Deep","house","A slower, more soulful kind of house music."],
+    ["Acid","rock","The loud, trippy guitar music of the late 1960s."],
+    ["Synth","pop","Pop led by synthesisers, from the late 1970s on: the Human League, Depeche Mode and friends."]],
+   real:[
+    ["Glam","rock","Glam rock","real: glitter, platform boots and T. Rex"],
+    ["Glam","pop","Glam pop","real: glam rock's catchier cousin"],
+    ["Acid","house","Acid house","real: the sound of the late-80s raves"],
+    ["Acid","jazz","Acid jazz","real: jazz with a funky dance beat"],
+    ["Synth","rock","Synth rock","real: rock bands who bought a keyboard"],
+    ["Free","house","Free house","real, but it's a pub, and you'll want Snug for that"]],
+   bonus:{q:"Which of the five grew up in the clubs of 1980s Chicago?",o:["Deep house","Free jazz","Acid rock","Glam metal","Synth pop"],why:"House music is usually said to be named after the Warehouse, a Chicago club."}},
+  // Fri
+  {t:'pool',k:"Real or invented?",intro:"Some of these genres exist. Some we made up.",
+   opts:FAKE,
+   items:[
+    {q:"Lichen metal: heavy metal played very slowly, on hillsides",a:"Invented",why:"We made it up. Doom metal is real, and quite slow enough."},
+    {q:"Dungeon synth: gloomy keyboard music for imaginary castles",a:"Real",why:"It grew out of the moody keyboard introductions on 1990s black metal records."},
+    {q:"Bus-stop realism: short stories in which nobody gets anywhere",a:"Invented",why:"We made it up, though Waiting for Godot comes close."},
+    {q:"Cli-fi: fiction about climate change",a:"Real",why:"Short for climate fiction, on the pattern of sci-fi."},
+    {q:"Teaspoon jazz: improvised music played only on cutlery",a:"Invented",why:"We made it up. Playing the spoons, on the other hand, is a fine old folk tradition."}
+   ]},
+  // Sat
+  {t:'pool',k:"Literally speaking",intro:"What does the name mean, or come from, word for word?",
+   opts:["touched","sung","sounded","fresh","skill","little new thing","scratched"],once:true,
+   items:[
+    {q:"Fresco",a:"fresh",why:"Italian. The paint goes on while the plaster is still fresh, or wet. 'Alfresco', in the fresh air, is the same word."},
+    {q:"Toccata",a:"touched",why:"Italian. A showy keyboard piece, all about the player's touch."},
+    {q:"Noh, Japanese masked drama",a:"skill",why:"The Japanese word means skill or talent."},
+    {q:"Novella",a:"little new thing",why:"Italian for a short tale, and also a piece of news. 'Novel' comes from it."},
+    {q:"Cantata",a:"sung",why:"Italian. The spares were its partner the sonata, which is sounded, or played, and sgraffito, which is scratched."}
+   ]},
+  // Sun
+  {t:'pool',k:"Genre drift",intro:"One story, five genres. Name each one as it changes.",drift:true,
+   opts:["Ghost story","Heist film","Fable","Soap opera","Creation myth","Western","Courtroom drama","Regency romance"],once:true,
+   items:[
+    {q:"Nobody had slept in the east bedroom since the Colonel died, and yet the bed was warm.",a:"Ghost story",why:"An empty room, a dead colonel and one small thing that's wrong."},
+    {q:"'I can be in and out in four minutes,' said Lefty, 'but I'll need the twins, a van and someone who can cry on demand.'",a:"Heist film",why:"The best part of any heist is getting the gang together."},
+    {q:"The fox, finding no room in the van, remarked that he had never much cared for crime.",a:"Fable",why:"A talking animal and a moral. He was the same about the grapes."},
+    {q:"'He's not your brother, Kayleigh,' said Pat, putting down her glass. 'He's your dad.'",a:"Soap opera",why:"A family secret, told in a pub, just before the music starts."},
+    {q:"So Kayleigh wept for nine days, and that was the sea; and she threw down her earrings, and those were the sun and the moon.",a:"Creation myth",why:"Somebody's bad week turns into the whole world."}
    ]}
 ];
