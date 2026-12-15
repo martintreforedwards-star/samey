@@ -6,8 +6,8 @@
    The robot check (Cloudflare Turnstile) only loads when someone starts writing, so readers never fetch it. */
 (function () {
   // Filled in once the Worker is deployed. Both are public values, safe to keep here.
-  var API = "";       // e.g. "https://samey-wall.yourname.workers.dev"
-  var SITEKEY = "";   // Turnstile site key
+  var API = "https://samey-wall.martintreforedwards.workers.dev";
+  var SITEKEY = "0x4AAAAAAGwef10VN4ZHcLj8";
 
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var ago = function (iso) {
