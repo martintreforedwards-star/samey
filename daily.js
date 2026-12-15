@@ -102,7 +102,8 @@
     { id: "gift", name: "Gift", href: "/gift/", c: "#b8336a", blurb: "False friends: why German Gift is poison.", added: "2026-12-11" },
     { id: "hamlet", name: "Hamlet", href: "/hamlet/", c: "#8a6a1e", blurb: "The history hidden in place names.", added: "2026-12-11" },
     { id: "offstage", name: "Offstage", href: "/offstage/", c: "#1f6b5c", blurb: "Classic stories retold by the minor characters.", added: "2026-12-15" },
-    { id: "puce", name: "Puce", href: "/puce/", c: "#8e3b5e", blurb: "Colour words: name the shade, and why puce means flea.", added: "2026-12-15" }
+    { id: "puce", name: "Puce", href: "/puce/", c: "#8e3b5e", blurb: "Colour words: name the shade, and why puce means flea.", added: "2026-12-15" },
+    { id: "snug", name: "Snug", href: "/snug/", c: "#9a4f12", blurb: "Pair the words into real pubs. Mind the traps.", added: "2026-12-16" }
   ];
   // A game shows "New" for 14 days after its added date, then the badge drops off by itself.
   GAMES.forEach(function (g) { if (g.added) g.isNew = (Date.now() - Date.parse(g.added)) < 14 * 864e5; });
@@ -110,7 +111,7 @@
      anything left out lands in a final "More games" group so it never disappears. */
   var GROUPS = [
     { name: "Meanings", note: "Synonyms, lost words and local words", ids: ["samey", "spinonym", "passe", "natter", "gaggle", "gamey", "dollop", "fig", "shades", "gift", "puce"] },
-    { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony", "posh", "namesake", "hamlet"] },
+    { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony", "posh", "namesake", "hamlet", "snug"] },
     { name: "Spelling and sound", note: "Spelling, punctuation, word parts and how words sound", ids: ["dotty", "mispelt", "fixy", "phoney", "rhymey", "thorn", "gonna", "fillum", "selador", "lilt"] },
     { name: "Grammar", note: "How sentences fit together, from prepositions to pronouns, plus a little logic", ids: ["syntaxed", "twixt", "tiddly", "thee", "oxen", "mote", "octopi", "ergo", "worser", "fork"] },
     { name: "Books, poems and phrases", note: "Literature, films of books and figures of speech", ids: ["incipit", "versed", "forsooth", "idiomy", "doornail", "splash", "whisper", "ruby", "gonzago", "folderol", "offstage"] }
