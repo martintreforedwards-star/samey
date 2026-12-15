@@ -1,0 +1,16 @@
+# For local testing only: npx wrangler dev --local
+# The live Worker is set up in the Cloudflare dashboard (see README.md), with real secrets there.
+name = "samey-wall"
+main = "worker.js"
+compatibility_date = "2025-06-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "samey-wall"
+database_id = "local-test"
+
+[vars]
+ALLOWED_ORIGINS = "http://localhost:8765"
+SKIP_TURNSTILE = "1"
+ADMIN_KEY = "testkey"
+IP_SALT = "local-test-salt"
