@@ -47,6 +47,7 @@ h1 svg{width:30px;height:30px;vertical-align:-5px;margin-right:6px}
 .chain span.end{background:var(--chip);color:var(--accent);border:1.5px dashed var(--accent)}
 .chain i{font-style:normal;color:var(--muted)}
 .q{font-family:var(--head);font-size:23px;line-height:1.35;margin:6px 0 4px}
+.sign{max-width:320px;margin:6px auto 0}.sign svg{display:block;width:100%;height:auto}
 .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 0}
 .opts.wide{grid-template-columns:1fr}
 .opts button{min-height:54px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);font:700 17px/1.2 var(--head);padding:8px;color:var(--ink)}
@@ -123,7 +124,7 @@ const howBoard=`<details class="ex"><summary>How to play</summary><ol class="how
   <li>There are eighteen words, so <b>two are spares</b> left at the bar. They look as if they belong.</li>
   <li>Some words fit more than one real pub. If you find a real pub that isn't one of today's eight, it costs nothing, but you'll need another home for those words.</li>
   <li>A pairing that isn't a pub costs a pint. Lose three and it's last orders.</li>
-  <li>Then a bonus: work out where a one-off pub is from its name. On Sundays the board is a pub crawl.</li></ol></details>`;
+  <li>Then a bonus: read a pub sign, or work out where a one-off pub is from its name. On Sundays the board is a pub crawl.</li></ol></details>`;
 const howCrawl=`<details class="ex"><summary>How to play the Sunday crawl</summary><ol class="how">
   <li>Get from the first word to the last in exactly <b>${D.pubs||4} pubs</b>. Each step must make a real pub with the word before, like Rose → Crown for The Rose and Crown.</li>
   <li>Any real route counts. A step that isn't a pub costs a pint, and so does arriving too early. Lose three and it's last orders.</li>
@@ -205,8 +206,8 @@ function nameRound(){
   const answered=st.pick!==null;
   const ok=answered&&st.pick===NR.o[0];
   app.innerHTML=`<div class="card">
-    <div class="tag">${tagLine()} · Bonus: the name's the clue</div>
-    <p class="q">${esc(NR.pub)}</p>
+    <div class="tag">${tagLine()} · Bonus: ${NR.sign?'read the sign':"the name's the clue"}</div>
+    ${NR.sign?`<div class="sign">${NR.sign}</div>`:`<p class="q">${esc(NR.pub)}</p>`}
     <p class="muted" style="margin:0">${esc(NR.ask||'Which town is it in?')}</p>
     ${st.hint||answered?`<p class="why" style="margin-top:8px">💡 ${esc(NR.hint)}</p>`:`<div class="btns"><button class="ghost" id="hint">Need a clue? (costs a point)</button></div>`}
     <div class="opts${NOPTS.some(o=>o.length>20)?' wide':''}">${NOPTS.map(o=>`<button data-o="${esc(o)}" class="${answered?(o===NR.o[0]?'ok':o===st.pick?'no':''):''}"${answered?' disabled':''}>${esc(o)}</button>`).join('')}</div>
@@ -225,7 +226,7 @@ function end(){
   const t=mainPts()+namePts();
   $('#pts').textContent=t+'/10';
   const top=D.type==='board'?'🍺'.repeat(st.found.length)+'⬜'.repeat(8-st.found.length):(crawlDone()?'🍺→'.repeat(D.pubs-1)+'🍺':'🍺→'.repeat(Math.max(0,st.path.length-2))+'🚫');
-  const line2=`${'❌'.repeat(st.miss)||'✨'} · 📍${namePts()?'✅':'❌'}${st.hint?'💡':''}`;
+  const line2=`${'❌'.repeat(st.miss)||'✨'} · ${NR.sign?'🪧':'📍'}${namePts()?'✅':'❌'}${st.hint?'💡':''}`;
   if(!isTest&&N===TODAY)(window.SameySetQ=window.SameySetQ||[]).push(['snug',t+'/10']);
   const share=`Snug No. ${N+1}${D.type==='crawl'?' · Sunday crawl':''}\n${top}\n${line2}\n${t}/10 ${rank(t)}\nYour round: https://samey.uk/snug/ #sameyuk`;
   let recap='';
