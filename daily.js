@@ -103,8 +103,14 @@
     { id: "hamlet", name: "Hamlet", href: "/hamlet/", c: "#8a6a1e", blurb: "The history hidden in place names.", added: "2026-12-11" },
     { id: "offstage", name: "Offstage", href: "/offstage/", c: "#1f6b5c", blurb: "Classic stories retold by the minor characters.", added: "2026-12-15" },
     { id: "puce", name: "Puce", href: "/puce/", c: "#8e3b5e", blurb: "Colour words: name the shade, and why puce means flea.", added: "2026-12-15" },
-    { id: "snug", name: "Snug", href: "/snug/", c: "#9a4f12", blurb: "Pair the words into real pubs. Mind the traps.", added: "2026-12-16" }
+    { id: "snug", name: "Snug", href: "/snug/", c: "#9a4f12", blurb: "Pair the words into real pubs. Mind the traps.", added: "2026-12-16" },
+    { id: "fauve", name: "Fauve", href: "/fauve/", c: "#b8400a", blurb: "Genres: the words we sort art, books, films and music with.", added: "2026-12-17", from: "2026-12-17" }
   ];
+  // A game with a from date stays off every list until that day starts, on the player's own clock.
+  GAMES = GAMES.filter(function (g) {
+    if (!g.from) return true;
+    var f = g.from.split("-"); return new Date() >= new Date(+f[0], f[1] - 1, +f[2]);
+  });
   // A game shows "New" for 14 days after its added date, then the badge drops off by itself.
   GAMES.forEach(function (g) { if (g.added) g.isNew = (Date.now() - Date.parse(g.added)) < 14 * 864e5; });
   /* Themes for the "Today's games" grid on the home page. Every game in GAMES should be in exactly one group;
@@ -114,7 +120,7 @@
     { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony", "posh", "namesake", "hamlet", "snug"] },
     { name: "Spelling and sound", note: "Spelling, punctuation, word parts and how words sound", ids: ["dotty", "mispelt", "fixy", "phoney", "rhymey", "thorn", "gonna", "fillum", "selador", "lilt"] },
     { name: "Grammar", note: "How sentences fit together, from prepositions to pronouns, plus a little logic", ids: ["syntaxed", "twixt", "tiddly", "thee", "oxen", "mote", "octopi", "ergo", "worser", "fork"] },
-    { name: "Books, poems and phrases", note: "Literature, films of books and figures of speech", ids: ["incipit", "versed", "forsooth", "idiomy", "doornail", "splash", "whisper", "ruby", "gonzago", "folderol", "offstage"] }
+    { name: "Books, poems and phrases", note: "Literature, films of books and figures of speech", ids: ["incipit", "versed", "forsooth", "idiomy", "doornail", "splash", "whisper", "ruby", "gonzago", "folderol", "offstage", "fauve"] }
   ];
   var WORDS = ["", "", "", "", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty"];
   var here = (location.pathname.split("/")[1] || "samey").toLowerCase();
@@ -166,14 +172,14 @@
     var date = new Date().toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
     return "My samey.uk set · " + date + "\n" +
       done.map(function (g) { return g.name + " " + s.g[g.id]; }).join("\n") +
-      "\n" + (done.length === GAMES.length ? "All " + WORDS[GAMES.length] + " done 🏆" : done.length + " of " + GAMES.length + " done") + "\nYour go: https://samey.uk/ #sameyuk";
+      "\n" + (done.length === GAMES.length ? "All " + (WORDS[GAMES.length] || GAMES.length) + " done 🏆" : done.length + " of " + GAMES.length + " done") + "\nYour go: https://samey.uk/ #sameyuk";
   }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function fillSet(box) {
     var s = readSet(), n = GAMES.filter(function (g) { return s.g[g.id]; }).length;
     box.textContent = "";
     var head = el("div", "sy-set-head");
-    head.append(el("b", null, "Today's set"), el("span", null, n === GAMES.length ? "All " + WORDS[GAMES.length] + " done 🏆" : n + " of " + GAMES.length + " done"));
+    head.append(el("b", null, "Today's set"), el("span", null, n === GAMES.length ? "All " + (WORDS[GAMES.length] || GAMES.length) + " done 🏆" : n + " of " + GAMES.length + " done"));
     var row = el("div", "sy-set-row");
     GAMES.forEach(function (g) {
       var sc = s.g[g.id], chip = el(g.id === here ? "span" : "a", "sy-chip" + (sc ? " done" : "") + (g.id === here ? " here" : ""));
@@ -319,7 +325,7 @@
     box.textContent = "";
     var start = starterBox(s); if (start) box.append(start);
     var head = el("div", "sy-ghead");
-    head.append(el("h2", null, "Today's games"), el("span", null, n === GAMES.length ? "All " + WORDS[GAMES.length] + " played 🏆" : n + " of " + GAMES.length + " played"));
+    head.append(el("h2", null, "Today's games"), el("span", null, n === GAMES.length ? "All " + (WORDS[GAMES.length] || GAMES.length) + " played 🏆" : n + " of " + GAMES.length + " played"));
     var bar = el("div", "sy-gprog"), fillEl = el("span");
     bar.setAttribute("role", "img"); bar.setAttribute("aria-label", n + " of " + GAMES.length + " played");
     fillEl.style.width = (n / GAMES.length * 100) + "%"; bar.append(fillEl);

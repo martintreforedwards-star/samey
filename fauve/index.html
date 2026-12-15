@@ -2,7 +2,6 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fauve</title>
 <meta name="description" content="A daily game about the words for genres, from gothic and grotesque to horse opera and shoegaze. A different kind of puzzle each day of the week.">
@@ -103,9 +102,9 @@ form .primary{flex:0 0 auto;padding:12px 18px}
 <script>
 // ---- Which day is on screen ----
 // ?day=N plays Fauve No. N; #test plays without saving.
-// Unlinked test page: No. 1 is Mon 14 Dec 2026. Reset START when it launches. DAYS in data.js run Monday first,
+// Live from Thu 17 Dec 2026, which is No. 1. DAYS in data.js run Monday first,
 // so WD lines the rounds up with the real weekday (each weekday has its own kind of puzzle).
-const START=Date.UTC(2026,11,14);
+const START=Date.UTC(2026,11,17);
 const WD=(new Date(START).getUTCDay()+6)%7;
 const dayDate=n=>new Date(START+n*864e5);
 const fmt=(n,o)=>dayDate(n).toLocaleDateString('en-GB',Object.assign({timeZone:'UTC'},o));
