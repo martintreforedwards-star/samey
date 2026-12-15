@@ -119,6 +119,7 @@
           <option value="Offstage">Offstage</option>
           <option value="Puce">Puce</option>
           <option value="Snug">Snug</option>
+          <option value="Fauve">Fauve</option>
           <option value="Lexicon">Lexicon</option>
           <option value="All / general">All / general</option>
         </select>
@@ -233,6 +234,7 @@
   if (game === "offstage") $("game").value = "Offstage";
   if (game === "puce") $("game").value = "Puce";
   if (game === "snug") $("game").value = "Snug";
+  if (game === "fauve") $("game").value = "Fauve";
   if (game === "lexicon") $("game").value = "Lexicon";
   const type = (q.get("type") || "").toLowerCase();
   const typeMap = { puzzle: "Puzzle issue", bug: "Bug", idea: "Idea", other: "Other" };
@@ -290,6 +292,7 @@
   if (game === "offstage") $("back").href = "/offstage/";
   if (game === "puce") $("back").href = "/puce/";
   if (game === "snug") $("back").href = "/snug/";
+  if (game === "fauve") $("back").href = "/fauve/";
   if (game === "lexicon") $("back").href = "/lexicon/";
 
   let skipNudge = false;
