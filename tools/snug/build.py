@@ -141,11 +141,28 @@ if problems: sys.exit(f"{problems} board(s) not unique")
 # ---- order boards by difficulty within each week ----
 W1 = [BOARDS[i] for i in (2, 0, 1, 4, 3, 5)]
 W2 = [BOARDS[i] for i in (7, 8, 9, 11, 10, 12)]
+# week 3, easiest first
+W3 = [
+ ["george dragon","hare hounds","horse groom","plough harrow","king queen","bat ball","lock key","jug glass"],
+ ["lamb flag","crown cushion","dog gun","hoop grapes","pig whistle","adam eve","malt hops","oak ivy"],
+ ["fox goose","rose thistle","bull gate","hand shears","eagle child","cock bottle","peace plenty","star garter"],
+ ["crown compasses","hope anchor","dog partridge","drum monkey","ship shovell","boot slipper","horse jockey","hen chickens"],
+ ["bell crown","fox grapes","lion unicorn","cock bull","spade becket","cat mutton","butt oyster","goat compasses"],
+ ["hare billet","pike eel","crab lobster","plough sail","moon sixpence","trowel hammer","elephant castle","angel crown"],
+]
+for di, b in enumerate(W3):
+    tiles = [w for k in b for w in k.split()]
+    assert len(set(tiles)) == 16, ("week 3 repeated word", di, tiles)
+    edges = {e for e in KN if len(e) == 2 and all(x in tiles for x in e)}
+    m = matchings(tiles, edges)
+    print(f"week 3 day {di+1}: matchings={m}")
+    assert m == 1
 
 # ---- Sunday crawls: start, end, number of pubs, pool of words ----
 CRAWLS = [
  dict(start="Rose", end="Hounds", pubs=4, pool=["Crown","Anchor","Fox","Lamb","Grapes","Shears","Castle","Bell"]),
  dict(start="Cat", end="Compasses", pubs=4, pool=["Fiddle","Lion","Crown","Mutton","Lamb","Unicorn","Anchor","Goat","Shears"]),
+ dict(start="Lamb", end="Anchor", pubs=4, pool=["Lion","Crown","Fox","Hare","Star","Grapes","Bell","Castle","Flag"]),
 ]
 def routes(c):
     words = [c["start"]] + c["pool"] + [c["end"]]
@@ -202,8 +219,9 @@ import os, sys as _sys
 _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from signs import SIGNS
 BONUS = [["name:ingoldsby","sign:crown anchor","name:cushing","sign:hat tun","name:phillips","sign:swan necks","name:moon"],
-         ["name:eagle","sign:world upside","name:hope","sign:five alls","name:brodrick","sign:cat fiddle","name:foxanchor"]]
-# kept for later weeks: names hornby, segrave, scotts, wells, lloyd, chimneys; sign elephant castle
+         ["name:eagle","sign:world upside","name:hope","sign:five alls","name:brodrick","sign:cat fiddle","name:foxanchor"],
+         ["name:hornby","sign:elephant castle","name:wells","sign:lamb flag","name:segrave","sign:fox grapes","name:scotts"]]
+# kept for later weeks: names lloyd, chimneys
 def bonus(wk, d):
     kind, k = BONUS[wk][d].split(":")
     if kind == "name": return NAMES[k]
@@ -244,7 +262,7 @@ def choose_spares(b, seed):
 USED = {}
 
 DAYS_OUT = []
-for wk, boards in enumerate((W1, W2)):
+for wk, boards in enumerate((W1, W2, W3)):
     for d in range(7):
         nm = bonus(wk, d)
         if d < 6:
@@ -260,13 +278,13 @@ for wk, boards in enumerate((W1, W2)):
             pairs = [dict(a=k.split()[0].capitalize(), b=k.split()[1].capitalize(), name=P[k][0], why=P[k][1]) for k in b]
             edges = {e for e in KN if all(x in tiles for x in e)}
             sol = {frozenset(k.split()) for k in b}
-            real = [dict(w=sorted(x.capitalize() for x in e), name="The " + KN[e]) for e in edges if e not in sol]
+            real = sorted((dict(w=sorted(x.capitalize() for x in e), name="The " + KN[e]) for e in edges if e not in sol), key=lambda r: r["name"])
             DAYS_OUT.append(dict(type="board", pairs=pairs, spares=[w.capitalize() for w in spares], real=real, name=nm))
         else:
             c = CRAWLS[wk]
             words = [c["start"]] + c["pool"] + [c["end"]]
-            links = [dict(w=sorted(x.capitalize() for x in e), name="The " + KN[e]) for e in KN
-                     if all(x in [w.lower() for w in words] for x in e)]
+            links = sorted((dict(w=sorted(x.capitalize() for x in e), name="The " + KN[e]) for e in KN
+                     if all(x in [w.lower() for w in words] for x in e)), key=lambda r: r["name"])
             DAYS_OUT.append(dict(type="crawl", start=c["start"], end=c["end"], pubs=c["pubs"], pool=c["pool"], links=links, name=nm))
 
 with open(__import__("os").path.join(__import__("os").path.dirname(__file__), "..", "..", "snug", "data.js"), "w") as f:
