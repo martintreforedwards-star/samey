@@ -69,6 +69,13 @@ const DAYS = [
    },
    {
     "w": [
+     "Crown",
+     "Hand"
+    ],
+    "name": "The Hand and Crown"
+   },
+   {
+    "w": [
      "Compasses",
      "Crown"
     ],
@@ -83,41 +90,6 @@ const DAYS = [
    },
    {
     "w": [
-     "Anchor",
-     "Crown"
-    ],
-    "name": "The Crown and Anchor"
-   },
-   {
-    "w": [
-     "Crown",
-     "Thistle"
-    ],
-    "name": "The Crown and Thistle"
-   },
-   {
-    "w": [
-     "Crown",
-     "Hand"
-    ],
-    "name": "The Hand and Crown"
-   },
-   {
-    "w": [
-     "Crown",
-     "Rose"
-    ],
-    "name": "The Rose and Crown"
-   },
-   {
-    "w": [
-     "Bull",
-     "Dog"
-    ],
-    "name": "The Dog and Bull"
-   },
-   {
-    "w": [
      "Crown",
      "Shears"
     ],
@@ -129,6 +101,34 @@ const DAYS = [
      "Bull"
     ],
     "name": "The Bull and Anchor"
+   },
+   {
+    "w": [
+     "Crown",
+     "Rose"
+    ],
+    "name": "The Rose and Crown"
+   },
+   {
+    "w": [
+     "Crown",
+     "Thistle"
+    ],
+    "name": "The Crown and Thistle"
+   },
+   {
+    "w": [
+     "Bull",
+     "Dog"
+    ],
+    "name": "The Dog and Bull"
+   },
+   {
+    "w": [
+     "Anchor",
+     "Crown"
+    ],
+    "name": "The Crown and Anchor"
    }
   ],
   "name": {
@@ -202,10 +202,31 @@ const DAYS = [
   "real": [
    {
     "w": [
+     "Dog",
+     "Fox"
+    ],
+    "name": "The Dog and Fox"
+   },
+   {
+    "w": [
+     "Bell",
+     "Crown"
+    ],
+    "name": "The Bell and Crown"
+   },
+   {
+    "w": [
      "Bell",
      "Dog"
     ],
     "name": "The Dog and Bell"
+   },
+   {
+    "w": [
+     "Crown",
+     "Fox"
+    ],
+    "name": "The Fox and Crown"
    },
    {
     "w": [
@@ -216,10 +237,10 @@ const DAYS = [
    },
    {
     "w": [
-     "Bell",
-     "Crown"
+     "Cat",
+     "Lion"
     ],
-    "name": "The Bell and Crown"
+    "name": "The Cat and Lion"
    },
    {
     "w": [
@@ -238,20 +259,6 @@ const DAYS = [
    {
     "w": [
      "Crown",
-     "Fox"
-    ],
-    "name": "The Fox and Crown"
-   },
-   {
-    "w": [
-     "Dog",
-     "Fox"
-    ],
-    "name": "The Dog and Fox"
-   },
-   {
-    "w": [
-     "Crown",
      "Lion"
     ],
     "name": "The Lion and Crown"
@@ -262,25 +269,20 @@ const DAYS = [
      "Lion"
     ],
     "name": "The Lion and Lamb"
-   },
-   {
-    "w": [
-     "Cat",
-     "Lion"
-    ],
-    "name": "The Cat and Lion"
    }
   ],
   "name": {
-   "pub": "The Frank Hornby",
+   "sign": "<svg viewBox=\"0 0 320 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A pub sign\"><rect x=\"6\" y=\"8\" width=\"10\" height=\"40\" rx=\"2\" fill=\"#3a2414\"/><path d=\"M16 22H300\" stroke=\"#3a2414\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M16 40 L60 22\" stroke=\"#3a2414\" stroke-width=\"4\"/><path d=\"M80 22v28M240 22v28\" stroke=\"#3a2414\" stroke-width=\"3\" stroke-dasharray=\"5 3\"/><rect x=\"36\" y=\"48\" width=\"248\" height=\"200\" rx=\"12\" fill=\"#3a2414\"/><rect x=\"44\" y=\"56\" width=\"232\" height=\"184\" rx=\"8\" fill=\"#f6ecd6\" stroke=\"#e8b64c\" stroke-width=\"3\"/><g transform=\"translate(160 92) scale(1.1)\"><path d=\"M-35 18V-8L-18 6 0-16 18 6 35-8V18Z\" fill=\"#e8b64c\" stroke=\"#3a2414\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><rect x=\"-35\" y=\"14\" width=\"70\" height=\"12\" rx=\"2\" fill=\"#b8323a\" stroke=\"#3a2414\" stroke-width=\"2.5\"/><circle cx=\"0\" cy=\"-16\" r=\"4\" fill=\"#b8323a\" stroke=\"#3a2414\" stroke-width=\"2\"/><circle cx=\"-35\" cy=\"-8\" r=\"3.5\" fill=\"#ffffff\" stroke=\"#3a2414\" stroke-width=\"2\"/><circle cx=\"35\" cy=\"-8\" r=\"3.5\" fill=\"#ffffff\" stroke=\"#3a2414\" stroke-width=\"2\"/></g><g transform=\"translate(160 170) scale(0.95)\" fill=\"none\" stroke=\"#3a2414\" stroke-width=\"8\" stroke-linecap=\"round\"><circle cx=\"0\" cy=\"-48\" r=\"8\" stroke-width=\"6\"/><path d=\"M0-40V42M-24-26H24M-34 18Q0 62 34 18\"/><path d=\"M-34 18l-6 12M-34 18l12 3M34 18l6 12M34 18l-12 3\" stroke-width=\"6\"/></g></svg>",
+   "pub": "The Crown and Anchor",
+   "ask": "Which pub does this sign stand for?",
    "o": [
-    "Maghull",
-    "Southport",
-    "Crewe",
-    "Derby"
+    "The Crown and Anchor",
+    "The Rose and Crown",
+    "The Anchor and Hope",
+    "The Crown and Cushion"
    ],
-   "hint": "He began making toys for his sons in 1899: Meccano, model railways and Dinky Toys.",
-   "why": "Frank Hornby was born in Maghull, near Liverpool, in 1863, lived there and died there in 1936."
+   "hint": "Think of the Navy.",
+   "why": "The badge of the Lord High Admiral, and of petty officers in the Royal Navy. A sailors' pub sign."
   }
  },
  {
@@ -342,13 +344,6 @@ const DAYS = [
   "real": [
    {
     "w": [
-     "Castle",
-     "Crown"
-    ],
-    "name": "The Crown and Castle"
-   },
-   {
-    "w": [
      "Crown",
      "Fox"
     ],
@@ -356,10 +351,80 @@ const DAYS = [
    },
    {
     "w": [
+     "Ball",
+     "Castle"
+    ],
+    "name": "The Castle and Ball"
+   },
+   {
+    "w": [
+     "Anchor",
+     "Bull"
+    ],
+    "name": "The Bull and Anchor"
+   },
+   {
+    "w": [
+     "Crown",
+     "Lion"
+    ],
+    "name": "The Lion and Crown"
+   },
+   {
+    "w": [
+     "Castle",
+     "Crown"
+    ],
+    "name": "The Crown and Castle"
+   },
+   {
+    "w": [
+     "Ball",
+     "Fox"
+    ],
+    "name": "The Fox and Ball"
+   },
+   {
+    "w": [
+     "Castle",
+     "Lion"
+    ],
+    "name": "The Lion and Castle"
+   },
+   {
+    "w": [
+     "Fox",
+     "Hounds"
+    ],
+    "name": "The Fox and Hounds"
+   },
+   {
+    "w": [
+     "Hare",
+     "Lamb"
+    ],
+    "name": "The Lamb and Hare"
+   },
+   {
+    "w": [
      "Castle",
      "Plough"
     ],
     "name": "The Castle and Plough"
+   },
+   {
+    "w": [
+     "Anchor",
+     "Castle"
+    ],
+    "name": "The Castle and Anchor"
+   },
+   {
+    "w": [
+     "Harrow",
+     "Horse"
+    ],
+    "name": "The Horse and Harrow"
    },
    {
     "w": [
@@ -374,69 +439,6 @@ const DAYS = [
      "Lamb"
     ],
     "name": "The Eagle and Lamb"
-   },
-   {
-    "w": [
-     "Hare",
-     "Lamb"
-    ],
-    "name": "The Lamb and Hare"
-   },
-   {
-    "w": [
-     "Crown",
-     "Lion"
-    ],
-    "name": "The Lion and Crown"
-   },
-   {
-    "w": [
-     "Anchor",
-     "Bull"
-    ],
-    "name": "The Bull and Anchor"
-   },
-   {
-    "w": [
-     "Harrow",
-     "Horse"
-    ],
-    "name": "The Horse and Harrow"
-   },
-   {
-    "w": [
-     "Anchor",
-     "Castle"
-    ],
-    "name": "The Castle and Anchor"
-   },
-   {
-    "w": [
-     "Ball",
-     "Fox"
-    ],
-    "name": "The Fox and Ball"
-   },
-   {
-    "w": [
-     "Fox",
-     "Hounds"
-    ],
-    "name": "The Fox and Hounds"
-   },
-   {
-    "w": [
-     "Ball",
-     "Castle"
-    ],
-    "name": "The Castle and Ball"
-   },
-   {
-    "w": [
-     "Castle",
-     "Lion"
-    ],
-    "name": "The Lion and Castle"
    }
   ],
   "name": {
@@ -510,10 +512,10 @@ const DAYS = [
   "real": [
    {
     "w": [
-     "Bell",
+     "Bull",
      "Swan"
     ],
-    "name": "The Bell and Swan"
+    "name": "The Bull and Swan"
    },
    {
     "w": [
@@ -525,9 +527,9 @@ const DAYS = [
    {
     "w": [
      "Anchor",
-     "Bell"
+     "Star"
     ],
-    "name": "The Bell and Anchor"
+    "name": "The Star and Anchor"
    },
    {
     "w": [
@@ -545,17 +547,17 @@ const DAYS = [
    },
    {
     "w": [
-     "Lion",
-     "Swan"
+     "Anchor",
+     "Bell"
     ],
-    "name": "The Lion and Swan"
+    "name": "The Bell and Anchor"
    },
    {
     "w": [
-     "Anchor",
-     "Star"
+     "Bell",
+     "Swan"
     ],
-    "name": "The Star and Anchor"
+    "name": "The Bell and Swan"
    },
    {
     "w": [
@@ -566,22 +568,24 @@ const DAYS = [
    },
    {
     "w": [
-     "Bull",
+     "Lion",
      "Swan"
     ],
-    "name": "The Bull and Swan"
+    "name": "The Lion and Swan"
    }
   ],
   "name": {
-   "pub": "The Sir Henry Segrave",
+   "sign": "<svg viewBox=\"0 0 320 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A pub sign\"><rect x=\"6\" y=\"8\" width=\"10\" height=\"40\" rx=\"2\" fill=\"#3a2414\"/><path d=\"M16 22H300\" stroke=\"#3a2414\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M16 40 L60 22\" stroke=\"#3a2414\" stroke-width=\"4\"/><path d=\"M80 22v28M240 22v28\" stroke=\"#3a2414\" stroke-width=\"3\" stroke-dasharray=\"5 3\"/><rect x=\"36\" y=\"48\" width=\"248\" height=\"200\" rx=\"12\" fill=\"#3a2414\"/><rect x=\"44\" y=\"56\" width=\"232\" height=\"184\" rx=\"8\" fill=\"#f6ecd6\" stroke=\"#e8b64c\" stroke-width=\"3\"/><rect x=\"84\" y=\"102\" width=\"46\" height=\"88\" rx=\"4\" fill=\"#3a2414\"/><rect x=\"84\" y=\"170\" width=\"46\" height=\"10\" fill=\"#b8323a\"/><ellipse cx=\"107\" cy=\"192\" rx=\"42\" ry=\"9\" fill=\"#3a2414\"/><path d=\"M180 104Q170 150 180 198H244Q254 150 244 104Z\" fill=\"#9a5b2a\" stroke=\"#3a2414\" stroke-width=\"3\"/><ellipse cx=\"212\" cy=\"104\" rx=\"32\" ry=\"8\" fill=\"#c48a52\" stroke=\"#3a2414\" stroke-width=\"3\"/><path d=\"M176 126H248M175 176H249M196 106V198M212 108V200M228 106V198\" stroke=\"#3a2414\" stroke-width=\"2.5\" fill=\"none\"/><path d=\"M176 126H248M175 176H249\" stroke=\"#e8b64c\" stroke-width=\"5\"/></svg>",
+   "pub": "The Hat and Tun",
+   "ask": "Which pub does this sign stand for?",
    "o": [
-    "Southport",
-    "Pendine",
-    "Skegness",
-    "Brighton"
+    "The Hat and Tun",
+    "The Hat and Feathers",
+    "The Barrel and Grapes",
+    "The Cap and Feathers"
    ],
-   "hint": "In 1926 he raised the land speed record to 152 mph on a nearby beach.",
-   "why": "Segrave set the record on Birkdale Sands in his Sunbeam. Southport was a big motor-racing venue in the early 1900s."
+   "hint": "A tun is a big barrel. The pub is in Hatton Garden.",
+   "why": "A hat and a tun. It's on Hatton Wall in Hatton Garden, so the name is probably a pun on the street: Hat-tun. There's been a pub there since at least 1792."
   }
  },
  {
@@ -643,52 +647,10 @@ const DAYS = [
   "real": [
    {
     "w": [
-     "Castle",
-     "Ship"
-    ],
-    "name": "The Ship and Castle"
-   },
-   {
-    "w": [
-     "Castle",
-     "Crown"
-    ],
-    "name": "The Crown and Castle"
-   },
-   {
-    "w": [
      "Crown",
      "Fox"
     ],
     "name": "The Fox and Crown"
-   },
-   {
-    "w": [
-     "Anchor",
-     "Grapes"
-    ],
-    "name": "The Grapes and Anchor"
-   },
-   {
-    "w": [
-     "Anchor",
-     "Crown"
-    ],
-    "name": "The Crown and Anchor"
-   },
-   {
-    "w": [
-     "Cock",
-     "Hoop"
-    ],
-    "name": "The Cock and Hoop"
-   },
-   {
-    "w": [
-     "Crown",
-     "Grapes"
-    ],
-    "name": "The Crown and Grapes"
    },
    {
     "w": [
@@ -699,24 +661,10 @@ const DAYS = [
    },
    {
     "w": [
-     "Anchor",
-     "Cock"
+     "Cock",
+     "Hoop"
     ],
-    "name": "The Cock and Anchor"
-   },
-   {
-    "w": [
-     "Anchor",
-     "Castle"
-    ],
-    "name": "The Castle and Anchor"
-   },
-   {
-    "w": [
-     "Ball",
-     "Fox"
-    ],
-    "name": "The Fox and Ball"
+    "name": "The Cock and Hoop"
    },
    {
     "w": [
@@ -728,9 +676,65 @@ const DAYS = [
    {
     "w": [
      "Castle",
+     "Crown"
+    ],
+    "name": "The Crown and Castle"
+   },
+   {
+    "w": [
+     "Anchor",
+     "Grapes"
+    ],
+    "name": "The Grapes and Anchor"
+   },
+   {
+    "w": [
+     "Ball",
+     "Fox"
+    ],
+    "name": "The Fox and Ball"
+   },
+   {
+    "w": [
+     "Crown",
+     "Grapes"
+    ],
+    "name": "The Crown and Grapes"
+   },
+   {
+    "w": [
+     "Anchor",
+     "Castle"
+    ],
+    "name": "The Castle and Anchor"
+   },
+   {
+    "w": [
+     "Anchor",
+     "Crown"
+    ],
+    "name": "The Crown and Anchor"
+   },
+   {
+    "w": [
+     "Anchor",
+     "Cock"
+    ],
+    "name": "The Cock and Anchor"
+   },
+   {
+    "w": [
+     "Castle",
      "Cock"
     ],
     "name": "The Cock and Castle"
+   },
+   {
+    "w": [
+     "Castle",
+     "Ship"
+    ],
+    "name": "The Ship and Castle"
    }
   ],
   "name": {
@@ -805,16 +809,9 @@ const DAYS = [
    {
     "w": [
      "Dog",
-     "Duck"
-    ],
-    "name": "The Dog and Duck"
-   },
-   {
-    "w": [
-     "Duck",
      "Fox"
     ],
-    "name": "The Fox and Duck"
+    "name": "The Dog and Fox"
    },
    {
     "w": [
@@ -825,10 +822,10 @@ const DAYS = [
    },
    {
     "w": [
-     "Dog",
+     "Duck",
      "Fox"
     ],
-    "name": "The Dog and Fox"
+    "name": "The Fox and Duck"
    },
    {
     "w": [
@@ -836,18 +833,27 @@ const DAYS = [
      "Hounds"
     ],
     "name": "The Hare and Hounds"
+   },
+   {
+    "w": [
+     "Dog",
+     "Duck"
+    ],
+    "name": "The Dog and Duck"
    }
   ],
   "name": {
-   "pub": "The Three John Scotts",
+   "sign": "<svg viewBox=\"0 0 320 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A pub sign\"><rect x=\"6\" y=\"8\" width=\"10\" height=\"40\" rx=\"2\" fill=\"#3a2414\"/><path d=\"M16 22H300\" stroke=\"#3a2414\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M16 40 L60 22\" stroke=\"#3a2414\" stroke-width=\"4\"/><path d=\"M80 22v28M240 22v28\" stroke=\"#3a2414\" stroke-width=\"3\" stroke-dasharray=\"5 3\"/><rect x=\"36\" y=\"48\" width=\"248\" height=\"200\" rx=\"12\" fill=\"#3a2414\"/><rect x=\"44\" y=\"56\" width=\"232\" height=\"184\" rx=\"8\" fill=\"#f6ecd6\" stroke=\"#e8b64c\" stroke-width=\"3\"/><path d=\"M70 214Q160 204 250 214\" stroke=\"#2f5d8a\" stroke-width=\"4\" fill=\"none\"/><path d=\"M90 226Q160 218 230 226\" stroke=\"#2f5d8a\" stroke-width=\"3\" fill=\"none\"/><path d=\"M148 170C136 132 150 102 134 88M170 168C182 128 194 106 208 94\" stroke=\"#3a2414\" stroke-width=\"15\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M148 170C136 132 150 102 134 88M170 168C182 128 194 106 208 94\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M104 190Q112 160 168 162Q214 162 234 186Q204 212 142 206Q110 204 104 190Z\" fill=\"#ffffff\" stroke=\"#3a2414\" stroke-width=\"3\"/><path d=\"M140 184Q172 170 214 182\" stroke=\"#3a2414\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"132\" cy=\"86\" r=\"9\" fill=\"#ffffff\" stroke=\"#3a2414\" stroke-width=\"3\"/><path d=\"M124 86l-13 4 13 3z\" fill=\"#e8822c\" stroke=\"#3a2414\" stroke-width=\"1.5\"/><circle cx=\"210\" cy=\"92\" r=\"9\" fill=\"#ffffff\" stroke=\"#3a2414\" stroke-width=\"3\"/><path d=\"M218 92l13 3-13 4z\" fill=\"#e8822c\" stroke=\"#3a2414\" stroke-width=\"1.5\"/><circle cx=\"131\" cy=\"83\" r=\"1.8\" fill=\"#3a2414\"/><circle cx=\"212\" cy=\"89\" r=\"1.8\" fill=\"#3a2414\"/></svg>",
+   "pub": "The Swan with Two Necks",
+   "ask": "Which pub does this sign stand for?",
    "o": [
-    "Hull",
-    "York",
-    "Grimsby",
-    "Leeds"
+    "The Swan with Two Necks",
+    "The Two Swans",
+    "The Swan and Bottle",
+    "The Black Swan"
    ],
-   "hint": "Three vicars of the same city, all called John Scott.",
-   "why": "The pub is in part of Hull's old General Post Office."
+   "hint": "Count the necks.",
+   "why": "Swans on the Thames were marked by nicks cut in their beaks, and the Vintners' Company marked its swans with two. 'Two nicks' is said to have become 'two necks'."
   }
  },
  {
@@ -1030,6 +1036,34 @@ const DAYS = [
   "real": [
    {
     "w": [
+     "Crown",
+     "Fox"
+    ],
+    "name": "The Fox and Crown"
+   },
+   {
+    "w": [
+     "Crown",
+     "Dolphin"
+    ],
+    "name": "The Crown and Dolphin"
+   },
+   {
+    "w": [
+     "Barrel",
+     "Fox"
+    ],
+    "name": "The Fox and Barrel"
+   },
+   {
+    "w": [
+     "Barrel",
+     "Grapes"
+    ],
+    "name": "The Barrel and Grapes"
+   },
+   {
+    "w": [
      "Dolphin",
      "Horse"
     ],
@@ -1041,34 +1075,6 @@ const DAYS = [
      "Grapes"
     ],
     "name": "The Crown and Grapes"
-   },
-   {
-    "w": [
-     "Barrel",
-     "Grapes"
-    ],
-    "name": "The Barrel and Grapes"
-   },
-   {
-    "w": [
-     "Crown",
-     "Dolphin"
-    ],
-    "name": "The Crown and Dolphin"
-   },
-   {
-    "w": [
-     "Crown",
-     "Fox"
-    ],
-    "name": "The Fox and Crown"
-   },
-   {
-    "w": [
-     "Barrel",
-     "Fox"
-    ],
-    "name": "The Fox and Barrel"
    }
   ],
   "name": {
@@ -1150,6 +1156,27 @@ const DAYS = [
    },
    {
     "w": [
+     "Bull",
+     "Gate"
+    ],
+    "name": "The Bull and Gate"
+   },
+   {
+    "w": [
+     "Anchor",
+     "Bull"
+    ],
+    "name": "The Bull and Anchor"
+   },
+   {
+    "w": [
+     "Bull",
+     "Dog"
+    ],
+    "name": "The Dog and Bull"
+   },
+   {
+    "w": [
      "Acorn",
      "Oak"
     ],
@@ -1161,39 +1188,20 @@ const DAYS = [
      "George"
     ],
     "name": "The George and Gate"
-   },
-   {
-    "w": [
-     "Bull",
-     "Gate"
-    ],
-    "name": "The Bull and Gate"
-   },
-   {
-    "w": [
-     "Bull",
-     "Dog"
-    ],
-    "name": "The Dog and Bull"
-   },
-   {
-    "w": [
-     "Anchor",
-     "Bull"
-    ],
-    "name": "The Bull and Anchor"
    }
   ],
   "name": {
-   "pub": "The Herbert Wells",
+   "sign": "<svg viewBox=\"0 0 320 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A pub sign\"><rect x=\"6\" y=\"8\" width=\"10\" height=\"40\" rx=\"2\" fill=\"#3a2414\"/><path d=\"M16 22H300\" stroke=\"#3a2414\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M16 40 L60 22\" stroke=\"#3a2414\" stroke-width=\"4\"/><path d=\"M80 22v28M240 22v28\" stroke=\"#3a2414\" stroke-width=\"3\" stroke-dasharray=\"5 3\"/><rect x=\"36\" y=\"48\" width=\"248\" height=\"200\" rx=\"12\" fill=\"#3a2414\"/><rect x=\"44\" y=\"56\" width=\"232\" height=\"184\" rx=\"8\" fill=\"#f6ecd6\" stroke=\"#e8b64c\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"124\" r=\"56\" fill=\"#2f5d8a\" stroke=\"#3a2414\" stroke-width=\"3\"/><path d=\"M126 96q14-12 30-4t22 14q-6 14-24 12t-30-6q-6-8 2-16zM170 130q16-4 22 8t-4 22q-12 6-18-6t0-24zM120 136q10 2 12 12t-8 14q-10-6-8-14t4-12z\" fill=\"#3f7a3a\"/><ellipse cx=\"160\" cy=\"124\" rx=\"24\" ry=\"56\" fill=\"none\" stroke=\"#9cc0e6\" stroke-width=\"1.5\"/><path d=\"M104 124H216\" stroke=\"#9cc0e6\" stroke-width=\"1.5\"/><g stroke=\"#3a2414\" stroke-width=\"4\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M160 180V204M160 180l-8 0M160 180l8 0\"/><path d=\"M154 180l-2-0M160 186l-12 10M160 186l12 10\"/><path d=\"M160 204l-8 14M160 204l8 14\" transform=\"translate(0 0)\"/></g><circle cx=\"160\" cy=\"226\" r=\"8\" fill=\"#f2d4b8\" stroke=\"#3a2414\" stroke-width=\"3\"/><path d=\"M151 232h18v6h-18z\" fill=\"#3a2414\"/></svg>",
+   "pub": "The World Turned Upside Down",
+   "ask": "Which pub does this sign stand for?",
    "o": [
-    "Woking",
-    "Reading",
-    "Guildford",
-    "Maidstone"
+    "The World Turned Upside Down",
+    "The Globe",
+    "The Man in the Moon",
+    "The Atlas"
    ],
-   "hint": "Herbert's Martians landed on a common near this Surrey town.",
-   "why": "H. G. Wells lived in Woking and set the Martian landing of The War of the Worlds on nearby Horsell Common."
+   "hint": "Look at where the man is standing.",
+   "why": "The old sign of the Old Kent Road pub showed a man walking at the South Pole, upside down. That pub closed in 2009, but Reading has one too."
   }
  },
  {
@@ -1255,10 +1263,10 @@ const DAYS = [
   "real": [
    {
     "w": [
-     "Crown",
-     "Grapes"
+     "Dog",
+     "Fox"
     ],
-    "name": "The Crown and Grapes"
+    "name": "The Dog and Fox"
    },
    {
     "w": [
@@ -1269,13 +1277,6 @@ const DAYS = [
    },
    {
     "w": [
-     "Dog",
-     "Fox"
-    ],
-    "name": "The Dog and Fox"
-   },
-   {
-    "w": [
      "Fox",
      "Grapes"
     ],
@@ -1283,10 +1284,10 @@ const DAYS = [
    },
    {
     "w": [
-     "Ball",
-     "Fox"
+     "Crown",
+     "Grapes"
     ],
-    "name": "The Fox and Ball"
+    "name": "The Crown and Grapes"
    },
    {
     "w": [
@@ -1294,6 +1295,13 @@ const DAYS = [
      "Dog"
     ],
     "name": "The Dog and Bull"
+   },
+   {
+    "w": [
+     "Ball",
+     "Fox"
+    ],
+    "name": "The Fox and Ball"
    }
   ],
   "name": {
@@ -1368,17 +1376,10 @@ const DAYS = [
   "real": [
    {
     "w": [
-     "Crown",
-     "Grapes"
+     "Castle",
+     "Falcon"
     ],
-    "name": "The Crown and Grapes"
-   },
-   {
-    "w": [
-     "Bell",
-     "Horns"
-    ],
-    "name": "The Bell and Horns"
+    "name": "The Castle and Falcon"
    },
    {
     "w": [
@@ -1386,27 +1387,6 @@ const DAYS = [
      "Crown"
     ],
     "name": "The Crown and Castle"
-   },
-   {
-    "w": [
-     "Crown",
-     "Horns"
-    ],
-    "name": "The Crown and Horns"
-   },
-   {
-    "w": [
-     "Crown",
-     "Falcon"
-    ],
-    "name": "The Crown and Falcon"
-   },
-   {
-    "w": [
-     "Castle",
-     "Falcon"
-    ],
-    "name": "The Castle and Falcon"
    },
    {
     "w": [
@@ -1421,18 +1401,48 @@ const DAYS = [
      "Grapes"
     ],
     "name": "The Fox and Grapes"
+   },
+   {
+    "w": [
+     "Crown",
+     "Horns"
+    ],
+    "name": "The Crown and Horns"
+   },
+   {
+    "w": [
+     "Bell",
+     "Horns"
+    ],
+    "name": "The Bell and Horns"
+   },
+   {
+    "w": [
+     "Crown",
+     "Grapes"
+    ],
+    "name": "The Crown and Grapes"
+   },
+   {
+    "w": [
+     "Crown",
+     "Falcon"
+    ],
+    "name": "The Crown and Falcon"
    }
   ],
   "name": {
-   "pub": "The Thomas Lloyd",
+   "sign": "<svg viewBox=\"0 0 320 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A pub sign\"><rect x=\"6\" y=\"8\" width=\"10\" height=\"40\" rx=\"2\" fill=\"#3a2414\"/><path d=\"M16 22H300\" stroke=\"#3a2414\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M16 40 L60 22\" stroke=\"#3a2414\" stroke-width=\"4\"/><path d=\"M80 22v28M240 22v28\" stroke=\"#3a2414\" stroke-width=\"3\" stroke-dasharray=\"5 3\"/><rect x=\"36\" y=\"48\" width=\"248\" height=\"200\" rx=\"12\" fill=\"#3a2414\"/><rect x=\"44\" y=\"56\" width=\"232\" height=\"184\" rx=\"8\" fill=\"#f6ecd6\" stroke=\"#e8b64c\" stroke-width=\"3\"/><g transform=\"translate(78 0)\"><path d=\"M-15 226V170Q-15 156 0 156Q15 156 15 170V226Z\" fill=\"#b8323a\" stroke=\"#3a2414\" stroke-width=\"2.5\"/><circle cx=\"0\" cy=\"142\" r=\"11\" fill=\"#f2d4b8\" stroke=\"#3a2414\" stroke-width=\"2.5\"/><path d=\"M-11 132v-12l5 6 6-9 6 9 5-6v12z\" fill=\"#e8b64c\" stroke=\"#3a2414\" stroke-width=\"2\"/><path d=\"M-4 160v66\" stroke=\"#ffffff\" stroke-width=\"4\"/></g><g transform=\"translate(119 0)\"><path d=\"M-15 226V170Q-15 156 0 156Q15 156 15 170V226Z\" fill=\"#3a2414\" stroke=\"#3a2414\" stroke-width=\"2.5\"/><circle cx=\"0\" cy=\"142\" r=\"11\" fill=\"#f2d4b8\" stroke=\"#3a2414\" stroke-width=\"2.5\"/><path d=\"M-16 131h32\" stroke=\"#3a2414\" stroke-width=\"5\"/><path d=\"M-9 129q9-12 18 0\" fill=\"#3a2414\"/><path d=\"M-4 156h8v10h-8z\" fill=\"#ffffff\"/></g><g transform=\"translate(160 0)\"><path d=\"M-15 226V170Q-15 156 0 156Q15 156 15 170V226Z\" fill=\"#3a2414\" stroke=\"#3a2414\" stroke-width=\"2.5\"/><circle cx=\"0\" cy=\"142\" r=\"11\" fill=\"#f2d4b8\" stroke=\"#3a2414\" stroke-width=\"2.5\"/><path d=\"M-13 134q0-14 13-14t13 14v14q-4 4-6-2v-10M13 134v14q4 4 6-2\" fill=\"#ffffff\" stroke=\"#3a2414\" stroke-width=\"1.5\"/><path d=\"M-3 156h6v12h-6z\" fill=\"#ffffff\"/></g><g transform=\"translate(201 0)\"><path d=\"M-15 226V170Q-15 156 0 156Q15 156 15 170V226Z\" fill=\"#b8323a\" stroke=\"#3a2414\" stroke-width=\"2.5\"/><circle cx=\"0\" cy=\"142\" r=\"11\" fill=\"#f2d4b8\" stroke=\"#3a2414\" stroke-width=\"2.5\"/><rect x=\"-9\" y=\"112\" width=\"18\" height=\"20\" fill=\"#3a2414\"/><path d=\"M16 166L34 210\" stroke=\"#999\" stroke-width=\"3\"/><path d=\"M-15 196h30\" stroke=\"#ffffff\" stroke-width=\"3\"/></g><g transform=\"translate(242 0)\"><path d=\"M-15 226V170Q-15 156 0 156Q15 156 15 170V226Z\" fill=\"#d9cfb4\" stroke=\"#3a2414\" stroke-width=\"2.5\"/><circle cx=\"0\" cy=\"142\" r=\"11\" fill=\"#f2d4b8\" stroke=\"#3a2414\" stroke-width=\"2.5\"/><ellipse cx=\"0\" cy=\"132\" rx=\"17\" ry=\"4\" fill=\"#9a5b2a\"/><path d=\"M-9 131q9-12 18 0\" fill=\"#9a5b2a\"/><path d=\"M22 150V226M16 150v-10M22 150v-12M28 150v-10M16 150h12\" stroke=\"#9a5b2a\" stroke-width=\"3\" fill=\"none\"/></g></svg>",
+   "pub": "The Five Alls",
+   "ask": "Which pub does this sign stand for?",
    "o": [
-    "Warwick",
-    "Coventry",
-    "Birmingham",
-    "Stratford-upon-Avon"
+    "The Five Alls",
+    "The Four Alls",
+    "The Jolly Farmers",
+    "The Five Bells"
    ],
-   "hint": "A son of the banking family who supported the town's jail, asylum and schools.",
-   "why": "The pub is a former Lloyds bank on Warwick's Market Square."
+   "hint": "Count them. Each one does something for all.",
+   "why": "An old joke sign: the king rules all, the parson prays for all, the lawyer pleads for all, the soldier fights for all, and the farmer, John Bull, pays for all. The Four Alls leaves one out."
   }
  },
  {
@@ -1494,13 +1504,6 @@ const DAYS = [
   "real": [
    {
     "w": [
-     "Crown",
-     "Glove"
-    ],
-    "name": "The Crown and Glove"
-   },
-   {
-    "w": [
      "Lamb",
      "Star"
     ],
@@ -1508,17 +1511,24 @@ const DAYS = [
    },
    {
     "w": [
-     "Anchor",
-     "Star"
-    ],
-    "name": "The Star and Anchor"
-   },
-   {
-    "w": [
      "Crown",
      "Hand"
     ],
     "name": "The Hand and Crown"
+   },
+   {
+    "w": [
+     "Compasses",
+     "Crown"
+    ],
+    "name": "The Crown and Compasses"
+   },
+   {
+    "w": [
+     "Crown",
+     "Magpie"
+    ],
+    "name": "The Magpie and Crown"
    },
    {
     "w": [
@@ -1530,16 +1540,9 @@ const DAYS = [
    {
     "w": [
      "Crown",
-     "Shears"
+     "Glove"
     ],
-    "name": "The Crown and Shears"
-   },
-   {
-    "w": [
-     "Anchor",
-     "Cock"
-    ],
-    "name": "The Cock and Anchor"
+    "name": "The Crown and Glove"
    },
    {
     "w": [
@@ -1550,17 +1553,24 @@ const DAYS = [
    },
    {
     "w": [
-     "Cock",
-     "Lion"
+     "Anchor",
+     "Cock"
     ],
-    "name": "The Cock and Lion"
+    "name": "The Cock and Anchor"
    },
    {
     "w": [
-     "Compasses",
-     "Crown"
+     "Anchor",
+     "Star"
     ],
-    "name": "The Crown and Compasses"
+    "name": "The Star and Anchor"
+   },
+   {
+    "w": [
+     "Crown",
+     "Shears"
+    ],
+    "name": "The Crown and Shears"
    },
    {
     "w": [
@@ -1571,10 +1581,10 @@ const DAYS = [
    },
    {
     "w": [
-     "Crown",
-     "Magpie"
+     "Cock",
+     "Lion"
     ],
-    "name": "The Magpie and Crown"
+    "name": "The Cock and Lion"
    }
   ],
   "name": {
@@ -1662,6 +1672,13 @@ const DAYS = [
    },
    {
     "w": [
+     "Cat",
+     "Lion"
+    ],
+    "name": "The Cat and Lion"
+   },
+   {
+    "w": [
      "Hare",
      "Lamb"
     ],
@@ -1673,25 +1690,20 @@ const DAYS = [
      "Lion"
     ],
     "name": "The Lion and Lamb"
-   },
-   {
-    "w": [
-     "Cat",
-     "Lion"
-    ],
-    "name": "The Cat and Lion"
    }
   ],
   "name": {
-   "pub": "The Six Chimneys",
+   "sign": "<svg viewBox=\"0 0 320 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A pub sign\"><rect x=\"6\" y=\"8\" width=\"10\" height=\"40\" rx=\"2\" fill=\"#3a2414\"/><path d=\"M16 22H300\" stroke=\"#3a2414\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M16 40 L60 22\" stroke=\"#3a2414\" stroke-width=\"4\"/><path d=\"M80 22v28M240 22v28\" stroke=\"#3a2414\" stroke-width=\"3\" stroke-dasharray=\"5 3\"/><rect x=\"36\" y=\"48\" width=\"248\" height=\"200\" rx=\"12\" fill=\"#3a2414\"/><rect x=\"44\" y=\"56\" width=\"232\" height=\"184\" rx=\"8\" fill=\"#f6ecd6\" stroke=\"#e8b64c\" stroke-width=\"3\"/><path d=\"M110 222q-28-4-20-30t30-28\" stroke=\"#3a2414\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"128\" cy=\"186\" rx=\"30\" ry=\"40\" fill=\"#6b6b6b\" stroke=\"#3a2414\" stroke-width=\"3\"/><circle cx=\"128\" cy=\"128\" r=\"26\" fill=\"#6b6b6b\" stroke=\"#3a2414\" stroke-width=\"3\"/><path d=\"M108 112l-4-24 18 12zM148 112l4-24-18 12z\" fill=\"#6b6b6b\" stroke=\"#3a2414\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"119\" cy=\"126\" r=\"4\" fill=\"#e8b64c\"/><circle cx=\"137\" cy=\"126\" r=\"4\" fill=\"#e8b64c\"/><path d=\"M124 138q4 4 8 0\" stroke=\"#3a2414\" stroke-width=\"2\" fill=\"none\"/><g transform=\"rotate(-35 196 160)\"><path d=\"M196 118q-16 0-16 16 0 8 6 12-8 6-8 18 0 20 18 20t18-20q0-12-8-18 6-4 6-12 0-16-16-16z\" fill=\"#9a5b2a\" stroke=\"#3a2414\" stroke-width=\"3\"/><path d=\"M196 70V122\" stroke=\"#3a2414\" stroke-width=\"5\"/><path d=\"M196 130V176\" stroke=\"#e8b64c\" stroke-width=\"2\"/></g><path d=\"M150 108L240 196\" stroke=\"#3a2414\" stroke-width=\"3\"/><path d=\"M152 176q18-6 30-24\" stroke=\"#6b6b6b\" stroke-width=\"10\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+   "pub": "The Cat and Fiddle",
+   "ask": "Which pub does this sign stand for?",
    "o": [
-    "Wakefield",
-    "Halifax",
-    "Huddersfield",
-    "Pontefract"
+    "The Cat and Fiddle",
+    "The Cat and Bagpipes",
+    "The Puss in Boots",
+    "The Fiddler's Arms"
    ],
-   "hint": "Named after a Tudor mansion that stood nearby until it collapsed in 1941.",
-   "why": "The Six Chimneys was a Tudor mansion and a Wakefield landmark until it fell down in 1941."
+   "hint": "Hey diddle diddle.",
+   "why": "From the nursery rhyme. The sign often shows the cat playing the fiddle."
   }
  },
  {

@@ -197,8 +197,18 @@ NAMES = {
  "foxanchor": dict(pub="The Fox and Anchor, famous for breakfasts", ask="Which London market is it beside?", o=["Smithfield","Billingsgate","Covent Garden","Spitalfields"], hint="The porters there handle meat.",
    why="It has fed Smithfield's meat-market porters early in the morning for over a century. The building dates from 1897-9."),
 }
-NAME_ORDER = ["ingoldsby","hornby","cushing","segrave","phillips","scotts","moon",
-              "eagle","wells","hope","lloyd","brodrick","chimneys","foxanchor"]
+# Bonus rounds by weekday: Mon, Wed, Fri and Sun are "the name's the clue"; Tue, Thu and Sat are "read the sign".
+import os, sys as _sys
+_sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from signs import SIGNS
+BONUS = [["name:ingoldsby","sign:crown anchor","name:cushing","sign:hat tun","name:phillips","sign:swan necks","name:moon"],
+         ["name:eagle","sign:world upside","name:hope","sign:five alls","name:brodrick","sign:cat fiddle","name:foxanchor"]]
+# kept for later weeks: names hornby, segrave, scotts, wells, lloyd, chimneys; sign elephant castle
+def bonus(wk, d):
+    kind, k = BONUS[wk][d].split(":")
+    if kind == "name": return NAMES[k]
+    sg = SIGNS[k]
+    return dict(sign=sg["svg"], pub=sg["pub"], ask="Which pub does this sign stand for?", o=sg["o"], hint=sg["hint"], why=sg["why"])
 
 # ---- spare words: two per board that make real pubs with some tiles but belong to none of today's ----
 FAMILIAR = """Crown Anchor Bell Fox Lion Swan Castle Star Horse Dog Bull Ship Lamb Hare Cock Rose Plough Grapes Compasses
@@ -236,13 +246,14 @@ USED = {}
 DAYS_OUT = []
 for wk, boards in enumerate((W1, W2)):
     for d in range(7):
-        nm = NAMES[NAME_ORDER[wk*7 + d]]
+        nm = bonus(wk, d)
         if d < 6:
             b = boards[d]
             tiles = [w for k in b for w in k.split()]
             # the name round mustn't give away a pair on the same day's board
             for k in b:
                 assert P[k][0].lower() not in nm["pub"].lower(), (wk, d, k)
+                assert nm["pub"].lower() != P[k][0].lower(), (wk, d, k)
             spares = choose_spares(b, wk * 7 + d)
             tiles = tiles + spares
             print(f"week {wk+1} day {d+1}: spares {spares}")
