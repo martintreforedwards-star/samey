@@ -120,6 +120,10 @@
           <option value="Puce">Puce</option>
           <option value="Snug">Snug</option>
           <option value="Fauve">Fauve</option>
+          <option value="Scran">Scran</option>
+          <option value="Toque">Toque</option>
+          <option value="Footman">Footman</option>
+          <option value="Snafu">Snafu</option>
           <option value="Lexicon">Lexicon</option>
           <option value="All / general">All / general</option>
         </select>
@@ -235,6 +239,10 @@
   if (game === "puce") $("game").value = "Puce";
   if (game === "snug") $("game").value = "Snug";
   if (game === "fauve") $("game").value = "Fauve";
+  if (game === "scran") $("game").value = "Scran";
+  if (game === "toque") $("game").value = "Toque";
+  if (game === "footman") $("game").value = "Footman";
+  if (game === "snafu") $("game").value = "Snafu";
   if (game === "lexicon") $("game").value = "Lexicon";
   const type = (q.get("type") || "").toLowerCase();
   const typeMap = { puzzle: "Puzzle issue", bug: "Bug", idea: "Idea", other: "Other" };
@@ -293,6 +301,10 @@
   if (game === "puce") $("back").href = "/puce/";
   if (game === "snug") $("back").href = "/snug/";
   if (game === "fauve") $("back").href = "/fauve/";
+  if (game === "scran") $("back").href = "/scran/";
+  if (game === "toque") $("back").href = "/toque/";
+  if (game === "footman") $("back").href = "/footman/";
+  if (game === "snafu") $("back").href = "/snafu/";
   if (game === "lexicon") $("back").href = "/lexicon/";
 
   let skipNudge = false;

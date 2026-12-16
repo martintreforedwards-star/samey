@@ -104,7 +104,11 @@
     { id: "offstage", name: "Offstage", href: "/offstage/", c: "#1f6b5c", blurb: "Classic stories retold by the minor characters.", added: "2026-12-15" },
     { id: "puce", name: "Puce", href: "/puce/", c: "#8e3b5e", blurb: "Colour words: name the shade, and why puce means flea.", added: "2026-12-15" },
     { id: "snug", name: "Snug", href: "/snug/", c: "#9a4f12", blurb: "Pair the words into real pubs. Mind the traps.", added: "2026-12-16" },
-    { id: "fauve", name: "Fauve", href: "/fauve/", c: "#b8400a", blurb: "Genres: the words we sort art, books, films and music with.", added: "2026-12-17", from: "2026-12-17" }
+    { id: "fauve", name: "Fauve", href: "/fauve/", c: "#b8400a", blurb: "Genres: the words we sort art, books, films and music with.", added: "2026-12-17", from: "2026-12-17" },
+    { id: "scran", name: "Scran", href: "/scran/", c: "#c2702b", blurb: "Food and drink words: balti, bara brith and Bombay duck.", added: "2026-12-16" },
+    { id: "toque", name: "Toque", href: "/toque/", c: "#d52b1e", blurb: "Canadian words, from double-double to b'y.", added: "2026-12-16" },
+    { id: "footman", name: "Footman", href: "/footman/", c: "#2f4858", blurb: "Upstairs, downstairs: butlers, tweenies and Your Grace.", added: "2026-12-16" },
+    { id: "snafu", name: "Snafu", href: "/snafu/", c: "#4b5a2a", blurb: "Military words: radio talk, nicknames and old warfare.", added: "2026-12-16" }
   ];
   // A game with a from date stays off every list until that day starts, on the player's own clock.
   GAMES = GAMES.filter(function (g) {
@@ -116,8 +120,8 @@
   /* Themes for the "Today's games" grid on the home page. Every game in GAMES should be in exactly one group;
      anything left out lands in a final "More games" group so it never disappears. */
   var GROUPS = [
-    { name: "Meanings", note: "Synonyms, lost words and local words", ids: ["samey", "spinonym", "passe", "natter", "gaggle", "gamey", "dollop", "fig", "shades", "gift", "puce"] },
-    { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony", "posh", "namesake", "hamlet", "snug"] },
+    { name: "Meanings", note: "Synonyms, lost words and local words", ids: ["samey", "spinonym", "passe", "natter", "gaggle", "gamey", "dollop", "fig", "shades", "gift", "puce", "scran", "toque"] },
+    { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony", "posh", "namesake", "hamlet", "snug", "footman", "snafu"] },
     { name: "Spelling and sound", note: "Spelling, punctuation, word parts and how words sound", ids: ["dotty", "mispelt", "fixy", "phoney", "rhymey", "thorn", "gonna", "fillum", "selador", "lilt"] },
     { name: "Grammar", note: "How sentences fit together, from prepositions to pronouns, plus a little logic", ids: ["syntaxed", "twixt", "tiddly", "thee", "oxen", "mote", "octopi", "ergo", "worser", "fork"] },
     { name: "Books, poems and phrases", note: "Literature, films of books and figures of speech", ids: ["incipit", "versed", "forsooth", "idiomy", "doornail", "splash", "whisper", "ruby", "gonzago", "folderol", "offstage", "fauve"] }
