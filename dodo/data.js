@@ -309,5 +309,55 @@ const DAYS = [
     m: [["Bradshaw", "railway timetable"], ["A to Z", "street map"], ["Teletext", "news on the TV"], ["phone box", "mobile phone"]],
     q: {ask: "Oldest to newest children's TV show, by first broadcast", i: [["Watch with Mother", "1952"], ["Blue Peter", "1958"], ["Play School", "1964"], ["Teletubbies", "1997"]], n: "Blue Peter is the longest-running children's TV programme in the world."},
     s: {t: "on the wagon", c: "The water cart: a promise to drink only water", o: ["A circus wagon", "A hay cart at harvest", "A bandwagon"], n: "From American 'on the water wagon'. Handy for Dry January."}
+  },
+  /* ---------- Week 7 (added 16 Dec 2026, first plays 4 Jan 2027) ---------- */
+  /* Mon */ {
+    p: {t: "vicissitudes", h: "“After all the vicissitudes of the war years, they finally settled in Kent.”", c: "Ups and downs; changes of fortune", o: ["Long journeys", "Petty quarrels", "Formal visits"], n: "From Latin vicissitudo, change. Suggested by Karen (@scotlander), who reckons it's on its way out."},
+    x: {f: "old words for drunk", w: ["squiffy", "sozzled", "tiddly"], odd: "skint", n: "Skint means broke, from skinned. Tiddly may come from rhyming slang: tiddlywink, drink."},
+    m: [["rag-and-bone man", "recycling centre"], ["coalman", "central heating"], ["bus conductor", "ticket machine"], ["video shop", "streaming"]],
+    q: {ask: "Oldest to newest way to play recorded music", i: [["Gramophone record", "1890s"], ["Cassette tape", "1960s"], ["Compact disc", "1982"], ["MP3 player", "1998"]], n: "Philips launched the compact cassette in 1963."},
+    s: {t: "cut to the chase", c: "Early films that skipped the dull bits to get to the chase", o: ["Fox hunting", "Horse racing commentary", "Police radio"], n: "Silent comedies often ended in a chase, and 'cut to the chase' was a script direction."}
+  },
+  /* Tue */ {
+    p: {t: "furbelow", h: "“Her bonnet was all frills and furbelows.”", c: "A showy frill or flounce on clothes", o: ["A fur-lined boot", "A small lapdog", "A loud sneeze"], n: "From French falbala, a flounce. Frills and furbelows usually come as a pair."},
+    x: {f: "old words for nonsense", w: ["codswallop", "poppycock", "tommyrot"], odd: "hornswoggle", n: "To hornswoggle is to cheat. Poppycock comes from Dutch."},
+    m: [["typewriter", "laptop"], ["Filofax", "phone calendar"], ["fax machine", "email"], ["encyclopaedia set", "Wikipedia"]],
+    q: {ask: "Smallest to largest old measure for liquids", i: [["Gill", "¼ pint"], ["Pint", "1 pint"], ["Quart", "2 pints"], ["Gallon", "8 pints"]], n: "A quart is a quarter of a gallon. 'Mind your Ps and Qs' may come from pints and quarts chalked up in pubs."},
+    s: {t: "tape a programme", c: "Video cassette recorders", o: ["Sticky tape", "Ticker tape", "Measuring tape"], n: "We still 'tape' things, on hard drives and phones."}
+  },
+  /* Wed */ {
+    p: {t: "mountebank", h: "“Don't trust him: he's a mountebank in a fancy hat.”", c: "A swindler or charlatan", o: ["A riverbank", "A mountain guide", "A pawnbroker"], n: "Italian monta in banco: climb on the bench, as quack doctors did to sell their cures."},
+    x: {f: "old words for a fool", w: ["nincompoop", "numbskull", "dunderhead"], odd: "curmudgeon", n: "A curmudgeon is grumpy, not foolish."},
+    m: [["town crier", "local news"], ["telegram", "text message"], ["milk float", "supermarket delivery"], ["Ceefax", "news app"]],
+    q: {ask: "Oldest to newest way to send a message", i: [["Penny Black stamp", "1840"], ["Telephone", "1876"], ["Office fax", "1980s"], ["Text message", "1992"]], n: "The first text, sent in 1992, said Merry Christmas."},
+    s: {t: "cliffhanger", c: "Serial stories that left a hero hanging off a cliff", o: ["Rock climbing", "Seaside piers", "Mountain railways"], n: "Thomas Hardy left a character dangling over a cliff at the end of an 1873 instalment. Silent film serials made it a habit."}
+  },
+  /* Thu */ {
+    p: {t: "bombazine", h: "“The widow arrived in black bombazine.”", c: "A twilled fabric, often black, worn for mourning", o: ["A bomb disposal suit", "A spicy stew", "A brass instrument"], n: "Silk and wool, or cotton. It faded with Victorian mourning customs."},
+    x: {f: "old words for a fight", w: ["fisticuffs", "set-to", "dust-up"], odd: "hoedown", n: "A hoedown is a lively country dance."},
+    m: [["carbon paper", "photocopier"], ["slide rule", "calculator"], ["pager", "mobile phone"], ["record player", "smart speaker"]],
+    q: {ask: "Lightest to heaviest old weight", i: [["Ounce", "1 oz"], ["Pound", "16 oz"], ["Stone", "14 lb"], ["Hundredweight", "112 lb"]], n: "Twenty hundredweight make a ton."},
+    s: {t: "hang fire", c: "A musket slow to go off", o: ["Waiting to light a bonfire", "Hanging a picture", "A smoking chimney"], n: "When the priming flashed but the main charge was slow, the gun hung fire."}
+  },
+  /* Fri */ {
+    p: {t: "gallimaufry", h: "“The attic was a gallimaufry of old toys, books and lampshades.”", c: "A jumble, a hotchpotch", o: ["A stone bird bath", "A wild party", "A wardrobe"], n: "From French galimafrée, a stew of leftovers."},
+    x: {f: "old words for a sweetheart", w: ["paramour", "swain", "beau"], odd: "chaperone", n: "The chaperone was there to keep the sweethearts apart."},
+    m: [["Polaroid", "phone camera"], ["road atlas", "sat nav"], ["phone book", "search engine"], ["Walkman", "streaming"]],
+    q: {ask: "When these first went on sale in Britain, oldest first", i: [["Tea", "1650s"], ["Fish and chips", "1860s"], ["Sliced bread", "1930"], ["Instant coffee", "1939"]], n: "Tea arrived in London coffee houses in the 1650s."},
+    s: {t: "red-letter day", c: "Church calendars that printed feast days in red", o: ["Royal Mail delivery days", "Pay day", "School report day"], n: "Ordinary days were printed in black."}
+  },
+  /* Sat */ {
+    p: {t: "slugabed", h: "“Up you get, you slugabed: it's nearly noon.”", c: "Someone who stays in bed late", o: ["A garden pest", "A camp bed", "A lazy dog"], n: "Juliet's nurse calls her one in Romeo and Juliet."},
+    x: {f: "old words for a toilet", w: ["privy", "jakes", "garderobe"], odd: "pantry", n: "A garderobe was a castle's toilet, often a hole above the moat."},
+    m: [["tin bath", "bathroom"], ["outside loo", "indoor toilet"], ["washboard", "washing machine"], ["warming pan", "electric blanket"]],
+    q: {ask: "Oldest to newest way to get about", i: [["Penny-farthing", "1870s"], ["Safety bicycle", "1885"], ["Ford Model T", "1908"], ["Mini", "1959"]], n: "The safety bicycle, with equal wheels and a chain, was far less likely to pitch you over the handlebars."},
+    s: {t: "pin money", c: "An allowance for a wife's pins and small expenses", o: ["Bowling winnings", "Tailors' wages", "Sewing class fees"], n: "Pins were once costly enough to budget for."}
+  },
+  /* Sun */ {
+    p: {t: "sesquipedalian", h: "“His sesquipedalian speeches sent the whole class to sleep.”", c: "Fond of long words", o: ["Walking a long way", "Lasting a century and a half", "Having many feet"], n: "From the Roman poet Horace: sesquipedalia verba, words a foot and a half long."},
+    x: {f: "old exclamations", w: ["gadzooks", "zounds", "egad"], odd: "gazebo", n: "Zounds is short for 'God's wounds'. A gazebo is a summer house."},
+    m: [["gas lamp", "light bulb"], ["horse and cart", "delivery van"], ["coal fire", "radiator"], ["candle", "torch"]],
+    q: {ask: "Earliest to latest invention", i: [["Spinning jenny", "1764"], ["Stephenson's Rocket", "1829"], ["Electric light bulb", "1879"], ["Television (Baird)", "1926"]], n: "Joseph Swan in England and Thomas Edison in America both had working bulbs by 1879."},
+    s: {t: "full steam ahead", c: "Steamships at full power", o: ["Laundry steam presses", "Kettles", "Turkish baths"], n: "Ordered on the engine-room telegraph."}
   }
 ];
