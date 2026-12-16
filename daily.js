@@ -108,7 +108,11 @@
     { id: "scran", name: "Scran", href: "/scran/", c: "#c2702b", blurb: "Food and drink words: balti, bara brith and Bombay duck.", added: "2026-12-16" },
     { id: "toque", name: "Toque", href: "/toque/", c: "#d52b1e", blurb: "Canadian words, from double-double to b'y.", added: "2026-12-16" },
     { id: "footman", name: "Footman", href: "/footman/", c: "#2f4858", blurb: "Upstairs, downstairs: butlers, tweenies and Your Grace.", added: "2026-12-16" },
-    { id: "snafu", name: "Snafu", href: "/snafu/", c: "#4b5a2a", blurb: "Military words: radio talk, nicknames and old warfare.", added: "2026-12-16" }
+    { id: "snafu", name: "Snafu", href: "/snafu/", c: "#4b5a2a", blurb: "Military words: radio talk, nicknames and old warfare.", added: "2026-12-16" },
+    { id: "biro", name: "Biro", href: "/biro/", c: "#2440a8", blurb: "Brand names that became words: biro, hoover, escalator.", added: "2026-12-16" },
+    { id: "hiraeth", name: "Hiraeth", href: "/hiraeth/", c: "#3c7a89", blurb: "Words English lacks: hiraeth, hygge, oxter.", added: "2026-12-16" },
+    { id: "tethera", name: "Tethera", href: "/tethera/", c: "#7a6a4f", blurb: "Counting words: yan, tan, tethera, score and gross.", added: "2026-12-16" },
+    { id: "slips", name: "Slips", href: "/slips/", c: "#a67c00", blurb: "Slips of the tongue: spoonerisms and malapropisms.", added: "2026-12-16" }
   ];
   // A game with a from date stays off every list until that day starts, on the player's own clock.
   GAMES = GAMES.filter(function (g) {
@@ -120,9 +124,9 @@
   /* Themes for the "Today's games" grid on the home page. Every game in GAMES should be in exactly one group;
      anything left out lands in a final "More games" group so it never disappears. */
   var GROUPS = [
-    { name: "Meanings", note: "Synonyms, lost words and local words", ids: ["samey", "spinonym", "passe", "natter", "gaggle", "gamey", "dollop", "fig", "shades", "gift", "puce", "scran", "toque"] },
-    { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony", "posh", "namesake", "hamlet", "snug", "footman", "snafu"] },
-    { name: "Spelling and sound", note: "Spelling, punctuation, word parts and how words sound", ids: ["dotty", "mispelt", "fixy", "phoney", "rhymey", "thorn", "gonna", "fillum", "selador", "lilt"] },
+    { name: "Meanings", note: "Synonyms, lost words and local words", ids: ["samey", "spinonym", "passe", "natter", "gaggle", "gamey", "dollop", "fig", "shades", "gift", "puce", "scran", "toque", "hiraeth"] },
+    { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony", "posh", "namesake", "hamlet", "snug", "footman", "snafu", "biro", "tethera"] },
+    { name: "Spelling and sound", note: "Spelling, punctuation, word parts and how words sound", ids: ["dotty", "mispelt", "fixy", "phoney", "rhymey", "thorn", "gonna", "fillum", "selador", "lilt", "slips"] },
     { name: "Grammar", note: "How sentences fit together, from prepositions to pronouns, plus a little logic", ids: ["syntaxed", "twixt", "tiddly", "thee", "oxen", "mote", "octopi", "ergo", "worser", "fork"] },
     { name: "Books, poems and phrases", note: "Literature, films of books and figures of speech", ids: ["incipit", "versed", "forsooth", "idiomy", "doornail", "splash", "whisper", "ruby", "gonzago", "folderol", "offstage", "fauve"] }
   ];
