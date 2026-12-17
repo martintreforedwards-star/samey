@@ -213,7 +213,7 @@ const THEMES = {
     name: "Lallans", sub: "Scots and Ulster Scots. What does it mean?",
     qs: [
       {big: "fankle", q: "If your wool is in a fankle, it's…", c: "tangled", x: ["damp", "lost", "dyed"], n: "A <i>fankle</i> is a tangle or a muddle. You can get your thoughts in one too."},
-      {big: "blether", q: "If you're having a blether, you're…", c: "chatting", x: ["arguing", "sleeping", "drinking"], n: "A <i>blether</i> is a chat, or a person who talks too much. It's the same word as English <i>blather</i>, from Old Norse."},
+      {big: "blether", q: "If you're having a blether, you're…", c: "chattering idly", x: ["arguing", "sleeping", "drinking"], n: "A <i>blether</i> is idle, often empty-headed talk: a long natter about nothing much. A blether is also a person who won't stop talking. It's the same word as English <i>blather</i>, from Old Norse <i>blaðra</i>, to talk nonsense."},
       {big: "kirk", q: "What's the kirk?", c: "the church", x: ["the pub", "the school", "the harbour"], n: "Scots <i>kirk</i>, from Old Norse <i>kirkja</i>. The Church of Scotland is still known as the Kirk."},
       {big: "wean", q: "What's a wean?", c: "a child", x: ["a whinge", "a wagon", "a puppy"], n: "<i>Wean</i>, from “wee ane”, a little one. It's heard in the west of Scotland and across Ulster."},
       {big: "hoke", q: "Ulster Scots. If you hoke in your bag, you…", c: "rummage", x: ["sneeze", "hum", "pay"], n: "To <i>hoke</i> is to root around or dig. “Hoke in the drawer for the scissors.”"}
