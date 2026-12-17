@@ -189,11 +189,29 @@
     return parts.join(" · ");
   }
   var FRIEND_TEXT = "Samey and friends: free daily word games, a few minutes each. Have a go: https://samey.uk/";
+  // The link a player sends from a game's own page; the home page and pages that aren't games send the whole site.
+  function friendText() {
+    var g = here !== "samey" && GAMES.filter(function (x) { return x.id === here; })[0];
+    return g ? g.name + ", a free daily word game. " + g.blurb + " Have a go: https://samey.uk" + g.href : FRIEND_TEXT;
+  }
+  // A Share link for the row under the games bar. The text only shows on pages with a text menu (Dotty, Spinonym).
+  function shareLink(cls, label) {
+    var a = el("a", cls), t = el("span", null, label);
+    a.href = "https://samey.uk" + location.pathname; a.setAttribute("role", "button"); a.setAttribute("aria-label", "Share this page with a friend");
+    if (!label) a.append(icon("M12 15V3M7 8l5-5 5 5M5 13v7h14v-7"));
+    a.append(t);
+    a.onclick = function (e) { e.preventDefault(); shareOrCopy(t, friendText(), "Copied"); };
+    a.onkeydown = function (e) { if (e.key === " ") { e.preventDefault(); a.click(); } };
+    return a;
+  }
   // Opens the phone's share menu, or copies the text where there isn't one.
   function shareOrCopy(btn, text, copied) {
     if (navigator.share) { navigator.share({ text: text }).catch(function () {}); return; }
     var byHand = function () { window.prompt("Copy this to share:", text); };
-    try { navigator.clipboard.writeText(text).then(function () { btn.textContent = copied; }, byHand); } catch (e) { byHand(); }
+    try { navigator.clipboard.writeText(text).then(function () {
+      var was = btn.textContent; if (was === copied) return;
+      btn.textContent = copied; setTimeout(function () { btn.textContent = was; }, 2500);
+    }, byHand); } catch (e) { byHand(); }
   }
   function shareText(s) {
     var done = GAMES.filter(function (g) { return s.g[g.id]; });
@@ -303,15 +321,16 @@
   function addMeta(box) {
     var nx = box.nextElementSibling;
     if (nx && nx.classList.contains("sy-meta")) return;
-    if (document.querySelector(".navlinks a[href^='/support/']")) return; // page has its own Feedback / Support us menu (Dotty, Spinonym)
+    var own = document.querySelector(".navlinks a[href^='/support/']"); // page has its own Feedback / Support us menu (Dotty, Spinonym)
+    if (own) { if (!document.querySelector(".sy-navshare")) own.parentNode.insertBefore(shareLink("navlink sy-navshare", "Share"), own); return; }
     var row = el("div", "sy-meta"), g = encodeURIComponent(here);
-    var fb = el("a"); fb.href = "/feedback/?game=" + g;
+    var fb = el("a", "sy-fb"); fb.href = "/feedback/?game=" + g; fb.setAttribute("aria-label", "Feedback");
     fb.append(icon("M4 5h16v11H9l-5 4z"), el("span", null, "Feedback"));
     var lx = el("a"); lx.href = "/lexicon/" + (here === "lexicon" ? "" : "?game=" + g);
     lx.append(icon("M5 4h10a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4zM5 16a4 4 0 0 1 4-4h10"), el("span", null, here === "lexicon" ? "Lexicon" : "Terms"));
     var sp = el("a", "sy-support"); sp.href = "/support/?game=" + g;
     sp.append(icon("M12 20s-7-4.4-9.2-8.6A4.8 4.8 0 0 1 12 6.6a4.8 4.8 0 0 1 9.2 4.8C19 15.6 12 20 12 20z"), el("span", null, "Support the games"));
-    if (here === "lexicon") row.append(fb, sp); else row.append(fb, lx, sp);
+    if (here === "lexicon") row.append(fb, shareLink("sy-share", ""), sp); else row.append(fb, lx, shareLink("sy-share", ""), sp);
     box.parentNode.insertBefore(row, box.nextSibling);
   }
   /* "New here? Start with these three": a small starter route above the full grid, so 21 games isn't daunting.
@@ -424,6 +443,8 @@
       ".sy-bar::-webkit-scrollbar{display:none}" +
       ".sy-meta{display:flex;justify-content:flex-end;gap:8px;margin:4px 0 10px;font-family:var(--body,inherit);font-size:.9rem}" +
       ".sy-meta a{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 14px;border-radius:999px;border:1.5px solid " + L + ";background:" + S + ";color:" + I + ";text-decoration:none;font-weight:700}" +
+      ".sy-meta .sy-share span:empty{display:none}.sy-meta .sy-share svg{stroke-linecap:round}" +
+      "@media (max-width:480px){.sy-meta .sy-fb span{display:none}.sy-meta{gap:6px}.sy-meta a{padding:0 11px;line-height:1.25}.sy-meta a.sy-fb,.sy-meta a.sy-share{min-width:42px;justify-content:center}}" + // room for Share on phones; the footer has Send feedback too
       ".sy-meta a:hover,.sy-meta a:focus-visible{border-color:" + I + "}" +
       ".sy-meta svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}" +
       ".sy-meta a.sy-support{background:" + A + ";border-color:" + A + ";color:" + AI + ";box-shadow:0 2px 8px color-mix(in srgb," + A + " 35%,transparent)}" +
