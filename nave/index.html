@@ -2,7 +2,6 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nave</title>
 <meta name="description" content="A daily game of church words, from thuribles to misericords. Find your way round the plan, then four more rounds.">
@@ -96,7 +95,7 @@ footer{margin-top:18px;text-align:center}
 <script>
 // ---- Which day is on screen ----
 // ?day=N plays Nave No. N; #test plays without saving.
-// Preview (unlisted) from Thu 17 Dec 2026, which is No. 1. Reset START and drop the noindex at launch. DAYS in data.js run Monday first,
+// Live from Thu 17 Dec 2026, which is No. 1. DAYS in data.js run Monday first,
 // so WD lines the rounds up with the real weekday (Thu to Sat get the tougher rounds; Sunday is the boss day).
 const START=Date.UTC(2026,11,17);
 const WD=(new Date(START).getUTCDay()+6)%7;

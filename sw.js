@@ -8,7 +8,7 @@
    You don't need to touch this file when you edit a game. Bump VERSION only if you add a
    new game you want saved for offline play on install (add it to PRECACHE too), or if you
    ever want to wipe everyone's offline copy. */
-const VERSION = "v42";
+const VERSION = "v43";
 const CACHE = "samey-" + VERSION;
 const FONT_CACHE = "samey-fonts";
 const NETWORK_TIMEOUT = 4000;
@@ -17,7 +17,7 @@ const NETWORK_TIMEOUT = 4000;
 // words.txt (2.7 MB) is left out to spare mobile data; it is cached the first time Samey or Spinonym loads it.
 const PRECACHE = [
   // Icons for the "Fancy another?" cards on each result screen.
-  "/icons/samey.svg", "/spinonym/favicon.svg", "/dotty/favicon.svg", "/syntaxed/favicon.svg", "/passe/favicon.svg", "/natter/favicon.svg", "/roots/favicon.svg", "/rizz/favicon.svg", "/babel/favicon.svg", "/rhymey/favicon.svg", "/phoney/favicon.svg", "/idiomy/favicon.svg", "/incipit/favicon.svg", "/versed/favicon.svg", "/gamey/favicon.svg", "/dodo/favicon.svg", "/inkling/favicon.svg", "/forsooth/favicon.svg", "/gaggle/favicon.svg", "/fixy/favicon.svg", "/mispelt/favicon.svg", "/mither/favicon.svg", "/twixt/favicon.svg", "/doornail/favicon.svg", "/splash/favicon.svg", "/diachrony/favicon.svg", "/whisper/favicon.svg", "/tiddly/favicon.svg", "/thee/favicon.svg", "/dollop/favicon.svg", "/oxen/favicon.svg", "/octopi/favicon.svg", "/mote/favicon.svg", "/ergo/favicon.svg", "/ruby/favicon.svg", "/fig/favicon.svg", "/posh/favicon.svg", "/gonzago/favicon.svg", "/thorn/favicon.svg", "/gonna/favicon.svg", "/selador/favicon.svg", "/fillum/favicon.svg", "/lilt/favicon.svg", "/worser/favicon.svg", "/fork/favicon.svg", "/folderol/favicon.svg", "/shades/favicon.svg", "/gift/favicon.svg", "/hamlet/favicon.svg", "/namesake/favicon.svg", "/offstage/favicon.svg", "/puce/favicon.svg", "/snug/favicon.svg", "/boggart/favicon.svg", "/albeit/favicon.svg", "/casey/favicon.svg", "/afrit/favicon.svg", "/fauve/favicon.svg", "/scran/favicon.svg", "/toque/favicon.svg", "/footman/favicon.svg", "/snafu/favicon.svg", "/biro/favicon.svg", "/hiraeth/favicon.svg", "/tethera/favicon.svg", "/slips/favicon.svg",
+  "/icons/samey.svg", "/spinonym/favicon.svg", "/dotty/favicon.svg", "/syntaxed/favicon.svg", "/passe/favicon.svg", "/natter/favicon.svg", "/roots/favicon.svg", "/rizz/favicon.svg", "/babel/favicon.svg", "/rhymey/favicon.svg", "/phoney/favicon.svg", "/idiomy/favicon.svg", "/incipit/favicon.svg", "/versed/favicon.svg", "/gamey/favicon.svg", "/dodo/favicon.svg", "/inkling/favicon.svg", "/forsooth/favicon.svg", "/gaggle/favicon.svg", "/fixy/favicon.svg", "/mispelt/favicon.svg", "/mither/favicon.svg", "/twixt/favicon.svg", "/doornail/favicon.svg", "/splash/favicon.svg", "/diachrony/favicon.svg", "/whisper/favicon.svg", "/tiddly/favicon.svg", "/thee/favicon.svg", "/dollop/favicon.svg", "/oxen/favicon.svg", "/octopi/favicon.svg", "/mote/favicon.svg", "/ergo/favicon.svg", "/ruby/favicon.svg", "/fig/favicon.svg", "/posh/favicon.svg", "/gonzago/favicon.svg", "/thorn/favicon.svg", "/gonna/favicon.svg", "/selador/favicon.svg", "/fillum/favicon.svg", "/lilt/favicon.svg", "/worser/favicon.svg", "/fork/favicon.svg", "/folderol/favicon.svg", "/shades/favicon.svg", "/gift/favicon.svg", "/hamlet/favicon.svg", "/namesake/favicon.svg", "/offstage/favicon.svg", "/puce/favicon.svg", "/snug/favicon.svg", "/boggart/favicon.svg", "/albeit/favicon.svg", "/casey/favicon.svg", "/afrit/favicon.svg", "/nave/favicon.svg", "/fauve/favicon.svg", "/scran/favicon.svg", "/toque/favicon.svg", "/footman/favicon.svg", "/snafu/favicon.svg", "/biro/favicon.svg", "/hiraeth/favicon.svg", "/tethera/favicon.svg", "/slips/favicon.svg",
   "/", "/daily.js", "/favicon.svg", "/manifest.webmanifest", "/icons/icon-192.png",
   "/spinonym/", "/spinonym/puzzles.js",
   "/dotty/", "/syntaxed/", "/passe/", "/natter/",
@@ -76,6 +76,7 @@ const PRECACHE = [
   "/scran/", "/scran/data.js",
   "/toque/", "/toque/data.js",
   "/footman/", "/footman/data.js",
+  "/nave/", "/nave/data.js",
   "/snafu/", "/snafu/data.js",
   "/biro/", "/biro/data.js",
   "/hiraeth/", "/hiraeth/data.js",

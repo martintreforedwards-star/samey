@@ -116,7 +116,8 @@
     { id: "boggart", name: "Boggart", href: "/boggart/", c: "#4a6b1f", blurb: "Folklore: ghosts, monsters and odd old customs.", added: "2026-12-17", from: "2026-12-17" },
     { id: "albeit", name: "Albeit", href: "/albeit/", c: "#3b3f8f", blurb: "Clauses: stand alone, or needs more?", added: "2026-12-17", from: "2026-12-17" },
     { id: "casey", name: "Casey", href: "/casey/", c: "#7a2e8e", blurb: "Cases: who did what to whom?", added: "2026-12-17", from: "2026-12-17" },
-    { id: "afrit", name: "Afrit", href: "/afrit/", c: "#9e2a2b", blurb: "Cryptic clues, one trick at a time.", added: "2026-12-17", from: "2026-12-17" }
+    { id: "afrit", name: "Afrit", href: "/afrit/", c: "#9e2a2b", blurb: "Cryptic clues, one trick at a time.", added: "2026-12-17", from: "2026-12-17" },
+    { id: "nave", name: "Nave", href: "/nave/", c: "#5b3f8c", blurb: "Church words: thuribles, vergers and where the misericords are.", added: "2026-12-17" }
   ];
   // A game with a from date stays off every list until that day starts, on the player's own clock.
   GAMES = GAMES.filter(function (g) {
@@ -129,7 +130,7 @@
      anything left out lands in a final "More games" group so it never disappears. */
   var GROUPS = [
     { name: "Meanings", note: "Synonyms, lost words and local words", ids: ["samey", "spinonym", "passe", "natter", "gaggle", "gamey", "fig", "shades", "gift", "puce", "scran", "toque", "hiraeth"] },
-    { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony", "posh", "namesake", "hamlet", "snug", "footman", "biro"] },
+    { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony", "posh", "namesake", "hamlet", "snug", "footman", "biro", "nave"] },
     { name: "Spelling and sound", note: "Spelling, punctuation, word parts and how words sound", ids: ["dotty", "mispelt", "fixy", "phoney", "rhymey", "thorn", "gonna", "fillum", "selador", "lilt", "slips", "snafu", "tethera"] },
     { name: "Grammar", note: "How sentences fit together, from prepositions to pronouns, plus a little logic", ids: ["syntaxed", "twixt", "tiddly", "thee", "oxen", "mote", "octopi", "ergo", "worser", "fork", "albeit", "casey", "dollop"] },
     { name: "Books, poems and phrases", note: "Literature, films of books and figures of speech", ids: ["incipit", "versed", "forsooth", "idiomy", "doornail", "splash", "whisper", "ruby", "gonzago", "folderol", "offstage", "fauve", "boggart", "afrit"] }
