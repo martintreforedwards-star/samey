@@ -443,6 +443,16 @@ const THEMES = {
       {big: "plates", q: "What does it mean?", c: "feet", x: ["hands", "dishes", "shoes"], n: "Rhyming slang, plates of meat, which Polari took on board."},
       {big: "cackle", q: "What does it mean?", c: "a chat, a gossip", x: ["a laugh at someone", "a drink", "a dance"], n: "To <i>cackle</i>, to chatter. So: “The hairdresser had nothing for the rent, so he sold his clothes and walked home for a gossip.”"}
     ]
+  },
+  tywydd: {
+    name: "Welsh weather", sub: "Mist, rain and a lost ram. What does the Welsh mean?",
+    qs: [
+      {big: "tarth", q: "It's lying low over the fields at dawn. What is it?", c: "mist", x: ["frost", "dew", "snow"], n: "Welsh <i>tarth</i> is mist or haze, and also steam or vapour, so it suits mist that seems to rise off the ground."},
+      {big: "niwlog", q: "If the forecast says <i>niwlog</i>, it will be…", c: "foggy", x: ["sunny", "windy", "icy"], n: "From <i>niwl</i>, the everyday Welsh word for fog or mist. Cornish has <i>niwl</i> too."},
+      {big: "fel hwrdd mewn niwl", q: "Literally “like a ram in fog”. If that's you, you're…", c: "confused", x: ["stubborn", "soaking wet", "in a hurry"], n: "<i>Hwrdd</i> is a ram and <i>niwl</i> is fog. He's lost, helpless and probably about to walk into a gate."},
+      {big: "bwrw hen wragedd a ffyn", q: "It's raining hard. What is Welsh rain made of?", c: "old women and sticks", x: ["cats and dogs", "frogs and fishes", "buckets and spades"], n: "<i>Mae'n bwrw hen wragedd a ffyn</i>: “it's raining old women and sticks”. Nobody is sure why."},
+      {big: "fel gafr ar daranau", q: "Literally “like a goat in thunder”. If that's you, you're…", c: "in a wild state of excitement", x: ["fast asleep", "very hungry", "quietly pleased"], n: "<i>Gafr</i> is a goat and <i>taranau</i> is thunder. The t turns to d after <i>ar</i>, “on”: that's a Welsh mutation."}
+    ]
   }
 };
 // Monday first. Each weekday works through its own list, one step per week, then starts again.
@@ -452,7 +462,7 @@ const SLOTS = [
   ["tongue", "tongue2", "tongue3", "tongue4", "tongue5", "tongue6"],
   ["cousin", "cousin2", "cousin3", "cousin4", "cousin5", "cousin6"],
   ["map", "map2", "map3", "map4", "map5", "map6"],
-  ["lallans", "lallans2", "lallans3", "lallans4", "lallans5", "lallans6", "lallans7"],
+  ["lallans", "lallans2", "lallans3", "lallans4", "tywydd", "lallans5", "lallans6", "lallans7"],
   ["newt", "hidden", "newt2", "hidden2", "newt3", "hidden3"],
   ["ghost", "story", "ghost2", "story2", "ghost3", "story3"],
   ["polari", "polari2", "polari3", "polari4", "polari5", "polari6"]
