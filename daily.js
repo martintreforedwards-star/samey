@@ -179,11 +179,28 @@
   // Scores a game reported before this file loaded (e.g. a finished game reopened) are replayed at the end of this file,
   // once everything they draw with is set up.
 
+  function themeCounts(done) {
+    var left = done.length, parts = [];
+    GROUPS.forEach(function (gr) {
+      var n = done.filter(function (g) { return gr.ids.indexOf(g.id) >= 0; }).length;
+      if (n) { parts.push(gr.name + " " + n); left -= n; }
+    });
+    if (left) parts.push("More games " + left);
+    return parts.join(" · ");
+  }
+  var FRIEND_TEXT = "Samey and friends: free daily word games, a few minutes each. Have a go: https://samey.uk/";
+  // Opens the phone's share menu, or copies the text where there isn't one.
+  function shareOrCopy(btn, text, copied) {
+    if (navigator.share) { navigator.share({ text: text }).catch(function () {}); return; }
+    var byHand = function () { window.prompt("Copy this to share:", text); };
+    try { navigator.clipboard.writeText(text).then(function () { btn.textContent = copied; }, byHand); } catch (e) { byHand(); }
+  }
   function shareText(s) {
     var done = GAMES.filter(function (g) { return s.g[g.id]; });
     var date = new Date().toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
-    return "My samey.uk set · " + date + "\n" +
-      done.map(function (g) { return g.name + " " + s.g[g.id]; }).join("\n") +
+    // Up to five games get a line each; more than that and it's a count per theme, so the message stays short.
+    var lines = done.length <= 5 ? done.map(function (g) { return g.name + " " + s.g[g.id]; }).join("\n") : themeCounts(done);
+    return "My samey.uk set · " + date + "\n" + lines +
       "\n" + (done.length === GAMES.length ? "All " + (WORDS[GAMES.length] || GAMES.length) + " done 🏆" : done.length + " of " + GAMES.length + " done") + "\nYour go: https://samey.uk/ #sameyuk";
   }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
@@ -204,11 +221,7 @@
     if (n >= 2) {
       var btn = el("button", "sy-set-share", "Share today's set");
       btn.type = "button";
-      btn.onclick = function () {
-        var text = shareText(readSet());
-        if (navigator.share) { navigator.share({ text: text }).catch(function () {}); return; }
-        try { navigator.clipboard.writeText(text).then(function () { btn.textContent = "Copied"; }); } catch (e) {}
-      };
+      btn.onclick = function () { shareOrCopy(btn, shareText(readSet()), "Copied"); };
       box.append(btn);
     }
     // Tip-jar line on the result screen, unless the game already shows its own (Samey, Spinonym, Dotty).
@@ -342,6 +355,16 @@
     bar.setAttribute("role", "img"); bar.setAttribute("aria-label", n + " of " + GAMES.length + " played");
     fillEl.style.width = (n / GAMES.length * 100) + "%"; bar.append(fillEl);
     box.append(head, bar);
+    // Share row: "Tell a friend" is always there; "Share today's set" joins it once two games are played.
+    var shares = el("div", "sy-gshare");
+    if (n >= 2) {
+      var setBtn = el("button", "sy-gsharebtn main", "Share today's set"); setBtn.type = "button";
+      setBtn.onclick = function () { shareOrCopy(setBtn, shareText(readSet()), "Copied"); };
+      shares.append(setBtn);
+    }
+    var pal = el("button", "sy-gsharebtn", "Tell a friend"); pal.type = "button";
+    pal.onclick = function () { shareOrCopy(pal, FRIEND_TEXT, "Link copied"); };
+    shares.append(pal); box.append(shares);
     var byId = {}; GAMES.forEach(function (g) { byId[g.id] = g; });
     var seen = {}, groups = GROUPS.map(function (gr) {
       return { name: gr.name, note: gr.note, games: gr.ids.map(function (id) { seen[id] = 1; return byId[id]; }).filter(Boolean) };
@@ -418,6 +441,9 @@
       ".sy-ghead{display:flex;justify-content:space-between;align-items:baseline;gap:8px}" +
       ".sy-ghead h2{margin:0;font-family:var(--display,inherit);font-weight:800;font-size:1.6rem;letter-spacing:-.01em;color:" + I + "}" +
       ".sy-ghead span{font-weight:700;color:" + T + ";font-size:.95rem}" +
+      ".sy-gshare{display:flex;flex-wrap:wrap;gap:8px}" +
+      ".sy-gsharebtn{flex:1 1 auto;min-height:44px;padding:8px 12px;white-space:nowrap;border-radius:999px;border:2px solid #1f7a6d;background:none;color:" + I + ";font:inherit;font-weight:700;cursor:pointer}" +
+      ".sy-gsharebtn.main{background:#1f7a6d;color:#fff}" +
       ".sy-gprog{height:8px;border-radius:999px;background:" + L + ";overflow:hidden}" +
       ".sy-gprog span{display:block;height:100%;background:" + T + ";border-radius:999px;transition:width .4s}" +
       ".sy-gsec{border-bottom:1px solid " + L + "}" +
