@@ -1,5 +1,4 @@
 // Afrit: a daily game of cryptic crossword clues, named after A. F. Ritchie ("Afrit"), mentor of Ximenes.
-// TEST PAGE: deliberately unlinked (not in daily.js, sw.js or the home page) until it's approved.
 // All clues are original to samey.uk. Answers checked letter by letter.
 // 5 rounds a day: spot the definition, name the trick, find the indicator, solve it, fair or foul?
 // DAYS run Monday first; Sunday = boss day.
@@ -41,5 +40,41 @@ const DAYS = [
     {k:"Sunday boss", q:"In an &lit clue, the definition is…", o:["the whole clue","the first word","missing","the last word"], why:"'And literally so': the whole clue is wordplay and definition at once. The hardest kind to write."},
     {k:"Sunday boss", q:"Ximenes was the pen name of…", o:["Derrick Macnutt","Alistair Ferguson Ritchie","John Graham","Edward Powys Mathers"], why:"A. F. Ritchie was Afrit, John Graham was Araucaria, and Edward Powys Mathers was Torquemada."},
     {k:"Sunday boss", q:"Afrit's rule: \"I need not mean what I say, but I must…\"", o:["say what I mean","mean what I say","say it twice","be understood"], why:"A clue may mislead you, but it mustn't lie."},
-    {k:"Sunday boss", q:"Torquemada and Ximenes both took their pen names from…", o:["Spanish Inquisitors","Greek gods","racehorses","Roman emperors"], why:"Their successor at the Observer, Azed, is Deza backwards: Diego de Deza, another Inquisitor."} ]
+    {k:"Sunday boss", q:"Torquemada and Ximenes both took their pen names from…", o:["Spanish Inquisitors","Greek gods","racehorses","Roman emperors"], why:"Their successor at the Observer, Azed, is Deza backwards: Diego de Deza, another Inquisitor."} ],
+  // ===== Week 2 =====
+  [ {k:"Spot the definition", q:"Glide on ice with stake broken (5)", ask:"Which part is the definition?", o:["glide on ice","stake","broken","with"], why:"SKATE is an anagram of STAKE. 'Broken' is the indicator, 'with' the link."},
+    {k:"Name the trick", q:"Canoe sinking in the ocean (5)", ask:"What kind of wordplay is this?", o:["anagram","hidden word","charade","homophone"], why:"CANOE rearranged ('sinking') gives OCEAN."},
+    {k:"Find the indicator", q:"Bird in new rental (4)", ask:"Which word tells you what to do?", o:["in","bird","new","rental"], why:"'In' signals the hidden word: neW RENtal."},
+    {k:"Solve it", q:"Train carriage (5)", ask:"What's the answer?", o:["COACH","TRAIN","WAGON","TUTOR"], why:"A double definition: to train someone is to coach them, and a carriage is a coach."},
+    {k:"Fair or foul?", q:"Tar for skill (3)", ask:"The answer is ART. Fair or foul?", o:["Foul: nothing says rearrange","Fair"], why:"An anagram needs an indicator. Without one, the solver has no reason to shuffle TAR."} ],
+  [ {k:"Spot the definition", q:"Pan and cake make a breakfast treat (7)", ask:"Which part is the definition?", o:["breakfast treat","pan","cake","make"], why:"PAN + CAKE = PANCAKE. 'Make' links the wordplay to the definition."},
+    {k:"Name the trick", q:"Pan returned for a short sleep (3)", ask:"What kind of wordplay is this?", o:["reversal","hidden word","anagram","double definition"], why:"PAN returned gives NAP."},
+    {k:"Find the indicator", q:"Sea, it's said, to look (3)", ask:"Which words tell you what to do?", o:["it's said","sea","look"], why:"'It's said' signals a sound-alike: SEA sounds like SEE."},
+    {k:"Solve it", q:"Some uncle verily is smart (6)", ask:"What's the answer?", o:["CLEVER","BRAINY","SHREWD","ASTUTE"], why:"Hidden in 'unCLE VERily'. 'Some' is the indicator."},
+    {k:"Fair or foul?", q:"Pan returned for a short sleep (3)", ask:"In an Across clue, the answer is NAP. Fair or foul?", o:["Fair","Foul: 'returned' can't mean reversed"], why:"Returned, going back, sent back: all fine reversal indicators, Across or Down."} ],
+  [ {k:"Spot the definition", q:"Regal, stirred, is a beer (5)", ask:"Which part is the definition?", o:["beer","regal","stirred","is a"], why:"LAGER is an anagram of REGAL."},
+    {k:"Name the trick", q:"Fellow leaves for fruit (5)", ask:"What kind of wordplay is this?", o:["charade","container","hidden word","reversal"], why:"MAN (fellow) + GO (leaves) = MANGO."},
+    {k:"Find the indicator", q:"Rats coming back to shine (4)", ask:"Which words tell you what to do?", o:["coming back","rats","shine","to"], why:"RATS coming back is STAR. To shine is to star."},
+    {k:"Solve it", q:"Knows, by the sound of it, a facial feature (4)", ask:"What's the answer?", o:["NOSE","KNEE","CHIN","BROW"], why:"KNOWS sounds like NOSE."},
+    {k:"Fair or foul?", q:"Fellow leaves for fruit (5)", ask:"Is 'leaves' a fair way to clue GO?", o:["Fair: to leave is to go","Foul: leaves grow on trees"], why:"Misdirection is the point. The surface makes you think of trees, but 'leaves' really can mean 'goes'."} ],
+  [ {k:"Spot the definition", q:"Joint below, out of place (5)", ask:"Which part is the definition?", o:["joint","below","out of place"], why:"ELBOW is an anagram of BELOW."},
+    {k:"Name the trick", q:"Fish only (4)", ask:"What kind of wordplay is this?", o:["double definition","hidden word","reversal","charade"], why:"SOLE is a fish, and sole means only."},
+    {k:"Find the indicator", q:"Dear, sadly, to peruse (4)", ask:"Which word tells you what to do?", o:["sadly","dear","peruse","to"], why:"'Sadly' tells you to rearrange DEAR into READ."},
+    {k:"Solve it", q:"Stain: bachelor gets plenty (4)", ask:"What's the answer?", o:["BLOT","SPOT","MARK","SMUT"], why:"B (bachelor, a common abbreviation) + LOT (plenty) = BLOT."},
+    {k:"Fair or foul?", q:"Fish only (4)", ask:"The answer is SOLE. Fair or foul?", o:["Fair","Foul: there's no wordplay"], why:"A double definition is fair: each half is a definition, and together they pin down the answer."} ],
+  [ {k:"Spot the definition", q:"Prize sent back to a cabinet part (6)", ask:"Which part is the definition?", o:["cabinet part","prize","sent back","to"], why:"REWARD (prize) sent back is DRAWER."},
+    {k:"Name the trick", q:"Sailor inside street, beginning (5)", ask:"What kind of wordplay is this?", o:["container","charade","anagram","reversal"], why:"TAR (a sailor) goes inside ST (street): S(TAR)T."},
+    {k:"Find the indicator", q:"Write, we're told, correct (5)", ask:"Which words tell you what to do?", o:["we're told","write","correct"], why:"WRITE sounds like RIGHT, which means correct."},
+    {k:"Solve it", q:"Fruit found in pea relish (4)", ask:"What's the answer?", o:["PEAR","PLUM","LIME","DATE"], why:"Hidden in 'PEA Relish'."},
+    {k:"Fair or foul?", q:"Fruit pea relish (4)", ask:"The answer is PEAR. Fair or foul?", o:["Foul: nothing says it's hidden","Fair"], why:"A hidden word needs an indicator such as 'in', 'some' or 'found in'."} ],
+  [ {k:"Spot the definition", q:"Rioted wildly? That's the editor (6)", ask:"Which part is the definition?", o:["editor","rioted","wildly","that's the"], why:"EDITOR is an anagram of RIOTED."},
+    {k:"Name the trick", q:"Rows, we hear, for a flower (4)", ask:"What kind of wordplay is this?", o:["homophone","double definition","anagram","hidden word"], why:"ROWS sounds like ROSE."},
+    {k:"Find the indicator", q:"Doom brought up? Temper! (4)", ask:"In a DOWN clue: which words tell you what to do?", o:["brought up","doom","temper"], why:"In a Down clue, 'brought up' reverses DOOM into MOOD."},
+    {k:"Solve it", q:"Garden: parking by the ship of Noah (4)", ask:"What's the answer?", o:["PARK","PLOT","YARD","LAWN"], why:"P (parking) + ARK (Noah's ship) = PARK."},
+    {k:"Fair or foul?", q:"Flower of London (6)", ask:"The answer is THAMES. Fair or foul?", o:["Fair: it's a cryptic definition","Foul: there's no wordplay"], why:"The whole clue is one misleading definition: a 'flower' is something that flows. An old chestnut, but fair."} ],
+  [ {k:"Sunday boss", q:"Composer's hand on the elevated railway (6)", ask:"What's the answer?", o:["HANDEL","HAYDN","MAHLER","ELGAR"], why:"HAND + EL (an elevated railway, setters' favourite abbreviation) = HANDEL."},
+    {k:"Sunday boss", q:"Setters call an anagram indicator…", o:["an anagrind","a scrambler","a mixer","a twister"], why:"Setters' slang: anagram + indicator."},
+    {k:"Sunday boss", q:"Araucaria, the Guardian's great libertarian, was…", o:["John Graham","Derrick Macnutt","Jonathan Crowther","Edward Powys Mathers"], why:"A vicar who set for the Guardian for over 50 years. Araucaria is the monkey puzzle tree."},
+    {k:"Sunday boss", q:"Squares that only one answer passes through are nicknamed…", o:["unches","blanks","lonelies","singles"], why:"Short for unchecked squares. Ximeneans count how many a word may have."},
+    {k:"Sunday boss", q:"In clues, 'sailor' often stands for…", o:["AB, TAR or OS","SAIL","NAVY","SEA"], why:"AB (able seaman), TAR (Jack Tar) and OS (ordinary seaman): setters' shorthand."} ]
 ];
