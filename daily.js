@@ -114,7 +114,8 @@
     { id: "tethera", name: "Tethera", href: "/tethera/", c: "#7a6a4f", blurb: "Counting words: yan, tan, tethera, score and gross.", added: "2026-12-16" },
     { id: "slips", name: "Slips", href: "/slips/", c: "#a67c00", blurb: "Slips of the tongue: spoonerisms and malapropisms.", added: "2026-12-16" },
     { id: "boggart", name: "Boggart", href: "/boggart/", c: "#4a6b1f", blurb: "Folklore: ghosts, monsters and odd old customs.", added: "2026-12-17", from: "2026-12-17" },
-    { id: "albeit", name: "Albeit", href: "/albeit/", c: "#3b3f8f", blurb: "Clauses: stand alone, or needs more?", added: "2026-12-17", from: "2026-12-17" }
+    { id: "albeit", name: "Albeit", href: "/albeit/", c: "#3b3f8f", blurb: "Clauses: stand alone, or needs more?", added: "2026-12-17", from: "2026-12-17" },
+    { id: "casey", name: "Casey", href: "/casey/", c: "#7a2e8e", blurb: "Cases: who did what to whom?", added: "2026-12-17", from: "2026-12-17" }
   ];
   // A game with a from date stays off every list until that day starts, on the player's own clock.
   GAMES = GAMES.filter(function (g) {
@@ -129,7 +130,7 @@
     { name: "Meanings", note: "Synonyms, lost words and local words", ids: ["samey", "spinonym", "passe", "natter", "gaggle", "gamey", "dollop", "fig", "shades", "gift", "puce", "scran", "toque", "hiraeth"] },
     { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony", "posh", "namesake", "hamlet", "snug", "footman", "snafu", "biro", "tethera", "boggart"] },
     { name: "Spelling and sound", note: "Spelling, punctuation, word parts and how words sound", ids: ["dotty", "mispelt", "fixy", "phoney", "rhymey", "thorn", "gonna", "fillum", "selador", "lilt", "slips"] },
-    { name: "Grammar", note: "How sentences fit together, from prepositions to pronouns, plus a little logic", ids: ["syntaxed", "twixt", "tiddly", "thee", "oxen", "mote", "octopi", "ergo", "worser", "fork", "albeit"] },
+    { name: "Grammar", note: "How sentences fit together, from prepositions to pronouns, plus a little logic", ids: ["syntaxed", "twixt", "tiddly", "thee", "oxen", "mote", "octopi", "ergo", "worser", "fork", "albeit", "casey"] },
     { name: "Books, poems and phrases", note: "Literature, films of books and figures of speech", ids: ["incipit", "versed", "forsooth", "idiomy", "doornail", "splash", "whisper", "ruby", "gonzago", "folderol", "offstage", "fauve"] }
   ];
   var WORDS = ["", "", "", "", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty"];

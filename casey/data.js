@@ -1,10 +1,10 @@
 // Casey: a daily game of cases. Work out who did what to whom from the word endings alone.
-// TEST PAGE: deliberately unlinked (not in daily.js, sw.js or the home page) until it's approved.
 // 5 rounds a day: who did it? (German), who did what? (Latin), right ending, where? (Finnish/Russian), English fossils.
 // DAYS run Monday first; Sunday = boss day.
 // Round fields: k = category, q = question (___ = the gap), ask = word list shown under it, o = options (answer first; shuffled per day), why = shown after answering.
 
 const DAYS = [
+  // ===== Week 1 =====
   [ {k:"Who did it?", q:"Der Hund beißt den Mann.", ask:"der = the (doer) · den = the (done to) · Hund = dog · Mann = man · beißt = bites. Who bites?", o:["the dog","the man"], why:"Der marks the subject, den the object. Man bites dog would be 'Der Mann beißt den Hund'."},
     {k:"Who did what?", q:"Puella rosam amat.", ask:"puella = girl (doer) · rosam = rose (done to) · amat = loves", o:["the girl loves the rose","the rose loves the girl"], why:"-a marks the doer and -am the thing done to. Latin endings do the job English gives to word order."},
     {k:"Right ending", q:"Der Mann sieht ___ Hund.", ask:"The man sees the dog. Pick the word for 'the'.", o:["den","der","dem"], why:"The dog is being seen, so it's the object: den. Masculine words show the change from der to den."},
@@ -39,5 +39,41 @@ const DAYS = [
     {k:"Sunday boss", q:"Which of these languages has about fifteen cases?", o:["Finnish","Spanish","Italian","English"], why:"Many of them are for places: in, into, out of, on, onto, off."},
     {k:"Sunday boss", q:"Sanskrit has…", o:["eight cases","two cases","no cases","twenty cases"], why:"Including the instrumental (with what) and the locative (where)."},
     {k:"Sunday boss", q:"The vocative is the case for…", o:["calling someone","giving","owning","going somewhere"], why:"Et tu, Brute? Brutus becomes Brute when you speak to him."},
-    {k:"Sunday boss", q:"Changing a verb's form is conjugation. Changing a noun's form is…", o:["declension","inflation","derivation","conjunction"], why:"Both are kinds of inflection: endings that show a word's job."} ]
+    {k:"Sunday boss", q:"Changing a verb's form is conjugation. Changing a noun's form is…", o:["declension","inflation","derivation","conjunction"], why:"Both are kinds of inflection: endings that show a word's job."} ],
+  // ===== Week 2 =====
+  [ {k:"Who did it?", q:"Der Lehrer hilft dem Schüler.", ask:"der Lehrer = the teacher · dem Schüler = the pupil · hilft = helps. Who helps whom?", o:["the teacher helps the pupil","the pupil helps the teacher"], why:"Helfen takes the dative in German: you give help to someone, so it's dem Schüler."},
+    {k:"Who did what?", q:"Dominus servum vocat.", ask:"dominus = master · servum = servant · vocat = calls", o:["the master calls the servant","the servant calls the master"], why:"For words like these, -us marks the doer and -um the one done to."},
+    {k:"Right ending", q:"Ich sehe ___ Frau.", ask:"I see the woman. Frau is feminine. die, der or den?", o:["die","der","den"], why:"Feminine nouns keep die as the object. Only masculine der changes to den."},
+    {k:"Where?", q:"Finnish talo = house. What does taloon mean?", o:["into the house","in the house","out of the house","the house's"], why:"Taloon is 'into', talossa 'in', talosta 'out of': three cases for one house."},
+    {k:"English fossils", q:"Whence means…", o:["from where","to where","at where","why"], why:"So 'from whence' says 'from' twice, though Shakespeare and the King James Bible both use it."} ],
+  [ {k:"Who did it?", q:"Den Schlüssel gibt die Mutter dem Sohn.", ask:"den Schlüssel = the key · die Mutter = the mother · dem Sohn = to the son. Who gets the key?", o:["the son","the mother"], why:"Dem marks the receiver. The key comes first only for emphasis."},
+    {k:"Who did what?", q:"Servus domino cibum dat.", ask:"servus = servant · domino = to the master · cibum = food · dat = gives", o:["the servant gives the master food","the master gives the servant food"], why:"Domino is dative, 'to the master'. Servus has the doer's ending, -us."},
+    {k:"Right ending", q:"Dominus ___ librum dat.", ask:"The master gives the boy a book. Boy: puer, puerum or puero?", o:["puero","puerum","puer"], why:"Puero is dative, 'to the boy'. Puerum would make the boy the thing being given."},
+    {k:"Where?", q:"Russian: what does iz Moskvy mean?", o:["from Moscow","in Moscow","to Moscow","near Moscow"], why:"Iz means 'out of' and takes the genitive: Moskva becomes Moskvy."},
+    {k:"English fossils", q:"In methinks, the me is…", o:["a dative: 'it seems to me'","the subject: 'I think'","a plural","a spelling mistake"], why:"Old English me þyncþ, 'it seems to me'. The thinking happened to you, not by you."} ],
+  [ {k:"Who did it?", q:"Dem Hund gefällt der Ball.", ask:"dem Hund = (to) the dog · der Ball = the ball · gefällt = pleases. Who likes what?", o:["the dog likes the ball","the ball likes the dog"], why:"German says 'the ball pleases the dog'. The one who likes it goes in the dative."},
+    {k:"Who did what?", q:"Puellae canem amant.", ask:"puellae = the girls · canem = dog · amant = (they) love", o:["the girls love the dog","the dog loves the girls"], why:"Puellae can mean 'to the girl', 'of the girl' or 'the girls'. The plural verb, amant, settles it."},
+    {k:"Right ending", q:"Er gibt ___ Kind einen Apfel.", ask:"He gives the child an apple. Kind is neuter (das Kind). das, dem or den?", o:["dem","das","den"], why:"The child receives the apple: dative, dem, for masculine and neuter alike."},
+    {k:"Where?", q:"Finnish: what does talolla mean?", o:["at or on the house","in the house","into the house","from inside the house"], why:"-lla means 'at' or 'on': the outside cases. Pöydällä is 'on the table'."},
+    {k:"English fossils", q:"\"Woe is me\" once meant…", o:["woe is to me","I am woe","I'm sad, me","my woe"], why:"Me here is an old dative: '(there is) woe to me'."} ],
+  [ {k:"Who did it?", q:"Den Fisch frisst die Katze.", ask:"den Fisch = the fish · die Katze = the cat · frisst = eats. Who eats?", o:["the cat","the fish"], why:"Den marks the fish as the object, so the cat is doing the eating, wherever it stands."},
+    {k:"Who did what?", q:"Agricola cum cane ambulat.", ask:"agricola = farmer · cum cane = with the dog · ambulat = walks. Who's the subject?", o:["the farmer","the dog"], why:"Cum takes the ablative, so canis becomes cane. Agricola is the one walking."},
+    {k:"Right ending", q:"Puer ___ rosam dat.", ask:"The boy gives the girl a rose. Girl: puella, puellam or puellae?", o:["puellae","puellam","puella"], why:"The girl receives the rose: dative, puellae."},
+    {k:"Where?", q:"Finnish: what does Helsingistä mean?", o:["from Helsinki","in Helsinki","to Helsinki","near Helsinki"], why:"-stä (or -sta) means 'out of', so from Helsinki. Helsingissä is in it."},
+    {k:"English fossils", q:"Whose was first the possessive of…", o:["both who and what","whom only","which only","whoever"], why:"Old English hwæs belonged to both hwā (who) and hwæt (what). That's why 'the house whose roof leaked' is fine."} ],
+  [ {k:"Who did it?", q:"Der Junge zeigt dem Mädchen den Weg.", ask:"der Junge = the boy · dem Mädchen = to the girl · den Weg = the way · zeigt = shows. Who shows the way?", o:["the boy","the girl"], why:"Der Junge is the subject. Mädchen is neuter, so it's dem Mädchen in the dative."},
+    {k:"Who did what?", q:"Canem puer puellae dat.", ask:"canem = dog · puer = boy · puellae = to the girl · dat = gives", o:["the boy gives the girl a dog","the girl gives the boy a dog","the dog gives the boy a girl"], why:"Canem is what's given, puer the giver, puellae the receiver."},
+    {k:"Right ending", q:"Ich danke ___ Lehrer.", ask:"I thank the teacher. Danken takes the dative. der, den or dem?", o:["dem","den","der"], why:"You give thanks to someone, so German uses the dative: dem Lehrer."},
+    {k:"Where?", q:"Polish Warszawa = Warsaw. What does w Warszawie mean?", o:["in Warsaw","to Warsaw","from Warsaw","Warsaw's"], why:"The locative case, used with w (in). Polish has seven cases."},
+    {k:"English fossils", q:"The -ce in hence, once and twice comes from…", o:["an old -es ending, like the 's","a French spelling","a Latin ending","nothing: it's decoration"], why:"Middle English hennes, ones and twies. The -es was respelt -ce to keep it sounding like s, not z."} ],
+  [ {k:"Who did it?", q:"Dem Mann gibt die Frau den Hund.", ask:"dem Mann = to the man · die Frau = the woman · den Hund = the dog. Who gets the dog?", o:["the man","the woman"], why:"Dem Mann is the receiver; die Frau is the giver, even though she comes second."},
+    {k:"Who did what?", q:"Puerum puella videt.", ask:"puerum = boy · puella = girl · videt = sees", o:["the girl sees the boy","the boy sees the girl"], why:"Puerum has the object ending. Puella is the one looking."},
+    {k:"Right ending", q:"Rosa ___ rubra est.", ask:"The girl's rose is red. Girl's: puella, puellam or puellae?", o:["puellae","puellam","puella"], why:"Puellae is also the genitive, 'of the girl'. Only the sentence tells you which puellae you've got."},
+    {k:"Where?", q:"Finnish: what does kotona mean?", o:["at home","homeward","homeless","a house"], why:"An old case ending, -na, survives in a few words. Kotiin is 'home', as in going home."},
+    {k:"English fossils", q:"Old English nouns had how many main cases?", o:["four or five","two","eight","fifteen"], why:"Nominative, accusative, genitive and dative, plus traces of an instrumental."} ],
+  [ {k:"Sunday boss", q:"The Latin ablative often means…", o:["by, with or from","to or for","of","the one doing it"], why:"Cum cane, 'with the dog'. Ablative is Latin for 'carried away'."},
+    {k:"Sunday boss", q:"Which case marks the owner?", o:["genitive","dative","accusative","nominative"], why:"The girl's rose: rosa puellae. English's 's is the last genitive standing."},
+    {k:"Sunday boss", q:"In German, which pronoun means 'to him'?", o:["ihm","ihn","er"], why:"Er (he), ihn (him, as object), ihm (to him)."},
+    {k:"Sunday boss", q:"Why could Latin poets jumble their word order?", o:["the endings show each word's job","the Romans didn't mind nonsense","Latin has no verbs","music set the order"], why:"With the endings doing the work, order was free for rhythm and emphasis."},
+    {k:"Sunday boss", q:"Hungarian, a distant cousin of Finnish, is often said to have about how many cases?", o:["eighteen","four","two","sixty"], why:"Many of them are for places: in, into, out of, on, onto, off… just like Finnish."} ]
 ];
