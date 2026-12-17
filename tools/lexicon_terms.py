@@ -177,6 +177,8 @@ TERMS = [
  ("finite / non-finite clause", "A finite clause has a verb marked for tense; a non-finite one uses to-, -ing or -ed forms without tense.", "She wants to leave (non-finite)", ["non-finite","finite clause"], ["albeit"]),
  ("infinitive", "The plain form of a verb, with to (to-infinitive) or without it (bare infinitive).", "I want to go; let it go", ["infinitive","infinitives","bare infinitive","to-infinitive"], ["albeit"]),
  ("declension", "Changing a noun, pronoun or adjective's ending to show its job. For verbs it's called conjugation.", "puella, puellam, puellae", ["declension"], ["casey"]),
+ ("cryptic clue", "A crossword clue made of a definition (at the start or end) plus wordplay that leads to the same answer.", "Rat bizarrely showing skill (3) = ART", ["cryptic","anagrind","indicator"], ["afrit"]),
+ ("Ximenean", "Following the fair-play rules for cryptic clues set out by Ximenes (D. S. Macnutt): a definition, sound wordplay, no wasted words.", "no indirect anagrams", ["ximenean","ximenes","libertarian"], ["afrit"]),
  ("small clause", "A subject and a description with no verb, tucked inside a sentence.", "The jury found him guilty", ["small clause","small clauses"], ["albeit"]),
  ("comma splice", "Two independent clauses joined with only a comma.", "It's late, I'm tired.", ["comma splice","asyndeton"], ["albeit"]),
  ("dangling modifier", "An opening phrase that attaches to the wrong subject.", "Walking home, the rain started", ["dangling","danglers","dangler"], ["syntaxed"]),
