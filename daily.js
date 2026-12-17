@@ -127,11 +127,11 @@
   /* Themes for the "Today's games" grid on the home page. Every game in GAMES should be in exactly one group;
      anything left out lands in a final "More games" group so it never disappears. */
   var GROUPS = [
-    { name: "Meanings", note: "Synonyms, lost words and local words", ids: ["samey", "spinonym", "passe", "natter", "gaggle", "gamey", "dollop", "fig", "shades", "gift", "puce", "scran", "toque", "hiraeth"] },
-    { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony", "posh", "namesake", "hamlet", "snug", "footman", "snafu", "biro", "tethera", "boggart"] },
-    { name: "Spelling and sound", note: "Spelling, punctuation, word parts and how words sound", ids: ["dotty", "mispelt", "fixy", "phoney", "rhymey", "thorn", "gonna", "fillum", "selador", "lilt", "slips"] },
-    { name: "Grammar", note: "How sentences fit together, from prepositions to pronouns, plus a little logic", ids: ["syntaxed", "twixt", "tiddly", "thee", "oxen", "mote", "octopi", "ergo", "worser", "fork", "albeit", "casey"] },
-    { name: "Books, poems and phrases", note: "Literature, films of books and figures of speech", ids: ["incipit", "versed", "forsooth", "idiomy", "doornail", "splash", "whisper", "ruby", "gonzago", "folderol", "offstage", "fauve"] }
+    { name: "Meanings", note: "Synonyms, lost words and local words", ids: ["samey", "spinonym", "passe", "natter", "gaggle", "gamey", "fig", "shades", "gift", "puce", "scran", "toque", "hiraeth"] },
+    { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony", "posh", "namesake", "hamlet", "snug", "footman", "biro"] },
+    { name: "Spelling and sound", note: "Spelling, punctuation, word parts and how words sound", ids: ["dotty", "mispelt", "fixy", "phoney", "rhymey", "thorn", "gonna", "fillum", "selador", "lilt", "slips", "snafu", "tethera"] },
+    { name: "Grammar", note: "How sentences fit together, from prepositions to pronouns, plus a little logic", ids: ["syntaxed", "twixt", "tiddly", "thee", "oxen", "mote", "octopi", "ergo", "worser", "fork", "albeit", "casey", "dollop"] },
+    { name: "Books, poems and phrases", note: "Literature, films of books and figures of speech", ids: ["incipit", "versed", "forsooth", "idiomy", "doornail", "splash", "whisper", "ruby", "gonzago", "folderol", "offstage", "fauve", "boggart"] }
   ];
   var WORDS = ["", "", "", "", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty"];
   var here = (location.pathname.split("/")[1] || "samey").toLowerCase();
