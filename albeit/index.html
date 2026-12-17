@@ -121,7 +121,7 @@ const right=i=>st.picks[i]===ROUNDS[i].a||ROUNDS[i].also.includes(st.picks[i]);
 const tagLine=()=>`${isTest?'Test · ':''}No. ${N+1} · ${fmt(N,{weekday:'short',day:'numeric',month:'short'})}`;
 const howTo=`<details class="ex"><summary>How to play</summary><ol class="how">
   <li>Five rounds a day on <b>clauses</b>, the building blocks of every sentence.</li>
-  <li>Stand alone?, what kind?, commas count, join them up, and hidden clauses.</li>
+  <li>Stand alone?, what kind?, commas count, join them up, and hidden clauses or infinitives.</li>
   <li>One go per round. It gets trickier through the week, and Sunday is a boss day.</li></ol></details>`;
 const flagLink=i=>`<a href="/feedback/?game=albeit&type=puzzle&puzzle=${encodeURIComponent('No. '+(N+1)+' · round '+(i+1))}">Tell us</a>`;
 

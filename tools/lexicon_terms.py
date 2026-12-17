@@ -175,6 +175,7 @@ TERMS = [
  ("restrictive / non-restrictive", "A restrictive clause picks out which one (no commas); a non-restrictive clause adds extra detail (commas).", "my brother who is a vet / my brother, who is a vet,", ["restrictive","non-restrictive","defining relative","non-defining"], ["albeit"]),
  ("subordinator", "A word that turns a clause into a dependent one, such as because, although, unless or lest.", "although it was raining", ["subordinator","subordinators","subordinating conjunction"], ["albeit"]),
  ("finite / non-finite clause", "A finite clause has a verb marked for tense; a non-finite one uses to-, -ing or -ed forms without tense.", "She wants to leave (non-finite)", ["non-finite","finite clause"], ["albeit"]),
+ ("infinitive", "The plain form of a verb, with to (to-infinitive) or without it (bare infinitive).", "I want to go; let it go", ["infinitive","infinitives","bare infinitive","to-infinitive"], ["albeit"]),
  ("small clause", "A subject and a description with no verb, tucked inside a sentence.", "The jury found him guilty", ["small clause","small clauses"], ["albeit"]),
  ("comma splice", "Two independent clauses joined with only a comma.", "It's late, I'm tired.", ["comma splice","asyndeton"], ["albeit"]),
  ("dangling modifier", "An opening phrase that attaches to the wrong subject.", "Walking home, the rain started", ["dangling","danglers","dangler"], ["syntaxed"]),
