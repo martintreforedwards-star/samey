@@ -106,7 +106,7 @@ const DAYS = [
     {k:"Wrong partner", q:"Which one sounds wrong?", o:["quick food", "fast food", "quick meal", "fast car"], why:"Food is fast but a meal is quick."},
     {k:"Last one standing", q:"In ‘in good stead’, what did ‘stead’ mean?", o:["advantage", "a horse", "a farm", "a bed"], why:"Stead first meant a place, as it still does in instead. By about 1300 it could also mean help or advantage."} ],
   // Wednesday
-  [ {k:"Only partner", q:"A cloven ___", o:["hoof", "paw", "wing", "beak"], why:"Cloven is an old past form of cleave, to split. Its twin, cleft, got the chin and the stick."},
+  [ {k:"Only partner", q:"A cloven ___", o:["hoof", "paw", "wing", "beak"], why:"Cloven is an old past form of cleave, to split. These days it hardly goes anywhere without its hoof."},
     {k:"Two's company", q:"Which two are poetic?", ask:"Pick two.", two:true, o:["justice", "licence", "weather", "traffic"], why:"Justice is poetic when the punishment fits. Licence is poetic when the facts don't."},
     {k:"Odd one out", q:"Which isn't deep?", o:["traffic", "sleep", "trouble", "snow"], why:"Traffic is heavy."},
     {k:"Wrong partner", q:"Which one sounds wrong?", o:["a tall price", "a tall story", "a tall building", "a high price"], why:"Prices are high or steep."},
@@ -116,7 +116,7 @@ const DAYS = [
     {k:"Two's company", q:"Which two do you spin?", ask:"Pick two.", two:true, o:["a yarn", "a coin", "a ladder", "a promise"], why:"A yarn is both a thread and a tale, and you can spin either."},
     {k:"Odd one out", q:"Which don't you break?", o:["a rumour", "a promise", "the news", "a record"], why:"You spread a rumour, or start one."},
     {k:"Wrong partner", q:"Which one sounds wrong?", o:["a heavy thinker", "a heavy smoker", "a heavy sleeper", "a deep thinker"], why:"You can do a lot of thinking, but only smokers, drinkers and sleepers are heavy."},
-    {k:"Last one standing", q:"In ‘flotsam and jetsam’, what did ‘jetsam’ mean?", o:["goods thrown overboard", "seaweed", "driftwood", "a sunken anchor"], why:"A squashed form of jettison. Flotsam simply floated off the wreck."} ],
+    {k:"Last one standing", q:"In ‘flotsam and jetsam’, what did ‘jetsam’ mean?", o:["goods thrown overboard", "seaweed", "driftwood", "a sunken anchor"], why:"From the same old word as jettison. Flotsam simply floated off the wreck."} ],
   // Friday
   [ {k:"Only partner", q:"An aquiline ___", o:["nose", "chin", "ear", "elbow"], why:"From Latin aquila, eagle: a nose like a beak."},
     {k:"Two's company", q:"Which two do you cast?", ask:"Pick two.", two:true, o:["a vote", "a spell", "an election", "a potion"], why:"To cast is to throw. Elections are held and potions are brewed."},
@@ -144,7 +144,7 @@ const DAYS = [
     {k:"Last one standing", q:"In ‘batten down the hatches’, what did ‘batten’ mean?", o:["a strip of wood", "a heavy rope", "a hammer", "a sailor"], why:"Battens held the tarpaulin tight over a ship's hatches in a storm."} ],
   // Tuesday
   [ {k:"Only partner", q:"An eligible ___", o:["bachelor", "landlord", "uncle", "plumber"], why:"Eligible means fit to be chosen. You can be eligible for a grant too, but it's less romantic."},
-    {k:"Two's company", q:"Which two do you hone?", ask:"Pick two.", two:true, o:["a skill", "a blade", "a mood", "a pillow"], why:"A hone is a whetstone, so a skill is sharpened like a knife."},
+    {k:"Two's company", q:"Which two do you hone?", ask:"Pick two.", two:true, o:["a skill", "a blade", "a mood", "a pillow"], why:"A hone is a fine sharpening stone, so a skill is sharpened like a knife."},
     {k:"Odd one out", q:"Which don't you raise?", o:["a shrug", "a smile", "an eyebrow", "the alarm"], why:"You give a shrug."},
     {k:"Wrong partner", q:"Which one sounds wrong?", o:["light tea", "a light lunch", "light rain", "weak tea"], why:"Tea is weak, though a light meal at teatime is fine."},
     {k:"Last one standing", q:"In ‘cut to the quick’, what did ‘quick’ mean?", o:["living flesh", "speed", "bone", "a short road"], why:"Quick first meant alive, as in the quick and the dead."} ],
@@ -153,12 +153,12 @@ const DAYS = [
     {k:"Two's company", q:"Which two do you wring?", ask:"Pick two.", two:true, o:["your hands", "a wet cloth", "your feet", "a wet umbrella"], why:"Umbrellas get shaken. Wringing needs a twist."},
     {k:"Odd one out", q:"Which don't you pass?", o:["a decision", "the time", "an exam", "judgement"], why:"You make or reach a decision. Oddly, you pass judgement."},
     {k:"Wrong partner", q:"Which one sounds wrong?", o:["a bleak idea", "a bleak future", "a bright future", "a bright idea"], why:"Outlooks, winters and moors are bleak. Ideas are just bad."},
-    {k:"Last one standing", q:"In ‘take umbrage’, what did ‘umbrage’ mean?", o:["shade", "a bribe", "a bitter drink", "an insult"], why:"From Latin umbra, shadow, like umbrella. If you take umbrage, somebody has cast a shadow over you."} ],
+    {k:"Last one standing", q:"In ‘take umbrage’, what did ‘umbrage’ mean?", o:["shade", "a bribe", "a bitter drink", "an insult"], why:"From Latin umbra, shadow, like umbrella. If you take umbrage, you feel somebody has put you in the shade."} ],
   // Thursday
-  [ {k:"Only partner", q:"A vested ___", o:["interest", "hobby", "opinion", "concern"], why:"Vested once meant clothed. A right that was vested in you was yours, like a robe put on you."},
+  [ {k:"Only partner", q:"A vested ___", o:["interest", "hobby", "opinion", "concern"], why:"From Latin for clothed. A right vested in you was put on you like a robe."},
     {k:"Two's company", q:"Which two do you broach?", ask:"Pick two.", two:true, o:["a subject", "a barrel", "a door", "a meal"], why:"To broach was to pierce. You tapped the barrel to let the drink flow, then did the same with the subject."},
     {k:"Odd one out", q:"Which is never bitter?", o:["a hint", "an enemy", "a quarrel", "the end"], why:"Hints are broad, subtle or heavy."},
-    {k:"Wrong partner", q:"Which one sounds wrong?", o:["low seas", "high tide", "low tide", "high seas"], why:"High here means open, not tall: the high seas are the open sea."},
+    {k:"Wrong partner", q:"Which one sounds wrong?", o:["low seas", "high tide", "low tide", "high seas"], why:"The high seas are the open sea, far from land. Nobody has ever sailed the low ones."},
     {k:"Last one standing", q:"In ‘run the gamut’, what did ‘gamut’ mean?", o:["the lowest note of a scale", "a line of soldiers", "a racecourse", "a card game"], why:"Squashed from gamma ut. It grew to mean the whole scale, then the whole range of anything."} ],
   // Friday
   [ {k:"Only partner", q:"Eke out a ___", o:["living", "fortune", "holiday", "victory"], why:"To eke was to increase, so eking out made a small supply go further."},
@@ -173,7 +173,7 @@ const DAYS = [
     {k:"Wrong partner", q:"Which one sounds wrong?", o:["a staunch enemy", "a staunch ally", "a staunch supporter", "a sworn enemy"], why:"Staunch first meant watertight, so it's for people who won't let you down."},
     {k:"Last one standing", q:"In ‘by dint of’, what did ‘dint’ mean?", o:["a blow", "a coin", "a debt", "a prayer"], why:"A blow in battle, usually from a sword. By dint of was by force of."} ],
   // Sunday
-  [ {k:"Only partner", q:"A wry ___", o:["smile", "elbow", "sneeze", "ankle"], why:"Wry means twisted. A twisted neck was once called wry too, which is how the wryneck got its name."},
+  [ {k:"Only partner", q:"A wry ___", o:["smile", "elbow", "sneeze", "ankle"], why:"Wry means twisted, as in awry. Necks and faces were wry long before smiles were."},
     {k:"Two's company", q:"Which two do you flout?", ask:"Pick two.", two:true, o:["a rule", "a convention", "a talent", "a suspicion"], why:"You flaunt a talent. Flout and flaunt are often mixed up, but flouting is showing contempt."},
     {k:"Odd one out", q:"Which don't you lodge?", o:["an apology", "a complaint", "an appeal", "an objection"], why:"You make or offer an apology. Only grumbles get lodged."},
     {k:"Wrong partner", q:"Which one sounds wrong?", o:["hotly agreed", "hotly disputed", "fiercely competitive", "roundly condemned"], why:"Hotly is for arguments, denials and pursuits. People agree warmly."},
