@@ -117,7 +117,8 @@
     { id: "albeit", name: "Albeit", href: "/albeit/", c: "#3b3f8f", blurb: "Clauses: stand alone, or needs more?", added: "2026-12-17", from: "2026-12-17" },
     { id: "casey", name: "Casey", href: "/casey/", c: "#7a2e8e", blurb: "Cases: who did what to whom?", added: "2026-12-17", from: "2026-12-17" },
     { id: "afrit", name: "Afrit", href: "/afrit/", c: "#9e2a2b", blurb: "Cryptic clues, one trick at a time.", added: "2026-12-17", from: "2026-12-17" },
-    { id: "nave", name: "Nave", href: "/nave/", c: "#5b3f8c", blurb: "Church words: thuribles, vergers and where the misericords are.", added: "2026-12-17" }
+    { id: "nave", name: "Nave", href: "/nave/", c: "#5b3f8c", blurb: "Church words: thuribles, vergers and where the misericords are.", added: "2026-12-17" },
+    { id: "gnash", name: "Gnash", href: "/gnash/", c: "#7d2238", blurb: "Words that keep certain company: what do you coddle?", added: "2026-12-18" }
   ];
   // A game with a from date stays off every list until that day starts, on the player's own clock.
   GAMES = GAMES.filter(function (g) {
@@ -129,7 +130,7 @@
   /* Themes for the "Today's games" grid on the home page. Every game in GAMES should be in exactly one group;
      anything left out lands in a final "More games" group so it never disappears. */
   var GROUPS = [
-    { name: "Meanings", note: "Synonyms, lost words and local words", ids: ["samey", "spinonym", "passe", "natter", "gaggle", "gamey", "fig", "shades", "gift", "puce", "scran", "toque", "hiraeth"] },
+    { name: "Meanings", note: "Synonyms, lost words and local words", ids: ["samey", "spinonym", "passe", "natter", "gaggle", "gamey", "fig", "shades", "gift", "puce", "scran", "toque", "hiraeth", "gnash"] },
     { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony", "posh", "namesake", "hamlet", "snug", "footman", "biro", "nave"] },
     { name: "Spelling and sound", note: "Spelling, punctuation, word parts and how words sound", ids: ["dotty", "mispelt", "fixy", "phoney", "rhymey", "thorn", "gonna", "fillum", "selador", "lilt", "slips", "snafu", "tethera"] },
     { name: "Grammar", note: "How sentences fit together, from prepositions to pronouns, plus a little logic", ids: ["syntaxed", "twixt", "tiddly", "thee", "oxen", "mote", "octopi", "ergo", "worser", "fork", "albeit", "casey", "dollop"] },

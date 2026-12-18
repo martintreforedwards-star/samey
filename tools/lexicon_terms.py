@@ -51,6 +51,8 @@ TERMS = [
  ("pigment", "A coloured substance ground up to make paint or dye; many colour words began as pigment names.", "vermilion, ultramarine, sepia", ["pigment","pigments"], ["puce"]),
  ("basic colour terms", "The core colour words of a language. Berlin and Kay found languages tend to add them in a set order: black and white, then red, then green or yellow.", "red before blue", ["berlin and kay","basic colour terms","basic color terms"], ["puce"]),
  ("idiom", "A fixed phrase whose meaning isn't the sum of its words.", "kick the bucket; spill the beans", ["idiom","idioms"], ["idiomy"]),
+ ("collocation", "Words that habitually go together, so that a swap sounds wrong.", "strong wind but heavy rain; gnash your teeth", ["collocation","collocations"], ["gnash"]),
+ ("fossil word", "An old word that survives only inside a set phrase.", "kith and kin; bear the brunt", ["fossil word","fossil words"], ["gnash"]),
  ("simile", "A comparison using like or as.", "as dead as a doornail", ["simile","similes"], ["doornail"]),
  ("metaphor", "Describing something as if it were something else.", "a heart of stone", ["metaphor","metaphors"], ["doornail"]),
  ("kenning", "A poetic two-word name for something, loved by Old English and Norse poets.", "whale-road for the sea; bone-house for the body", ["kenning","kennings"], []),
