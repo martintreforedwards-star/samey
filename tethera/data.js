@@ -95,7 +95,7 @@ const DAYS = [
     {k:"Number words", q:"Hundred once meant…", o:["120, a 'long hundred', in some old Norse counting","exactly 100","10 dozen exactly","1,000"], why:"Old Norse hundrað could mean 120. Counting in dozens and scores ran deep."},
     {k:"Counting rhymes", q:"\"Five little ducks went swimming one day…\" counts…", o:["down, as ducks disappear","up to ten","by twos","in French"], why:"Mother duck gets them all back in the end."} ],
   [ {k:"Yan tan tethera", q:"In some counts, 'yan-a-dick' or 'yan-a-dec' is…", o:["eleven","one-ten","a hundred","the first lamb"], why:"One and ten."},
-    {k:"Old numbers", q:"A pony, in British slang, is…", o:["£25","£500","£5","£100"], why:"A monkey is £500. Both may come from British soldiers in India, from banknote pictures."},
+    {k:"Old numbers", q:"A pony, in British slang, is…", o:["£25","£500","£5","£100"], why:"A monkey is £500. The story goes that both came from pictures on Indian banknotes, but nobody has found the notes."},
     {k:"Counting abroad", q:"Many Chinese buildings skip floors with the number…", o:["4","8","7","13"], why:"Sì (four) sounds like sǐ (death)."},
     {k:"Number words", q:"Tithe comes from Old English for…", o:["a tenth","a tax","a church","a tie"], why:"A tenth of produce, given to the church."},
     {k:"Counting rhymes", q:"\"Three blind mice, see how they run\". Which of these is NOT in the rhyme?", o:["the cat sat on them","the farmer's wife","a carving knife","they cut off their tails"], why:"Published in 1609, it's one of the oldest English nursery rhymes in print."} ],
