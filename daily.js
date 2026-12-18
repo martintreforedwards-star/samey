@@ -556,14 +556,42 @@
         ".sy-advent a:focus-visible,.sy-advent button:focus-visible{outline:3px solid #fff;outline-offset:2px}";
       document.head.append(st);
     }
-    var idea = document.querySelector(".sy-idea");
+    var idea = document.querySelector(".sy-idea, .sy-soon");
     if (idea && idea.parentNode === spot.parentNode) spot = idea; // keep the order: Advent strip, idea line, games bar
     spot.parentNode.insertBefore(box, spot);
   }
   /* ---------- "Got an idea for a game?" line ----------
      One quiet line just above the games bar on every game, linking to /ideas/. The × hides it for 30 days;
      sending an idea hides it for 90 (the ideas page sets samey-idea-hide). */
+  /* Home page only, to the end of January 2027: a "coming soon" strip for the Samey library. It also asks for
+     ideas until New Year, so it takes the place of the idea line rather than adding a third strip.
+     The × hides it for good (samey-library-hide), and the usual idea line comes back.
+     When the library opens, delete placeSoon and its call in placeIdea. */
+  function placeSoon() {
+    var now = new Date(), hideKey = "samey-library-hide";
+    if (here !== "samey" || now >= new Date(2027, 1, 1)) return false;
+    try { if (localStorage.getItem(hideKey)) return false; } catch (e) {}
+    var spot = document.querySelector(".sy-bar") || document.querySelector(".sy-grid");
+    if (!spot) return false;
+    var asking = now < new Date(2027, 0, 1);
+    var box = el("div", "sy-soon"), a = el(asking ? "a" : "p"), x = el("button", null, "×");
+    a.append(el("b", null, "📚 Coming in January: the Samey library. "),
+      el("span", null, "New shelves, and a book out of place every day. "));
+    if (asking) { a.href = "/ideas/?from=samey"; a.append(el("b", "sy-soon-go", "Got a game idea? Tell me →")); }
+    x.type = "button"; x.setAttribute("aria-label", "Hide this");
+    x.onclick = function () { try { localStorage.setItem(hideKey, "1"); } catch (e) {} box.remove(); };
+    box.append(a, x);
+    var st = document.createElement("style");
+    st.textContent = ".sy-soon{display:flex;align-items:flex-start;gap:4px;margin:0 0 6px;padding:8px 2px 8px 12px;border-radius:10px;background:#17594f;color:#fff;font-family:var(--body,inherit);font-size:.9rem;line-height:1.4}" +
+      ".sy-soon a,.sy-soon p{flex:1;min-width:0;margin:0;color:#fff;text-decoration:none}.sy-soon-go{text-decoration:underline;text-underline-offset:2px}" +
+      ".sy-soon button{flex:none;width:36px;height:36px;margin:-6px 0 0;border:0;border-radius:8px;background:transparent;color:#fff;font-size:17px;line-height:1;cursor:pointer}" +
+      ".sy-soon a:focus-visible,.sy-soon button:focus-visible{outline:3px solid #f2c27a;outline-offset:2px}";
+    document.head.append(st);
+    spot.parentNode.insertBefore(box, spot);
+    return true;
+  }
   function placeIdea() {
+    if (placeSoon()) return;
     if (here === "ideas" || here === "feedback" || here === "support" || document.querySelector(".sy-idea")) return;
     var hideKey = "samey-idea-hide";
     try { var until = +localStorage.getItem(hideKey); if (until && Date.now() < until) return; } catch (e) {}
