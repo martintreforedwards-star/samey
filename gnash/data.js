@@ -91,5 +91,91 @@ const DAYS = [
     {k:"Two's company", q:"Which two do you rescind?", ask:"Pick two.", two:true, o:["an offer", "an order", "a mistake", "a visit"], why:"From Latin rescindere, to cut back."},
     {k:"Odd one out", q:"Which don't you take?", o:["dudgeon", "umbrage", "exception", "offence"], why:"You go off in high dudgeon. Nobody knows where the word came from."},
     {k:"Wrong partner", q:"Which one sounds wrong?", o:["abject success", "stark naked", "moot point", "diametrically opposed"], why:"Abject prefers failure, misery and poverty. Stark naked was once start naked, and a start was a tail."},
-    {k:"Last one standing", q:"In ‘hoist with his own petard’, what did ‘petard’ mean?", o:["a small bomb", "a noose", "a flagpole", "a sword"], why:"Used to blow in gates. It comes from the French for breaking wind."} ]
+    {k:"Last one standing", q:"In ‘hoist with his own petard’, what did ‘petard’ mean?", o:["a small bomb", "a noose", "a flagpole", "a sword"], why:"Used to blow in gates. It comes from the French for breaking wind."} ],
+  // ===== Week 3 =====
+  // Monday
+  [ {k:"Only partner", q:"Auburn ___", o:["hair", "eyes", "cheeks", "teeth"], why:"Auburn first meant yellowish-white. It probably turned reddish because it sounded like brown."},
+    {k:"Two's company", q:"Which two do you blow?", ask:"Pick two.", two:true, o:["your nose", "a kiss", "a hug", "a wink"], why:"Hugs are given and winks are tipped."},
+    {k:"Odd one out", q:"Which don't you tell?", o:["a speech", "a joke", "the time", "a fib"], why:"You give or make a speech."},
+    {k:"Wrong partner", q:"Which one sounds wrong?", o:["chips and fish", "salt and vinegar", "knife and fork", "black and white"], why:"Pairs like these set hard in one order. Linguists call them irreversible binomials."},
+    {k:"Last one standing", q:"In ‘in the nick of time’, what did ‘nick’ mean?", o:["a notch", "a thief", "a prison", "a tick"], why:"Perhaps from marking time with notches on a stick."} ],
+  // Tuesday
+  [ {k:"Only partner", q:"In broad ___", o:["daylight", "moonlight", "twilight", "candlelight"], why:"Broad here means full and open. Nobody is ever robbed in broad moonlight."},
+    {k:"Two's company", q:"Which two do you strike?", ask:"Pick two.", two:true, o:["a match", "a pose", "a nap", "a smile"], why:"You take a nap and crack a smile."},
+    {k:"Odd one out", q:"Which don't you make?", o:["your homework", "a mistake", "a mess", "an effort"], why:"You do your homework, unless you're making it up."},
+    {k:"Wrong partner", q:"Which one sounds wrong?", o:["quick food", "fast food", "quick meal", "fast car"], why:"Food is fast but a meal is quick."},
+    {k:"Last one standing", q:"In ‘in good stead’, what did ‘stead’ mean?", o:["advantage", "a horse", "a farm", "a bed"], why:"Stead first meant a place, as it still does in instead. By about 1300 it could also mean help or advantage."} ],
+  // Wednesday
+  [ {k:"Only partner", q:"A cloven ___", o:["hoof", "paw", "wing", "beak"], why:"Cloven is an old past form of cleave, to split. These days it hardly goes anywhere without its hoof."},
+    {k:"Two's company", q:"Which two are poetic?", ask:"Pick two.", two:true, o:["justice", "licence", "weather", "traffic"], why:"Justice is poetic when the punishment fits. Licence is poetic when the facts don't."},
+    {k:"Odd one out", q:"Which isn't deep?", o:["traffic", "sleep", "trouble", "snow"], why:"Traffic is heavy."},
+    {k:"Wrong partner", q:"Which one sounds wrong?", o:["a tall price", "a tall story", "a tall building", "a high price"], why:"Prices are high or steep."},
+    {k:"Last one standing", q:"In ‘days of yore’, what did ‘yore’ mean?", o:["long ago", "youth", "kings", "harvest"], why:"From an Old English word that literally meant \"of years\"."} ],
+  // Thursday
+  [ {k:"Only partner", q:"Unrequited ___", o:["love", "hunger", "work", "sleep"], why:"To requite is to repay, so it's love with nothing coming back."},
+    {k:"Two's company", q:"Which two do you spin?", ask:"Pick two.", two:true, o:["a yarn", "a coin", "a ladder", "a promise"], why:"A yarn is both a thread and a tale, and you can spin either."},
+    {k:"Odd one out", q:"Which don't you break?", o:["a rumour", "a promise", "the news", "a record"], why:"You spread a rumour, or start one."},
+    {k:"Wrong partner", q:"Which one sounds wrong?", o:["a heavy thinker", "a heavy smoker", "a heavy sleeper", "a deep thinker"], why:"You can do a lot of thinking, but only smokers, drinkers and sleepers are heavy."},
+    {k:"Last one standing", q:"In ‘flotsam and jetsam’, what did ‘jetsam’ mean?", o:["goods thrown overboard", "seaweed", "driftwood", "a sunken anchor"], why:"From the same old word as jettison. Flotsam simply floated off the wreck."} ],
+  // Friday
+  [ {k:"Only partner", q:"An aquiline ___", o:["nose", "chin", "ear", "elbow"], why:"From Latin aquila, eagle: a nose like a beak."},
+    {k:"Two's company", q:"Which two do you cast?", ask:"Pick two.", two:true, o:["a vote", "a spell", "an election", "a potion"], why:"To cast is to throw. Elections are held and potions are brewed."},
+    {k:"Odd one out", q:"Which isn't thick?", o:["tea", "fog", "soup", "an accent"], why:"Tea is strong or weak."},
+    {k:"Wrong partner", q:"Which one sounds wrong?", o:["stale milk", "stale bread", "a stale joke", "sour milk"], why:"Bread, jokes and air go stale. Milk goes off, or sour."},
+    {k:"Last one standing", q:"In ‘raise your hackles’, what did ‘hackles’ mean?", o:["a cockerel's neck feathers", "a guard dog's bared teeth", "a horse's flattened ears", "a cat's claws"], why:"An angry cockerel puffs them up."} ],
+  // Saturday
+  [ {k:"Only partner", q:"Rapt ___", o:["attention", "panic", "boredom", "laughter"], why:"From Latin for seized or carried off. It has nothing to do with being wrapped up."},
+    {k:"Two's company", q:"Which two do you jog?", ask:"Pick two.", two:true, o:["a memory", "an elbow", "a dream", "an ankle"], why:"To jog was to nudge long before it was a way of keeping fit."},
+    {k:"Odd one out", q:"Which don't you lay?", o:["a bed", "a table", "an egg", "bricks"], why:"You make a bed, even though you lie in it."},
+    {k:"Wrong partner", q:"Which one sounds wrong?", o:["a hardened bachelor", "a hardened criminal", "a seasoned traveller", "a confirmed bachelor"], why:"Criminals harden, travellers are seasoned and bachelors are confirmed."},
+    {k:"Last one standing", q:"In ‘make inroads’, what did ‘inroads’ mean?", o:["raids", "short cuts", "harbours", "tunnels"], why:"Road once meant a ride on horseback, often a hostile one."} ],
+  // Sunday
+  [ {k:"Only partner", q:"A foregone ___", o:["conclusion", "beginning", "argument", "question"], why:"Foregone means gone before: settled in advance. The phrase is first found in Othello."},
+    {k:"Two's company", q:"Which two do you pitch?", ask:"Pick two.", two:true, o:["a tent", "an idea", "a house", "a mistake"], why:"Both get put up in the hope they won't fall down."},
+    {k:"Odd one out", q:"Which don't you lose?", o:["a train", "your temper", "your nerve", "count"], why:"You miss a train."},
+    {k:"Wrong partner", q:"Which one sounds wrong?", o:["a stiff bargain", "a stiff drink", "a stiff breeze", "a hard bargain"], why:"Bargains are hard. Drinks, breezes and penalties are stiff."},
+    {k:"Last one standing", q:"In ‘ride roughshod’, what did ‘roughshod’ mean?", o:["with nails sticking out of the horseshoes", "with neither saddle nor bridle", "with boots still muddy", "on a horse that isn't broken in"], why:"It stopped the horse slipping. It was no fun to be underneath."} ],
+  // ===== Week 4 =====
+  // Monday
+  [ {k:"Only partner", q:"A rhetorical ___", o:["question", "answer", "reply", "promise"], why:"Rhetoric was the art of public speaking, where you ask things without wanting an answer."},
+    {k:"Two's company", q:"Which two do you pick?", ask:"Pick two.", two:true, o:["a lock", "a fight", "a key", "a truce"], why:"Truces are called. Nobody has ever needed to pick a key."},
+    {k:"Odd one out", q:"Which don't you keep?", o:["a risk", "a secret", "a diary", "a straight face"], why:"You take a risk, or run one."},
+    {k:"Wrong partner", q:"Which one sounds wrong?", o:["sweet and short", "safe and sound", "neat and tidy", "short and sweet"], why:"The shorter word usually goes first, but these two are the same length, so it's pure habit."},
+    {k:"Last one standing", q:"In ‘batten down the hatches’, what did ‘batten’ mean?", o:["a strip of wood", "a heavy rope", "a hammer", "a sailor"], why:"Battens held the tarpaulin tight over a ship's hatches in a storm."} ],
+  // Tuesday
+  [ {k:"Only partner", q:"An eligible ___", o:["bachelor", "landlord", "uncle", "plumber"], why:"Eligible means fit to be chosen. You can be eligible for a grant too, but it's less romantic."},
+    {k:"Two's company", q:"Which two do you hone?", ask:"Pick two.", two:true, o:["a skill", "a blade", "a mood", "a pillow"], why:"A hone is a fine sharpening stone, so a skill is sharpened like a knife."},
+    {k:"Odd one out", q:"Which don't you raise?", o:["a shrug", "a smile", "an eyebrow", "the alarm"], why:"You give a shrug."},
+    {k:"Wrong partner", q:"Which one sounds wrong?", o:["light tea", "a light lunch", "light rain", "weak tea"], why:"Tea is weak, though a light meal at teatime is fine."},
+    {k:"Last one standing", q:"In ‘cut to the quick’, what did ‘quick’ mean?", o:["living flesh", "speed", "bone", "a short road"], why:"Quick first meant alive, as in the quick and the dead."} ],
+  // Wednesday
+  [ {k:"Only partner", q:"Dulcet ___", o:["tones", "colours", "smells", "steps"], why:"From Latin dulcis, sweet. These days it's mostly said about people who are shouting."},
+    {k:"Two's company", q:"Which two do you wring?", ask:"Pick two.", two:true, o:["your hands", "a wet cloth", "your feet", "a wet umbrella"], why:"Umbrellas get shaken. Wringing needs a twist."},
+    {k:"Odd one out", q:"Which don't you pass?", o:["a decision", "the time", "an exam", "judgement"], why:"You make or reach a decision. Oddly, you pass judgement."},
+    {k:"Wrong partner", q:"Which one sounds wrong?", o:["a bleak idea", "a bleak future", "a bright future", "a bright idea"], why:"Outlooks, winters and moors are bleak. Ideas are just bad."},
+    {k:"Last one standing", q:"In ‘take umbrage’, what did ‘umbrage’ mean?", o:["shade", "a bribe", "a bitter drink", "an insult"], why:"From Latin umbra, shadow, like umbrella. If you take umbrage, you feel somebody has put you in the shade."} ],
+  // Thursday
+  [ {k:"Only partner", q:"A vested ___", o:["interest", "hobby", "opinion", "concern"], why:"From Latin for clothed. A right vested in you was put on you like a robe."},
+    {k:"Two's company", q:"Which two do you broach?", ask:"Pick two.", two:true, o:["a subject", "a barrel", "a door", "a meal"], why:"To broach was to pierce. You tapped the barrel to let the drink flow, then did the same with the subject."},
+    {k:"Odd one out", q:"Which is never bitter?", o:["a hint", "an enemy", "a quarrel", "the end"], why:"Hints are broad, subtle or heavy."},
+    {k:"Wrong partner", q:"Which one sounds wrong?", o:["low seas", "high tide", "low tide", "high seas"], why:"The high seas are the open sea, far from land. Nobody has ever sailed the low ones."},
+    {k:"Last one standing", q:"In ‘run the gamut’, what did ‘gamut’ mean?", o:["the lowest note of a scale", "a line of soldiers", "a racecourse", "a card game"], why:"Squashed from gamma ut. It grew to mean the whole scale, then the whole range of anything."} ],
+  // Friday
+  [ {k:"Only partner", q:"Eke out a ___", o:["living", "fortune", "holiday", "victory"], why:"To eke was to increase, so eking out made a small supply go further."},
+    {k:"Two's company", q:"Which two do you parry?", ask:"Pick two.", two:true, o:["a blow", "a question", "a promise", "a gift"], why:"A fencing word: to parry is to turn something aside."},
+    {k:"Odd one out", q:"Which don't you wield?", o:["a grudge", "an axe", "power", "influence"], why:"You bear a grudge, or hold one."},
+    {k:"Wrong partner", q:"Which one sounds wrong?", o:["a mortal friend", "a mortal enemy", "mortal danger", "a bosom friend"], why:"Mortal goes with enemies, danger and fear, because it means deadly."},
+    {k:"Last one standing", q:"In ‘under the auspices of’, what did ‘auspices’ mean?", o:["omens read from birds", "a church roof", "a royal seal", "a wealthy aunt"], why:"Roman priests watched how birds flew before anything important."} ],
+  // Saturday
+  [ {k:"Only partner", q:"A prehensile ___", o:["tail", "beard", "wing", "hoof"], why:"From Latin for grasp: a tail that can hold on. Spider monkeys have one; cats don't."},
+    {k:"Two's company", q:"Which two do you truss?", ask:"Pick two.", two:true, o:["a chicken", "a roof", "a salad", "a road"], why:"A truss was a bundle. A trousseau, the bride's bundle, is from the same French word."},
+    {k:"Odd one out", q:"Which don't you bear?", o:["a complaint", "a grudge", "fruit", "witness"], why:"You make or lodge a complaint."},
+    {k:"Wrong partner", q:"Which one sounds wrong?", o:["a staunch enemy", "a staunch ally", "a staunch supporter", "a sworn enemy"], why:"Staunch first meant watertight, so it's for people who won't let you down."},
+    {k:"Last one standing", q:"In ‘by dint of’, what did ‘dint’ mean?", o:["a blow", "a coin", "a debt", "a prayer"], why:"A blow in battle, usually from a sword. By dint of was by force of."} ],
+  // Sunday
+  [ {k:"Only partner", q:"A wry ___", o:["smile", "elbow", "sneeze", "ankle"], why:"Wry means twisted, as in awry. Necks and faces were wry long before smiles were."},
+    {k:"Two's company", q:"Which two do you flout?", ask:"Pick two.", two:true, o:["a rule", "a convention", "a talent", "a suspicion"], why:"You flaunt a talent. Flout and flaunt are often mixed up, but flouting is showing contempt."},
+    {k:"Odd one out", q:"Which don't you lodge?", o:["an apology", "a complaint", "an appeal", "an objection"], why:"You make or offer an apology. Only grumbles get lodged."},
+    {k:"Wrong partner", q:"Which one sounds wrong?", o:["hotly agreed", "hotly disputed", "fiercely competitive", "roundly condemned"], why:"Hotly is for arguments, denials and pursuits. People agree warmly."},
+    {k:"Last one standing", q:"In ‘on the hustings’, what did ‘hustings’ mean?", o:["a household council", "a row of houses", "a horse market", "a drinking song"], why:"From Old Norse husthing, house assembly. The platform came much later."} ]
 ];
