@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Groat</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="A daily game of old coins, currencies and the words for money. Pay the exact price, spot the counterfeit. Five rounds a day.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://samey.uk/groat/">
+<meta property="og:site_name" content="Groat">
+<meta property="og:title" content="Groat: old coins and money words">
+<meta property="og:description" content="Can you pay 2s 10d in three coins? Five rounds a day.">
+<meta property="og:image" content="https://samey.uk/groat/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="/groat/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+:root{--bg:#f6f6f3;--card:#fff;--ink:#1d2024;--muted:#5c626b;--line:#dfe0da;--accent:#8a5209;--deep:#39424f;--good:#2b7a3b;--bad:#b3261e;--goodbg:#ebfbee;--badbg:#fff0ee;--chip:#ecece5;--head:"Fraunces",Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--bg:#101215;--card:#1a1d22;--ink:#eff0ee;--muted:#a9afb8;--line:#31363e;--accent:#e9b25c;--deep:#c3cedd;--good:#8ce99a;--bad:#ff9d95;--goodbg:#173022;--badbg:#3a1a1a;--chip:#252a31}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+main{max-width:480px;margin:0 auto;padding:16px 16px 40px;min-height:100vh}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+h1{font-family:var(--head);font-weight:700;font-size:30px;margin:0;line-height:1}
+h1 svg{width:30px;height:30px;vertical-align:-5px;margin-right:6px}
+.pts{font-weight:700;color:var(--deep);font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.tag{font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);font-weight:600}
+.kind{font-weight:700;color:var(--accent);font-size:15px;margin:10px 0 8px}
+.scene{background:var(--chip);border-radius:12px;padding:6px;color:var(--muted)}
+.scene svg{display:block;width:100%;height:auto}
+.q{font-family:var(--head);font-size:23px;line-height:1.4;margin:6px 0 4px}
+.gap{display:inline-block;min-width:3.2em;border-bottom:2.5px solid var(--accent);text-align:center;color:var(--accent);font-weight:700}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 0}
+.opts button{min-height:54px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);font:700 19px/1.2 var(--head);padding:8px}
+.opts.long button{font-size:16px}
+.opts.wide{grid-template-columns:1fr}
+.opts.wide button{font:600 16px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:left;padding:10px 14px}
+.ask{font-weight:600;margin:4px 0 0}
+.q mark{background:none;color:var(--good);border-bottom:2.5px solid var(--good);font-weight:700}
+.opts button.ok{border-color:var(--good);background:var(--goodbg);color:var(--good)}
+.opts button.no{border-color:var(--bad);background:var(--badbg);color:var(--bad)}
+.opts button.also{border-color:var(--good);border-style:dashed}
+.opts button:disabled{cursor:default}
+.opts button[aria-pressed=true]{border-color:var(--accent);background:var(--chip);color:var(--accent)}
+.primary:disabled{opacity:.5;cursor:default}
+.price{font-family:var(--head);font-weight:700;font-size:44px;line-height:1.1;text-align:center;margin:8px 0 2px;color:var(--deep)}
+.nums{text-align:center;color:var(--muted);font-size:14px;margin:2px 0 0}
+.purse{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0 0}
+.purse button{width:calc((100% - 24px)/4);min-width:72px;min-height:104px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);padding:6px 2px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;font-size:12px;line-height:1.15}
+.purse button b{font-size:14px}
+.purse .disc{flex:1;display:grid;place-items:center}
+.purse button:disabled{cursor:default}
+.purse button[aria-pressed=true]{border-color:var(--accent);background:var(--chip);box-shadow:inset 0 0 0 1.5px var(--accent)}
+.purse button.ok{border-color:var(--good);background:var(--goodbg);box-shadow:none}
+.purse button.no{border-color:var(--bad);background:var(--badbg);box-shadow:none}
+.purse button.miss{border-color:var(--good);border-style:dashed}
+.dots{display:flex;gap:6px}
+.dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.dots i.ok{background:var(--good)}.dots i.no{background:var(--bad)}.dots i.cur{background:var(--accent)}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
+.btns{display:flex;gap:10px;margin-top:14px}
+.primary{flex:1;padding:14px;border:0;border-radius:12px;background:var(--deep);color:var(--bg);font-weight:700;min-height:50px}
+.why{margin:14px 0 0;font-size:16px;line-height:1.5}
+.why b.g{color:var(--good)}.why b.r{color:var(--bad)}
+.center{text-align:center}
+.rank{font-family:var(--head);font-weight:700;font-size:24px;margin:8px 0 4px;color:var(--accent)}
+.squares{font-size:24px;letter-spacing:3px;margin:6px 0 4px}
+.muted{color:var(--muted);font-size:15px}
+a{color:var(--accent)}
+.test{background:var(--chip);border-radius:10px;padding:8px 12px;font-size:14px;margin-bottom:12px}
+.ex{margin:10px 0 4px;font-size:15px}.ex summary{cursor:pointer;color:var(--accent);font-weight:600}
+.how{margin:8px 0 0;padding-left:20px;color:var(--muted)}
+.how li{margin:3px 0}
+.recap{list-style:none;padding:0;margin:8px 0 0}
+.recap li{border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.recap .a{font-family:var(--head);font-weight:700;color:var(--accent)}
+footer{margin-top:18px;text-align:center}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+</head>
+<body>
+<main>
+  <header><h1><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="12" fill="#39424f"/><circle cx="32" cy="32" r="22" fill="#dfe3e6"/><circle cx="32" cy="32" r="18.5" fill="none" stroke="#7d8792" stroke-width="1.6" stroke-dasharray="1.6 2.2"/><path d="M32 12v40M12 32h40" stroke="#4d5763" stroke-width="3.4"/><circle cx="32" cy="32" r="13" fill="none" stroke="#7d8792" stroke-width="1.4"/><circle cx="27.4" cy="27.4" r="1.9" fill="#8a5209"/><circle cx="23.4" cy="27.4" r="1.9" fill="#8a5209"/><circle cx="27.4" cy="23.4" r="1.9" fill="#8a5209"/><circle cx="27.4" cy="36.6" r="1.9" fill="#8a5209"/><circle cx="23.4" cy="36.6" r="1.9" fill="#8a5209"/><circle cx="27.4" cy="40.6" r="1.9" fill="#8a5209"/><circle cx="36.6" cy="27.4" r="1.9" fill="#8a5209"/><circle cx="40.6" cy="27.4" r="1.9" fill="#8a5209"/><circle cx="36.6" cy="23.4" r="1.9" fill="#8a5209"/><circle cx="36.6" cy="36.6" r="1.9" fill="#8a5209"/><circle cx="40.6" cy="36.6" r="1.9" fill="#8a5209"/><circle cx="36.6" cy="40.6" r="1.9" fill="#8a5209"/></svg>Groat</h1><span class="pts" id="pts"></span></header>
+  <nav class="sy-bar" aria-label="Games"></nav>
+  <div id="test"></div>
+  <div id="app"></div>
+  <footer><p class="muted"><a href="/feedback/?game=groat">Send feedback</a> · <a href="/support/?game=groat">Support the games</a></p></footer>
+</main>
+<script src="data.js"></script>
+<script>
+// ---- Which day is on screen ----
+// ?day=N plays Groat No. N; #test plays without saving.
+// Unlinked test page. No. 1 is Fri 18 Dec 2026: change START when it goes live. DAYS in data.js run Monday first,
+// so WD lines the rounds up with the real weekday (each week gets harder towards Sunday).
+const START=Date.UTC(2026,11,18);
+const WD=(new Date(START).getUTCDay()+6)%7;
+const dayDate=n=>new Date(START+n*864e5);
+const fmt=(n,o)=>dayDate(n).toLocaleDateString('en-GB',Object.assign({timeZone:'UTC'},o));
+const keyOf=n=>{const d=dayDate(n);return d.getUTCFullYear()+'-'+String(d.getUTCMonth()+1).padStart(2,'0')+'-'+String(d.getUTCDate()).padStart(2,'0')};
+addEventListener('hashchange',()=>location.reload());
+const params=new URLSearchParams(location.search);
+const now=new Date();
+const TODAY=Math.max(0,Math.round((Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())-START)/864e5));
+const isTest=location.hash==='#test';
+const td=parseInt(params.get('day'),10);
+const N=Number.isInteger(td)&&td>=1?td-1:TODAY;
+const D=DAYS[(N+WD)%DAYS.length];
+const SKEY='groat-'+keyOf(N);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){if(isTest)return;try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const $=s=>document.querySelector(s);
+const app=$('#app');
+
+// Each round, filled out: options (shuffled the same for everyone on the day), answer, extras that also score.
+function seeded(arr,seed){const a=[...arr];let s=seed;for(let i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;const j=Math.floor(s/233280*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const ROUNDS=D.map((r,i)=>r.t==='pay'
+  ?{pay:true,k:r.k,q:r.say||'',d:r.d,n:r.n,purse:[...r.purse].sort((x,y)=>COINS[y][1]-COINS[x][1]),a:solve(r),also:[],why:r.why}
+  :{k:r.k,q:r.q,a:r.o[0],also:r.also||[],why:r.why,o:seeded(r.o,N*7919+i*104729+17)});
+// Exact change. A pick is the list of coin codes paid over; the answer is the one set that adds up.
+function solve(r){const P=[...r.purse].sort((x,y)=>COINS[y][1]-COINS[x][1]);for(let m=0;m<1<<P.length;m++){const c=P.filter((_,i)=>m>>i&1);if(c.length===r.n&&total(c)===r.d*4)return c}return[]}
+function total(codes){return codes.reduce((t,c)=>t+COINS[c][1],0)}
+const FR=['','¼','½','¾'];
+// Farthings to old money: 136 -> 2s 10d, 42 -> 10½d
+function money(f){const s=Math.floor(f/48),p=Math.floor(f%48/4),q=f%4;return[s?s+'s':'',p||q?(p||'')+FR[q]+'d':''].filter(Boolean).join(' ')||'nothing'}
+const NUM=['no','one','two','three','four','five','six'];
+const listCoins=codes=>{const seen=[];codes.forEach(c=>{const e=seen.find(x=>x[0]===c);e?e[1]++:seen.push([c,1])});
+  const many={p:'pennies',h:"ha'pennies",t:'threepenny bits',x:'sixpences'};
+  const w=seen.map(([c,n])=>n>1?NUM[n]+' '+(many[c]||COINS[c][0]+'s'):'a '+COINS[c][0]);
+  return w.length>1?w.slice(0,-1).join(', ')+' and '+w[w.length-1]:w[0]};
+const METAL={copper:['#d79a6b','#9a5a2e','#6d3b1a'],silver:['#eef1f3','#b4bcc4','#6d7781'],gold:['#f7dc86','#d3a12d','#8a6210']};
+function disc(c){const[,,,m,z]=COINS[c],[hi,mid,lo]=METAL[m];return `<svg width="${z}" height="${z}" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="${mid}" stroke="${lo}" stroke-width="1.5"/><circle cx="20" cy="20" r="15.5" fill="${hi}" stroke="${lo}" stroke-width="1" stroke-dasharray="1.2 1.8"/><path d="M20 8v24M8 20h24" stroke="${mid}" stroke-width="3.5"/><circle cx="20" cy="20" r="4.5" fill="${mid}"/></svg>`}
+const show=w=>w==='(nothing)'?'–':w;
+// The sentence: fill the gap if there is one.
+function sentence(R,w,cls){
+  if(R.q.includes('___'))return esc(R.q).replace('___',`<span class="gap"${cls?` style="color:var(--${cls})"`:''}>${w?esc(show(w)):'&nbsp;'}</span>`);
+  return esc(R.q);
+}
+
+let st=store.get(SKEY)||{picks:[],at:0,done:false};
+const save=()=>store.set(SKEY,st);
+const right=i=>{const R=ROUNDS[i],p=st.picks[i];return R.pay?Array.isArray(p)&&p.length===R.n&&total(p)===R.d*4:p===R.a||R.also.includes(p)};
+const score=()=>st.picks.filter((_,i)=>right(i)).length;
+const ansText=R=>R.pay?listCoins(R.a):R.a;
+const tagLine=()=>`${isTest?'Test · ':''}No. ${N+1} · ${fmt(N,{weekday:'short',day:'numeric',month:'short'})}`;
+const howTo=`<details class="ex"><summary>How to play</summary><ol class="how">
+  <li>Five rounds a day on coins, currencies and the words for money. A <b>groat</b> was fourpence.</li>
+  <li><b>Exact change:</b> pay the price with exactly the number of coins it asks for. There's only one way to do it. The purse mixes coins from different centuries.</li>
+  <li><b>Old money:</b> 4 farthings (¼d) make a penny (1d), 12 pence make a shilling (1s), and 20 shillings make a pound (£1).</li>
+  <li>Then find where a name comes from, travel the world, spot the counterfeit and finish the phrase. One go per round. Sunday is a boss day.</li></ol></details>`;
+const flagLink=i=>`<a href="/feedback/?game=groat&type=puzzle&puzzle=${encodeURIComponent('No. '+(N+1)+' · round '+(i+1))}">Tell us</a>`;
+
+function round(){
+  const i=st.at,R=ROUNDS[i],answered=st.picks.length>i;
+  const p=st.picks[i],ok=answered&&right(i);
+  $('#pts').innerHTML=`<span class="dots" aria-label="Round ${i+1} of 5">${ROUNDS.map((_,j)=>`<i class="${j<st.picks.length?(right(j)?'ok':'no'):j===i?'cur':''}"></i>`).join('')}</span>`;
+  let why='';
+  if(answered){
+    const paid=R.pay&&!ok?`you paid ${money(total(p))}. `:'';
+    why=`<p class="why" role="status">${ok?'<b class="g">Spot on.</b>':`<b class="r">Not quite: ${paid}${R.pay?"It was":"the answer is"} ${esc(ansText(R))}.</b>`} ${esc(R.why)}</p>`;
+  }
+  app.innerHTML=`<div class="card">
+    <div class="tag">${tagLine()} · Round ${i+1} of 5</div>
+    ${i===0&&!answered?howTo:''}
+    <div class="kind">${esc(R.k)}</div>
+    ${R.pay?payHtml(R,answered,p,ok):`<p class="q">${sentence(R,answered?p:'',answered?(ok?'good':'bad'):'')}</p>
+    <div class="opts${R.o.some(o=>o.length>34)?' wide':R.o.some(o=>o.length>9)?' long':''}">${R.o.map(o=>{const c=!answered?'':o===R.a?'ok':o===p?'no':'';
+      return `<button class="${c}" data-o="${esc(o)}"${answered?' disabled':''}>${esc(o)}</button>`}).join('')}</div>`}
+    ${why}
+    ${answered?`<div class="btns"><button class="primary" id="nx">${i<4?'Next round':'See how you did'}</button></div>`:''}
+  </div>`;
+  const commit=v=>{if(st.picks.length>i)return;st.picks.push(v);save();round();$('#nx').focus({preventScroll:true})};
+  if(R.pay&&!answered){
+    const bs=[...app.querySelectorAll('.purse button')],sel=[],ck=$('#ck');
+    bs.forEach((b,j)=>b.onclick=()=>{
+      const at=sel.indexOf(j);
+      if(at>=0)sel.splice(at,1);else if(sel.length<R.n)sel.push(j);
+      bs.forEach((x,y)=>{const on=sel.includes(y);x.setAttribute('aria-pressed',on);x.style.opacity=!on&&sel.length===R.n?'.45':''});
+      const left=R.n-sel.length;
+      ck.disabled=left>0;ck.textContent=left?(sel.length?`${left} more to pick`:`Pick ${NUM[R.n]} coins`):'Pay up';
+    });
+    ck.onclick=()=>{if(sel.length===R.n)commit(sel.sort((x,y)=>x-y).map(j=>R.purse[j]))};
+  }else app.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>commit(b.dataset.o));
+  if(answered)$('#nx').onclick=()=>{if(i===4)st.done=true;else st.at++;save();go()};
+}
+// The purse. Once played: green for coins that were right, red for wrong, dashed for ones missed.
+function payHtml(R,answered,p,ok){
+  const left=answered?[...p]:[],need=[...R.a];
+  const take=(l,c)=>{const at=l.indexOf(c);if(at<0)return false;l.splice(at,1);return true};
+  return `${R.q?`<p class="ask">${esc(R.q)}</p>`:''}<div class="price">${money(R.d*4)}</div>
+    <p class="nums">Pay it with exactly <b>${NUM[R.n]} coins</b></p>
+    <div class="purse" role="group" aria-label="Your purse">${R.purse.map(c=>{
+      let cls='';if(answered){const mine=take(left,c),want=take(need,c);cls=mine&&want?'ok':mine?'no':want?'miss':''}
+      return `<button class="${cls}"${answered?' disabled':' aria-pressed="false"'} aria-label="${esc(COINS[c][0])}, ${COINS[c][2]}"><span class="disc">${disc(c)}</span><b>${COINS[c][2]}</b>${esc(COINS[c][0])}</button>`}).join('')}</div>
+    ${answered?'':`<p class="nums" style="margin-top:12px">12d = 1s · 2 ha'pennies or 4 farthings = 1d</p><div class="btns"><button class="primary" id="ck" disabled>Pick ${NUM[R.n]} coins</button></div>`}`;
+}
+
+function rank(t){return["Penniless", "A brass farthing", "Small change", "Sound as a pound", "Flush", "Master of the Mint"][t]}
+function end(){
+  const t=score();
+  $('#pts').textContent=t+'/5';
+  const sq=ROUNDS.map((_,i)=>right(i)?'🟩':'🟥').join('');
+  if(!isTest&&N===TODAY)(window.SameySetQ=window.SameySetQ||[]).push(['groat',t+'/5']);
+  const share=`Groat No. ${N+1}\n${sq}\n${t}/5 ${rank(t)}\nYour go: https://samey.uk/groat/ #sameyuk`;
+  app.innerHTML=`<div class="card center">
+    <div class="tag">${tagLine()}</div>
+    <div class="rank">${t}/5 · ${rank(t)}</div>
+    <div class="squares" aria-label="${t} out of 5">${sq}</div>
+    <div class="btns"><button class="primary" id="share">Share</button></div>
+    <p class="muted"><span data-next="Next Groat in {t}.">Five new rounds tomorrow.</span></p>
+    <p class="muted">All the games are free and ad-free, made by one librarian in Canterbury. Enjoyed today's? <a href="https://ko-fi.com/playtheroute" target="_blank" rel="noopener" style="font-weight:700;white-space:nowrap">☕ Buy me a coffee</a></p>
+  </div>
+  <div class="card" style="margin-top:14px"><div class="tag">Today's rounds</div>
+    <ul class="recap">${ROUNDS.map((R,i)=>`<li>${right(i)?'🟩':'🟥'} <b>${esc(R.k)}${R.k.endsWith('?')?'':':'}</b> ${R.pay?`${money(R.d*4)} in ${NUM[R.n]} coins. <span class="a">${esc(ansText(R))}</span>`:R.q.includes('___')?sentence(R,R.a):`${esc(R.q)} <span class="a">${esc(R.a)}</span>`}<br><span class="muted">${esc(R.why)}</span></li>`).join('')}</ul>
+    <p class="muted" style="margin-top:8px">Think one of today's is wrong? ${flagLink(0).replace('round 1','today')}.</p>
+  </div>
+  <div class="xg" data-sy-cards></div>`;
+  $('#share').onclick=()=>{if(navigator.share){navigator.share({text:share}).catch(()=>{});return}try{navigator.clipboard.writeText(share).then(()=>{$('#share').textContent='Copied'})}catch(e){}};
+}
+
+function go(){if(st.done)return end();round()}
+if(isTest)$('#test').innerHTML=`<div class="test">Test mode: No. ${N+1} · results not saved · <a href="?day=${N+2}#test">Next day</a></div>`;
+go();
+</script>
+<script src="/daily.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "210d8562172a4416bc59877612814183"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
