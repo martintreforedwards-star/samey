@@ -118,7 +118,9 @@
     { id: "casey", name: "Casey", href: "/casey/", c: "#7a2e8e", blurb: "Cases: who did what to whom?", added: "2026-12-17", from: "2026-12-17" },
     { id: "afrit", name: "Afrit", href: "/afrit/", c: "#9e2a2b", blurb: "Cryptic clues, one trick at a time.", added: "2026-12-17", from: "2026-12-17" },
     { id: "nave", name: "Nave", href: "/nave/", c: "#5b3f8c", blurb: "Church words: thuribles, vergers and where the misericords are.", added: "2026-12-17" },
-    { id: "gnash", name: "Gnash", href: "/gnash/", c: "#7d2238", blurb: "Words that keep certain company: what do you coddle?", added: "2026-12-18" }
+    { id: "gnash", name: "Gnash", href: "/gnash/", c: "#7d2238", blurb: "Words that keep certain company: what do you coddle?", added: "2026-12-18" },
+    { id: "apples", name: "Apples", href: "/apples/", c: "#b4232a", blurb: "Slang and secret talk: what's a top o' reeb?", added: "2026-12-19", from: "2026-12-19" },
+    { id: "kayak", name: "Kayak", href: "/kayak/", c: "#0d5c75", blurb: "Wordplay: palindromes, anagrams and puns, letter by letter.", added: "2026-12-19", from: "2026-12-19" }
   ];
   // A game with a from date stays off every list until that day starts, on the player's own clock.
   GAMES = GAMES.filter(function (g) {
@@ -132,8 +134,8 @@
   var GROUPS = [
     { name: "Meanings", note: "Synonyms, lost words and local words", ids: ["samey", "spinonym", "passe", "natter", "gaggle", "gamey", "fig", "shades", "gift", "puce", "scran", "toque", "hiraeth", "gnash"] },
     { name: "Word histories", note: "Where words come from, and where they're going", ids: ["roots", "rizz", "dodo", "inkling", "babel", "mither", "diachrony", "posh", "namesake", "hamlet", "snug", "footman", "biro", "nave"] },
-    { name: "Spelling and sound", note: "Spelling, punctuation, word parts and how words sound", ids: ["dotty", "mispelt", "fixy", "phoney", "rhymey", "thorn", "gonna", "fillum", "selador", "lilt", "slips", "snafu", "tethera"] },
-    { name: "Grammar", note: "How sentences fit together, from prepositions to pronouns, plus a little logic", ids: ["syntaxed", "twixt", "tiddly", "thee", "oxen", "mote", "octopi", "ergo", "worser", "fork", "albeit", "casey", "dollop"] },
+    { name: "Spelling and sound", note: "Spelling, punctuation, wordplay, slang and how words sound", ids: ["dotty", "mispelt", "phoney", "rhymey", "thorn", "gonna", "fillum", "selador", "lilt", "slips", "snafu", "tethera", "apples", "kayak"] },
+    { name: "Grammar", note: "How words and sentences fit together, from prefixes to pronouns, plus a little logic", ids: ["syntaxed", "twixt", "tiddly", "thee", "oxen", "mote", "octopi", "ergo", "worser", "fork", "albeit", "casey", "dollop", "fixy"] },
     { name: "Books, poems and phrases", note: "Literature, films of books and figures of speech", ids: ["incipit", "versed", "forsooth", "idiomy", "doornail", "splash", "whisper", "ruby", "gonzago", "folderol", "offstage", "fauve", "boggart", "afrit"] }
   ];
   var WORDS = ["", "", "", "", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty"];

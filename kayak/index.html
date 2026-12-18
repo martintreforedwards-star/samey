@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kayak</title>
-<meta name="robots" content="noindex">
 <meta name="description" content="A daily game of wordplay: build a palindrome from both ends, shuffle an anagram, take one letter out, finish the pun. Five rounds a day.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://samey.uk/kayak/">
@@ -95,9 +94,9 @@ footer{margin-top:18px;text-align:center}
 <script>
 // ---- Which day is on screen ----
 // ?day=N plays Kayak No. N; #test plays without saving.
-// Unlinked test page. No. 1 is Fri 18 Dec 2026: change START when it goes live. DAYS in data.js run Monday first,
+// Live from Sat 19 Dec 2026, which is No. 1. DAYS in data.js run Monday first,
 // so WD lines the rounds up with the real weekday (Thu to Sat get the tougher rounds; Sunday is the boss day).
-const START=Date.UTC(2026,11,18);
+const START=Date.UTC(2026,11,19);
 const WD=(new Date(START).getUTCDay()+6)%7;
 const dayDate=n=>new Date(START+n*864e5);
 const fmt=(n,o)=>dayDate(n).toLocaleDateString('en-GB',Object.assign({timeZone:'UTC'},o));
