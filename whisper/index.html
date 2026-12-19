@@ -133,6 +133,7 @@ const howTo=`<details class="ex"><summary>How to play</summary><ol class="how">
   <li>Type what you think was <b>first</b> whispered. You have ${GOES} goes.</li>
   <li>Every wrong guess, or a pass, reveals the line before, so it gets clearer as you go.</li>
   <li>Words you've got right are kept on the board. Punctuation doesn't matter.</li>
+  <li>Your score is the number of goes you took, so 1/${GOES} is the best you can get.</li>
   <li>The phrases get harder through the week. On Sundays there's a bonus about a phrase that really did change as it was passed on.</li></ol></details>`;
 const flagLink=`<a href="/feedback/?game=whisper&type=puzzle&puzzle=${encodeURIComponent('No. '+(N+1))}">Tell us</a>`;
 
@@ -210,6 +211,7 @@ function end(){
   const used=st.g.length, sc=st.won?`${used}/${GOES}`:`X/${GOES}`;
   $('#pts').textContent=sc;
   const rank=st.won?RANKS[used-1]:'Lost in the line';
+  const scoreLine=!st.won?`Not solved in ${GOES} goes.`:used===1?'Solved on your first go, the best you can get.':`Solved in ${used} of ${GOES} goes.`;
   const sq=Array.from({length:GOES},(_,j)=>j<used?(st.won&&j===used-1?'🟩':'🟥'):'⬜').join('');
   const bLine=isSunday&&st.b!=null?`Bonus ${st.b===P.bonus.o[0]?'✅':'❌'}`:'';
   if(!isTest&&N===TODAY)(window.SameySetQ=window.SameySetQ||[]).push(['whisper',sc]);
@@ -217,6 +219,7 @@ function end(){
   app.innerHTML=`<div class="card center">
     <div class="tag">${tagLine()}</div>
     <div class="rank">${sc} · ${rank}</div>
+    <p class="muted">${scoreLine}</p>
     <div class="squares" aria-label="${st.won?'Got it in '+used:'Not solved'}">${sq}</div>
     ${bLine?`<p class="muted">${bLine}</p>`:''}
     <div class="btns"><button class="primary" id="share">Share</button></div>
