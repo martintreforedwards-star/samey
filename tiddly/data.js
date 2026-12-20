@@ -93,7 +93,7 @@ const DAYS = [
     {k:"Sunday boss", q:"The campfire went ___ in the rain.", o:["out","off","down","over"], why:"Fires and lights go out; alarms and bombs go off. Food goes off too, but fires never do."},
     {k:"Sunday boss", q:"There's ___ reason to worry.", o:["no","not","none","any"], why:"No is the determiner: no reason. Not needs an article (there's not a reason); none stands alone; any needs a negative (there isn't any reason)."},
     {k:"Sunday boss", q:"German: Der Zug fährt um acht ___. (The train leaves at eight.)", o:["ab","an","aus","auf"], why:"Abfahren is depart and ankommen is arrive. The little prefix leaves its verb and ends the sentence, so you have to wait till the last word to find out what the train is doing."},
-    {k:"Sunday boss", q:"German: Komm mal her!", ask:"What does mal do?", o:["softens it","means time","means twice","makes it past"], why:"Mal, short for einmal (once), softens a command: just come here a sec. Without it, Komm her! sounds sharper."} ],
+    {k:"Sunday boss", q:"German: Warte mal! (Hang on!)", ask:"What does mal do?", o:["softens it","means time","means twice","makes it past"], why:"Mal, short for einmal (once), takes the edge off a command: hang on a sec. Tone still counts, though: a stern Komm mal her! isn't soft at all."} ],
   // ===== Week 3 =====
   [ {k:"a or an", q:"She's ___ honest woman.", o:["an","a"], why:"The h in honest is silent, so an: an honest woman, an heir, an hour. In hotel the h is sounded, so a hotel."},
     {k:"Phrasal verbs", q:"Can you switch the telly ___? There's nothing on.", o:["off","out","down","over"], why:"Switch off is for machines. Put out is for fires and cigarettes."},
