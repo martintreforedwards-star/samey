@@ -292,6 +292,17 @@
     if (cur && box.scrollWidth > box.clientWidth && !box.dataset.scrolled) { box.dataset.scrolled = "1"; box.scrollLeft = Math.max(0, cur.offsetLeft - box.clientWidth / 2 + cur.offsetWidth / 2); }
     nudgeBar(box);
     addMeta(box);
+    addStrap(s);
+  }
+  /* Strapline: one line under the game's title, taken from its blurb in GAMES, so someone arriving from the
+     games bar knows what the game is. Skipped on Samey (its card says it) and where the header already has one (Dotty, Spinonym), and
+     dropped once today's game is played, to give the screen back to the result. */
+  function addStrap(s) {
+    var old = document.querySelector(".sy-strap");
+    var g = GAMES.filter(function (x) { return x.id === here; })[0], head = document.querySelector("main header, header");
+    if (!g || !g.blurb || !head || here === "samey" || s.g[here] || head.querySelector(".strap, small")) { if (old) old.remove(); return; }
+    if (old) return;
+    head.parentNode.insertBefore(el("p", "sy-strap", g.blurb), head.nextSibling);
   }
   /* A one-off "wink" so people see the games bar scrolls: once a day, the bar glides about 80px and
      springs back, then stays still. Skipped if the bar fits, if "reduce motion" is on, or if the
@@ -333,7 +344,8 @@
     var lx = el("a"); lx.href = "/lexicon/" + (here === "lexicon" ? "" : "?game=" + g);
     lx.append(icon("M5 4h10a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4zM5 16a4 4 0 0 1 4-4h10"), el("span", null, here === "lexicon" ? "Lexicon" : "Terms"));
     var sp = el("a", "sy-support"); sp.href = "/support/?game=" + g;
-    sp.append(icon("M12 20s-7-4.4-9.2-8.6A4.8 4.8 0 0 1 12 6.6a4.8 4.8 0 0 1 9.2 4.8C19 15.6 12 20 12 20z"), el("span", null, "Support the games"));
+    sp.append(icon("M12 20s-7-4.4-9.2-8.6A4.8 4.8 0 0 1 12 6.6a4.8 4.8 0 0 1 9.2 4.8C19 15.6 12 20 12 20z"), el("span", null, "Support"));
+    sp.setAttribute("aria-label", "Support the games");
     if (here === "lexicon") row.append(fb, shareLink("sy-share", ""), sp); else row.append(fb, lx, shareLink("sy-share", ""), sp);
     box.parentNode.insertBefore(row, box.nextSibling);
   }
@@ -445,6 +457,7 @@
     var css =
       ".sy-bar{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;font-family:var(--body,inherit);margin:var(--sy-bar-margin,0 0 4px);padding:var(--sy-bar-pad,2px 0 12px);border-bottom:1px solid " + L + "}" +
       ".sy-bar::-webkit-scrollbar{display:none}" +
+      ".sy-strap{margin:-2px 0 12px;font-family:var(--body,inherit);font-size:1rem;line-height:1.35;color:" + M + "}" +
       ".sy-meta{display:flex;justify-content:flex-end;gap:8px;margin:4px 0 10px;font-family:var(--body,inherit);font-size:.9rem}" +
       ".sy-meta a{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 14px;border-radius:999px;border:1.5px solid " + L + ";background:" + S + ";color:" + I + ";text-decoration:none;font-weight:700}" +
       ".sy-meta .sy-share span:empty{display:none}.sy-meta .sy-share svg{stroke-linecap:round}" +
