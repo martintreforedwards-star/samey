@@ -49,13 +49,14 @@ ul.how{padding-left:20px;margin:10px 0 0}ul.how li{margin-bottom:4px}
 .cell{height:104px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px 6px 6px}
 .cell .w{font-size:20px;font-weight:700;line-height:1.15;max-width:100%;hyphens:manual}
 .cell .w.mid{font-size:16px}.cell .w.long{font-size:14px}
-.cell .r{font-size:14px;color:var(--muted);margin-top:2px;font-style:italic}
+.cell .r{font-size:14px;color:var(--muted);margin-top:2px;font-style:italic;max-width:100%}
 .cell .l{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--accent);margin-top:4px;min-height:14px}
 .cell.blank{background:repeating-linear-gradient(180deg,transparent 0 13px,color-mix(in srgb,var(--line) 70%,transparent) 13px 17px);-webkit-mask:linear-gradient(transparent,#000 30%,#000 70%,transparent);mask:linear-gradient(transparent,#000 30%,#000 70%,transparent)}
 button.reel{display:block;width:100%;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:center}
 button.reel:hover{border-color:var(--accent)}
 button.reel:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.reel .cost{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;padding:5px 10px;border-radius:99px;background:var(--card);border:1.5px solid var(--accent);color:var(--accent);font-size:13px;font-weight:700;white-space:nowrap}
+.reel .cost{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;width:max-content;max-width:calc(100% - 10px);padding:5px 8px;border-radius:12px;background:var(--card);border:1.5px solid var(--accent);color:var(--accent);font-size:13px;font-weight:700;line-height:1.2;text-align:center}
+.reel .cost small{display:block;font-size:11px;font-weight:600}
 .pts{display:flex;align-items:center;justify-content:space-between;margin:14px 0 4px;font-weight:600}
 .pips{display:flex;gap:5px}.pip{width:14px;height:14px;border-radius:50%;background:var(--accent)}.pip.off{background:var(--line)}
 .tools{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
@@ -263,7 +264,7 @@ function machineHTML(){
   const playing=st.won===null&&st.shown>0;
   return `<div class="machine"><div class="reels">${REELS.map((R,i)=>{
     const next=playing&&i===st.shown,tag=next?'button':'div';
-    return `<${tag} class="reel" id="reel${i}"${next?' type="button" aria-label="Spin reel '+(i+1)+', costs 1 point"':''}><span class="num">${i+1}</span>${next?'<span class="cost">Tap to spin · −1</span>':''}<div class="strip">${i<st.shown?cellHTML(R,st.named.includes(i)):blankCell}</div></${tag}>`}).join('')}</div></div>`;
+    return `<${tag} class="reel" id="reel${i}"${next?' type="button" aria-label="Spin reel '+(i+1)+', costs 1 point"':''}><span class="num">${i+1}</span>${next?'<span class="cost">Tap to spin<small>−1 point</small></span>':''}<div class="strip">${i<st.shown?cellHTML(R,st.named.includes(i)):blankCell}</div></${tag}>`}).join('')}</div></div>`;
 }
 // Spin one reel: roll through random words and land on today's.
 function spin(i,done){
@@ -307,6 +308,17 @@ function play(spinFirst){
   $('#form').onsubmit=e=>{e.preventDefault();guess($('#in').value)};
   $('#in').oninput=()=>say('');
 }
+// Shrink any reel word (or its romanisation) that is too wide for its reel, so nothing is cut off at the edge.
+function fitWords(){
+  document.querySelectorAll('.cell .w,.cell .r').forEach(el=>{
+    el.style.fontSize='';el.style.overflowWrap='';
+    let s=parseFloat(getComputedStyle(el).fontSize);
+    while(el.scrollWidth>el.clientWidth+1&&s>10){s--;el.style.fontSize=s+'px'}
+    if(el.scrollWidth>el.clientWidth+1)el.style.overflowWrap='anywhere';
+  });
+}
+{let q=0;const later=()=>{if(!q)q=requestAnimationFrame(()=>{q=0;fitWords()})};
+ new MutationObserver(later).observe(app,{childList:true,subtree:true});addEventListener('resize',later);}
 function say(t,cls){const s=$('#say');s.textContent=t;s.className='say'+(cls?' '+cls:'')}
 
 // Typo distance: one letter added, missed, changed, or two letters swapped
