@@ -156,6 +156,32 @@
     } catch (e) {}
     return !!LIBRARY_FROM && new Date() >= LIBRARY_FROM;
   }
+  /* With the library on, the games bar shows the 28 shelf games in shelf order (keep in step with SHELVES in library.js).
+     A game being merged into another shows next to it only on its own page; Trolley links to today's world. */
+  var LIB_BAR = ["samey", "spinonym", "passe", "idiomy", "doornail", "shades", "gaggle", "roots", "rizz", "namesake", "babel", "natter", "snug", "trolley",
+    "dotty", "whisper", "rhymey", "mispelt", "phoney", "syntaxed", "oxen", "incipit", "versed", "forsooth", "splash", "afrit", "kayak", "gonzago"];
+  var LIB_INSIDE = { shades: ["fig", "gnash"], gaggle: ["dollop"], roots: ["posh", "diachrony"], rizz: ["dodo", "inkling"], namesake: ["hamlet", "biro"],
+    babel: ["gift", "hiraeth", "tethera"], natter: ["toque", "mither", "apples"], rhymey: ["folderol"], mispelt: ["thorn", "fixy"],
+    phoney: ["fillum", "gonna", "lilt", "selador", "slips"], syntaxed: ["twixt", "tiddly", "mote", "fork", "albeit", "ergo"], oxen: ["thee", "worser", "casey", "octopi"],
+    gonzago: ["ruby", "offstage"], trolley: ["scran", "footman", "snafu", "nave", "boggart", "gamey", "puce", "fauve"] };
+  function libBar() {
+    var byId = {}; GAMES.forEach(function (g) { byId[g.id] = g; });
+    var d = new Date(), n = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5), out = [];
+    LIB_BAR.forEach(function (id) {
+      var inside = (LIB_INSIDE[id] || []).filter(function (x) { return byId[x]; });
+      if (id === "trolley") {
+        if (!inside.length) return;
+        var w = byId[inside[n % inside.length]];
+        out.push({ id: "trolley", name: "Trolley", href: w.href, ids: inside, here: here === w.id });
+        if (inside.indexOf(here) >= 0 && here !== w.id) out.push({ id: here, name: byId[here].name, href: byId[here].href, ids: [here], here: true });
+        return;
+      }
+      var g = byId[id]; if (!g) return;
+      out.push({ id: id, name: g.name, href: g.href, isNew: g.isNew, ids: [id].concat(inside), here: id === here });
+      if (inside.indexOf(here) >= 0) out.push({ id: here, name: byId[here].name, href: byId[here].href, ids: [here], here: true });
+    });
+    return out;
+  }
   /* How many days this device has played each game: "Your shelf" in the library is built from it. */
   var SHELF_KEY = "samey-shelf";
   /* Wordleverse players: Wordleverse links here with ?utm_source=wordleverse.net (and sends a referrer).
@@ -294,8 +320,9 @@
   function scoreText(sc) { return (sc === "✓" || sc === "✗") ? "Done" : sc; }
   function fillBar(box) {
     var s = readSet(); box.textContent = "";
-    GAMES.forEach(function (g) {
-      var sc = s.g[g.id], cur = g.id === here, a = el("a", "sy-bchip" + (cur ? " here" : "") + (sc ? " done" : ""));
+    var list = libraryOn() ? libBar() : GAMES.map(function (g) { return { id: g.id, name: g.name, href: g.href, isNew: g.isNew, ids: [g.id], here: g.id === here }; });
+    list.forEach(function (g) {
+      var sc = g.ids.some(function (id) { return s.g[id]; }), cur = g.here, a = el("a", "sy-bchip" + (cur ? " here" : "") + (sc ? " done" : ""));
       a.href = g.href;
       if (cur) a.setAttribute("aria-current", "page");
       if (sc) a.append(tick("sy-tick"));
