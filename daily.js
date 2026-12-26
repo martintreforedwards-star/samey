@@ -143,6 +143,21 @@
   // Shared with pages that list the games themselves (the Lexicon and its audit page).
   window.SameyGames = { games: GAMES, groups: GROUPS };
   var SET_KEY = "samey-set";
+  /* The Samey library (library.js) replaces the home page's "Today's games" grid.
+     samey.uk/?library=1 turns it on for this device and ?library=0 turns it off again.
+     To open it for everyone, set LIBRARY_FROM to a date, e.g. new Date(2027, 0, 4). */
+  var LIBRARY_FROM = null, LIB_KEY = "samey-library";
+  function libraryOn() {
+    try {
+      var p = new URLSearchParams(location.search).get("library");
+      if (p === "1") localStorage.setItem(LIB_KEY, "1");
+      if (p === "0") localStorage.removeItem(LIB_KEY);
+      if (localStorage.getItem(LIB_KEY)) return true;
+    } catch (e) {}
+    return !!LIBRARY_FROM && new Date() >= LIBRARY_FROM;
+  }
+  /* How many days this device has played each game: "Your shelf" in the library is built from it. */
+  var SHELF_KEY = "samey-shelf";
   /* Wordleverse players: Wordleverse links here with ?utm_source=wordleverse.net (and sends a referrer).
      Remember that for 60 days, so those players see a small "rate it on Wordleverse" line on result screens.
      Ratings there only count for signed-in players, which is why it only goes to people who came from there.
@@ -174,7 +189,8 @@
     return s;
   }
   function report(id, score) {
-    var s = readSet(); s.g[id] = String(score);
+    var s = readSet(), first = !s.g[id]; s.g[id] = String(score);
+    if (first) { var c = getJSON(SHELF_KEY) || {}; c[id] = (c[id] || 0) + 1; try { localStorage.setItem(SHELF_KEY, JSON.stringify(c)); } catch (e) {} }
     try { localStorage.setItem(SET_KEY, JSON.stringify(s)); } catch (e) {}
     renderSets();
   }
@@ -526,7 +542,8 @@
   function renderNav() {
     var bars = document.querySelectorAll(".sy-bar"), grids = document.querySelectorAll(".sy-grid");
     if (!bars.length && !grids.length) return;
-    addNavStyle(); bars.forEach(fillBar); grids.forEach(fillGrid);
+    addNavStyle(); bars.forEach(fillBar);
+    grids.forEach(function (g) { if (here === "samey" && window.SameyLibrary && libraryOn()) window.SameyLibrary.render(g); else fillGrid(g); });
   }
   function renderSets() { document.querySelectorAll(".sy-set").forEach(fillSet); renderNav(); }
   /* ---------- Advent calendar banner, 24 Nov to 31 Dec 2026 ----------
@@ -584,7 +601,7 @@
      When the library opens, delete placeSoon and its call in placeIdea. */
   function placeSoon() {
     var now = new Date(), hideKey = "samey-library-hide";
-    if (here !== "samey" || now >= new Date(2027, 1, 1)) return false;
+    if (here !== "samey" || now >= new Date(2027, 1, 1) || libraryOn()) return false;
     try { if (localStorage.getItem(hideKey)) return false; } catch (e) {}
     var spot = document.querySelector(".sy-bar") || document.querySelector(".sy-grid");
     if (!spot) return false;
@@ -772,6 +789,9 @@
 
   new MutationObserver(function () { fill(); placeCards(); placeSets(); placeInstall(); }).observe(document.documentElement, { childList: true, subtree: true });
   try { q.forEach(function (a) { report(a[0], a[1]); }); } catch (e) {}
+  window.SameyGames.readSet = readSet;
+  window.SameyGames.shelfCounts = function () { return getJSON(SHELF_KEY) || {}; };
+  window.SameyGames.shareSet = function (btn) { shareOrCopy(btn, shareText(readSet()), "Copied"); };
   function init() { fill(); placeCards(); placeSets(); renderNav(); placeInstall(); placeIdea(); placeAdvent(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
 })();
