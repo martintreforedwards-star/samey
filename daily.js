@@ -146,7 +146,7 @@
   /* The Samey library (library.js) replaces the home page's "Today's games" grid.
      samey.uk/?library=1 turns it on for this device and ?library=0 turns it off again.
      To open it for everyone, set LIBRARY_FROM to a date, e.g. new Date(2027, 0, 4). */
-  var LIBRARY_FROM = null, LIB_KEY = "samey-library";
+  var LIBRARY_FROM = new Date(2026, 11, 26), LIB_KEY = "samey-library";
   function libraryOn() {
     try {
       var p = new URLSearchParams(location.search).get("library");
