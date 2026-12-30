@@ -142,7 +142,7 @@ const DAYS = [
   // Wed
   [ {k:"Decode", q:"\"Sorry, I had a senior moment.\"", ask:MEAN, o:["I forgot something","I made a wise decision","I was late","I was promoted"], why:"A lapse of memory, blamed (jokingly) on age."},
     {k:"Estate agents", q:"\"Would benefit from some updating\"", ask:MEAN, o:["It's old-fashioned and needs work","It's brand new","It has the latest gadgets","It's being rebuilt"], why:"Updating can mean anything from paint to a new roof."},
-    {k:"Office-speak", q:"\"I don't have the bandwidth for that right now.\"", ask:MEAN, o:["I'm too busy","My internet's slow","I don't understand","I don't have the authority"], why:"Borrowed from computing: capacity, but for people."},
+    {k:"Office-speak", q:"\"I don't have the bandwidth for that right now.\"", ask:MEAN, o:["I haven't the capacity to take it on","My internet's slow","I don't understand","I don't have the authority"], why:"Borrowed from computing, where bandwidth is how much a connection can carry. For people it means spare capacity: time, energy, headspace."},
     {k:"British politeness", q:"\"I might join you later.\"", ask:MEAN, o:["I won't be coming","I'll definitely be there","I'll be a bit late","I'll bring friends"], why:"Might, said like that, means won't."},
     {k:"Politics", q:"A minister: \"We have made efficiency savings.\"", ask:MEAN, o:["We've made cuts","We've saved energy","We've hired more staff","We've moved offices"], why:"Efficiency sounds better than cuts."} ],
   // Thu
